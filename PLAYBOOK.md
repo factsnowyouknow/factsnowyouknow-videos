@@ -53,7 +53,9 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 ## 4. Publish
 1. Copy to `videos/YYYY-MM-DD-<slug>.mp4` in the repo, commit, `git push origin main`.
    Public URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/videos/<file>`
-2. YouTube now: `youtube_upload_video` privacy_status "private" + `publish_at` = slot time (ISO with +01:00 / +02:00),
+2. YouTube LIMIT: Windsor free plan allows only 1 YouTube upload per day (resets midnight Pacific). Upload ONLY the
+   day's strongest video to YouTube; the other 2 go to TikTok + Instagram only. If Oriol upgrades Windsor, upload all 3.
+   YouTube now: `youtube_upload_video` privacy_status "private" + `publish_at` = slot time (ISO with +01:00 / +02:00),
    title ≤100 chars ending "#shorts", description with hashtags, tags, category_id "27", made_for_kids false.
 3. TikTok + Instagram can't schedule: create ONE one-time scheduled task per slot (create_trigger, run_once_at = slot,
    Europe/Madrid) whose prompt is self-contained: publish <URL> to TikTok (`tiktok_organic_create_video_post`, account id,
