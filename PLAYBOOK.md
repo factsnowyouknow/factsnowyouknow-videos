@@ -53,6 +53,11 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 - Every Sunday run a weekly review over the last 7 and 28 days, rewrite insights.md's "Current strategy" section, and
   include a 3-line summary of what changed in that day's report to Oriol.
 - Drop what keeps underperforming (3+ videos well below median); double down on what keeps winning.
+- Deletion candidates: NEVER delete anything yourself. If a posted video has a factual error, a visible quality/framing
+  problem, a misleading claim, or is drawing negative comments, list it in the report to Oriol under
+  "🗑️ Propuesta para borrar" (platform, title, link, the reason in one line). Low views alone is NOT a reason: on TikTok
+  and Reels old videos can still take off, and deleting them doesn't help the account. Oriol decides; he deletes it or
+  tells Claude to in chat.
 
 ## 2. Topics (no repeats)
 - Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
