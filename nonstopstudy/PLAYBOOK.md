@@ -30,6 +30,19 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
    views; keep 1 slot exploring a new window. With little data, use the audience's local evening (TikTok 6–10 pm local).
 3. Log reasoning in `schedule-log.md` (this folder).
 
+## 2b. Learn every day (Oriol, 2026-12-28: "keep adjusting, see what works, test the content and hooks that work best")
+1. Read `learnings.md` first: it is your memory across days.
+2. Pull per-video stats for every post of the last 28 days (views, avg watch time, full-watch rate, likes, comments,
+   shares, new followers) and match them to `posted.json` (hook, hook_type, feature, scene count, duration, slot).
+3. Update the table in `learnings.md` with each video's numbers once it is ≥24 h old, and rewrite the "What works" /
+   "What doesn't" bullets from the evidence (note sample size; with < 5 posts per variant, call it a hint, not a rule).
+4. Choose today's 2 videos as: 1 EXPLOIT (best hook type + best feature so far) and 1 EXPLORE (a new hook type, feature,
+   length or opening). Write the hypothesis for each in learnings.md ("Experiment log"), then judge it 2 days later.
+5. Hook types to rotate and score: pov, pain-question, curiosity/why, challenge/speed, result-first, mistake/"stop doing",
+   relatable-student-moment. Also test: 6 s vs 9 s, result-first vs problem-first opening, caption style, slot times.
+6. Every Monday add a short "Weekly review" section: top 3 videos and why, what to stop, what to double down on.
+7. Store in posted.json for every post: hook_type, feature, duration, scenes, slot, experiment id.
+
 ## 3. What to make (the hook is everything)
 - Dec 2026 data: average watch time 1.2–3.6 s, so people swipe in the first 2 seconds. The FIRST frame must show a big,
   relatable hook (caption t0=0, "big":true, ≤ 9 words, one *highlighted* word, 1 Apple emoji). Patterns that work for
