@@ -1,0 +1,59 @@
+# @factsnowyouknow — daily autopilot playbook
+
+Goal: every day, 3 new short videos (12–15 s, English) published on TikTok, YouTube Shorts and Instagram Reels,
+each at a good time for the audience. Owner: Oriol (speaks Spanish/Catalan; reports to him in Spanish).
+
+## 0. Setup (every run starts in a fresh session)
+```
+git clone https://github.com/factsnowyouknow/factsnowyouknow-videos /home/claude/factsnowyouknow-videos
+bash /home/claude/factsnowyouknow-videos/setup.sh
+```
+This rebuilds the engine at /home/claude/facts (fx.py, neo.py, kit.py, m25/mt.py templates, f25/icons.py,
+short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts and Apple emojis at /home/claude/emoji.
+
+## 1. Pick today's 3 posting times (analysis)
+1. Windsor (`get_connectors`) gives account ids: tiktok_organic "now you know", youtube, instagram (if connected).
+2. Read the last 14–28 days with `get_fields` then `get_data`/`show_data_report` per connector:
+   views/plays, likes, shares, comments, followers, and each post's publish time. Also audience country if available.
+3. Score each hour (Europe/Madrid time) by median views per post; prefer hours that worked, keep exploring:
+   at most 2 of the 3 slots may repeat proven hours, 1 slot tries a different window.
+4. With little data (<15 posts), use research defaults in the AUDIENCE's local time. The content is English, so assume a
+   mostly US/UK audience unless the data shows otherwise: TikTok best 6–11 pm daily (weekend mornings too), Shorts 4–7 pm,
+   Reels 6–9 pm (Buffer/Sprout 2026). Default Madrid slots if no data: 13:30, 19:30, 01:30.
+5. Slots must be ≥3 h apart and at least 90 min after the run starts. Write the reasoning to `schedule-log.md`.
+
+## 2. Topics (no repeats)
+- Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
+- Daily mix: 1 money video (black/white spotlight style: big number OR aspirational "succeed quietly" angle),
+  1 human body or space fact (neon style), 1 free choice (history, animals, geography, money) in whichever style fits.
+- The surprising fact must be on screen and in the voice in the FIRST SECOND. 12–15 s total. Hook line ≤ 12 words.
+- Verify every fact with WebSearch (two reliable sources: NASA, NIH, encyclopedias, official stats). Drop any claim that is
+  disputed or has no traceable source (e.g. the "blood vessels = 100,000 km" myth). Money maths: compute in Python.
+- Always include Apple emojis in the video (preference of the owner): `from emojiwrap import E, fetch` and wrap scenes,
+  e.g. `E(scene, ("1f9e0", 540, 900, 260))`; code points from emoji-data (img-apple-160).
+
+## 3. Make each video
+- Folder: /home/claude/facts/short/<slug>/ with `lines.txt` (one sentence per line, last line "Follow for more.").
+- Voice: `python3 /home/claude/facts/voice.py /home/claude/facts/short/<slug> 1.15`
+- Script: copy `short/brain.py` (neon style) or `short/vanish.py` (money style) to `short/<slug>.py`, change scenes,
+  keys, title. Money templates (TC counter, TA years, TB bars, TS slam, TT tiles, TX intro) are in m25/mt.py, examples in
+  m25/specs.py; neon icons in kit.py + f25/icons.py, examples in f25/specs.py. Watermark "@factsnowyouknow" is automatic.
+- Check: `python3 short/<slug>.py still 0.2` and `still 0.8`, look at stills.jpg (no overlaps, text readable,
+  first frame not black), then `python3 short/<slug>.py all`. Output: /home/claude/facts/out/<title>.mp4, 11–16 s, has audio.
+
+## 4. Publish
+1. Copy to `videos/YYYY-MM-DD-<slug>.mp4` in the repo, commit, `git push origin main`.
+   Public URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/videos/<file>`
+2. YouTube now: `youtube_upload_video` privacy_status "private" + `publish_at` = slot time (ISO with +01:00 / +02:00),
+   title ≤100 chars ending "#shorts", description with hashtags, tags, category_id "27", made_for_kids false.
+3. TikTok + Instagram can't schedule: create ONE one-time scheduled task per slot (create_trigger, run_once_at = slot,
+   Europe/Madrid) whose prompt is self-contained: publish <URL> to TikTok (`tiktok_organic_create_video_post`, account id,
+   caption with hashtags, is_ai_generated true) and Instagram (`instagram_create_video_post`, account id, caption,
+   is_ai_generated true, share_to_feed true), then append the result to posted.json in the repo and push.
+   If Instagram isn't connected, skip it and say so.
+4. Append each video to `posted.json`: {date, slot, slug, title, topic, style, file, youtube_id, tiktok, instagram}.
+
+## 5. Housekeeping
+- Delete repo videos older than 10 days (they're already on the platforms) to keep the repo small.
+- Report to Oriol in Spanish, short: the 3 topics, times and why, links, anything that failed.
+- If a step fails twice, stop that video, keep the others, and report.
