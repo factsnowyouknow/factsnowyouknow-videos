@@ -52,14 +52,17 @@ def banner(path):
     for k, x in enumerate((640, 1280, 1920)):   # three spotlights, like the videos
         g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgba(0, 1, 1, 1, 0.10); g.add_color_stop_rgba(1, 1, 1, 1, 0.0)
         c.move_to(x-90, 0); c.line_to(x+90, 0); c.line_to(x+420, H); c.line_to(x-420, H); c.close_path(); c.set_source(g); c.fill()
-    # safe area for all devices: 1546 x 423 centred
+    # safe area for all devices: 1546 x 423 centred -> keep everything inside 1400 x 360
     cy = H/2
-    symbol(c, 1280 - 600, cy + 4, 300)
-    wordmark(c, 1280 - 470, cy + 10, 118)
-    text(c, "Mind-blowing facts in 15 seconds", 1280 - 470, cy + 95, 52, (0.85, 0.85, 0.85), "Inter", cairo.FONT_WEIGHT_BOLD, "l")
-    text(c, "MONEY  ·  SPACE  ·  HUMAN BODY  ·  HISTORY", 1280 - 470, cy - 110, 34, GREEN, "Inter", cairo.FONT_WEIGHT_BOLD, "l")
-    rr(c, 1280 + 520, cy + 150, 250, 64, 32); c.set_source_rgb(*GREEN); c.fill()
-    text(c, "NEW DAILY", 1280 + 645, cy + 194, 30, BLACK, "Inter Black")
+    c.select_font_face("Inter Black", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(96)
+    wm = c.text_extents("FACTS NOW YOU KNOW")[4]
+    sym_w = 120; gap = 40; total = sym_w + gap + wm; x0 = 1280 - total/2
+    symbol(c, x0 + sym_w/2, cy + 2, 250)
+    tx = x0 + sym_w + gap
+    wordmark(c, tx, cy + 22, 96)
+    text(c, "MONEY  ·  SPACE  ·  HUMAN BODY  ·  HISTORY", tx, cy - 70, 30, GREEN, "Inter", cairo.FONT_WEIGHT_BOLD, "l")
+    text(c, "Mind-blowing facts in 15 seconds  ·  New daily", tx, cy + 92, 42, (0.85, 0.85, 0.85), "Inter", cairo.FONT_WEIGHT_BOLD, "l")
+    print("banner content x:", round(x0), "->", round(tx + wm), "(safe 517-2043)")
     surf.write_to_png(path)
 
 def cover(path):
