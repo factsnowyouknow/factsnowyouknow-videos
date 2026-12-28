@@ -22,6 +22,10 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
    Reels 6–9 pm (Buffer/Sprout 2026). Default Madrid slots if no data: 13:30, 19:30, 01:30.
 5. Slots must be ≥3 h apart and at least 90 min after the run starts. Write the reasoning to `schedule-log.md`.
 
+## 1b. Review queue
+- `queue/queue.json` holds videos made in advance. Use an entry as one of today's 3 videos ONLY if its status is
+  "approved" (then publish it like the others and set status "posted"). Never publish "pending_review" entries.
+
 ## 2. Topics (no repeats)
 - Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
 - Daily mix: 1 money video (black/white spotlight style: big number OR aspirational "succeed quietly" angle),
