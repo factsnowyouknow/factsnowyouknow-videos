@@ -42,6 +42,18 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
   centred in the safe zone; no intro, no logo first; a visual that moves in frame 1; loop the ending into the start
   where possible (rewatches). Write 3 candidate hooks per video and pick the punchiest.
 
+## 2c. Learning loop (Oriol: "keep adjusting, keep testing what works")
+- `insights.md` is the account's running memory of what works. Read it before planning; update it after the analysis.
+  Keep it short: current winners and losers by topic area, style (neon / money B&W), hook type, length (12 vs 15 s),
+  emoji use and posting hour, each with the evidence (views, retention, shares, follows) and the date it was last checked.
+- Decide from data, not hunches: a pattern needs at least 3 videos and a clear gap (e.g. ≥ 1.5× the median) before it
+  changes the mix. Weak data = say so and keep testing.
+- Every day: 2 videos exploit what currently works best (topic area + hook type + style), 1 is a deliberate experiment
+  (new topic area, hook, style, length or hour). Write the experiment and its result in insights.md.
+- Every Sunday run a weekly review over the last 7 and 28 days, rewrite insights.md's "Current strategy" section, and
+  include a 3-line summary of what changed in that day's report to Oriol.
+- Drop what keeps underperforming (3+ videos well below median); double down on what keeps winning.
+
 ## 2. Topics (no repeats)
 - Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
 - Daily mix: 1 money video (black/white spotlight style: big number OR aspirational "succeed quietly" angle),
