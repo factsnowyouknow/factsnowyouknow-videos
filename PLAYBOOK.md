@@ -27,6 +27,21 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 - `queue/queue.json` holds videos made in advance. Use every entry whose status is "approved" or "pending_review"
   FIRST, as one of today's 3 videos (oldest first), publish it like the others and set status "posted".
 
+## 2b. Hooks that win the feed (do this every day, before choosing topics)
+- Pull per-video stats for the last 28 days from Windsor (tiktok_organic, instagram, youtube; get_fields first):
+  views, average watch time / retention or completion rate if available, likes, shares, comments, follows/profile visits.
+- Rank posted videos (posted.json has `hook_type` and `topic_area`) by shares+follows per 1,000 views and by retention.
+  Write the top 3 and bottom 3 with one line on why in `hooks-log.md` (date first). With < 5 posted videos or < 500 views
+  total, say the data is too thin and rotate hook types evenly instead.
+- Hook types (tag every new video with one in posted.json as `hook_type`):
+  `shock_number` ("Your brain burns 20% of your energy"), `you_framing` ("You've never seen your own face"),
+  `myth_bust` ("Goldfish don't have 3-second memories"), `curiosity_gap` ("This is why planes are white"),
+  `comparison` ("A million seconds is 11 days. A billion is…"), `aspirational` (money: "Succeed quietly").
+- Daily rule: 2 videos use the hook types/topic areas that performed best, 1 tests a different hook type.
+- Hook craft: the payoff fact on screen AND in the voice in the first second; ≤ 8 words on the first frame, huge type,
+  centred in the safe zone; no intro, no logo first; a visual that moves in frame 1; loop the ending into the start
+  where possible (rewatches). Write 3 candidate hooks per video and pick the punchiest.
+
 ## 2. Topics (no repeats)
 - Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
 - Daily mix: 1 money video (black/white spotlight style: big number OR aspirational "succeed quietly" angle),
