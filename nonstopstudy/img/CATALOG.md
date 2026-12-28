@@ -1,0 +1,186 @@
+# Screenshot library (900×1950 px, phone UI). Use as "<folder>/<name>" without .jpg.
+
+- root (no folder) = Spanish UI, exam-prep (oposiciones) user
+- en_uni/ = English UI, university student (Biology/Psychology)
+- en_batx/ = English UI, high-school student
+- es_batx/ = Spanish UI, bachillerato student (has PAU screens)
+
+Note: screens show a slightly older app design (Dec 2026). Taps: x,y as fractions of the full image.
+
+## root (Spanish, oposiciones)
+- `cards1` — Flashcard front
+- `cards2` — Flashcard flipped (answer)
+- `cel_lvl` — Level-up celebration
+- `cel_medal` — Badge unlocked celebration
+- `cel_strk` — Streak celebration
+- `exam_after` — Exam plan: start N days before
+- `exam_cal` — Calendar with planned sessions
+- `exam_card` — Exam date card
+- `exam_day` — Exam day in calendar
+- `exam_plan` — Plan an exam (pick exam)
+- `exam_plan2` — Exam plan options
+- `icon` — App icon
+- `oral0` — Oral practice setup (topic, minutes)
+- `oral1` — Oral in progress (timer, sections)
+- `oral_end` — Oral finished
+- `oral_eval` — Oral marked by NonStopAI (grade + feedback)
+- `oral_kbd` — Oral transcript typed
+- `oral_typing` — Oral transcript appearing
+- `paywall` — Premium screen
+- `paywall2` — Premium screen (plans)
+- `plan` — Plan tab
+- `plan_bottom` — Plan tab scrolled
+- `prof` — Profile
+- `q5sheet` — 5-minute review: pick topics
+- `q_answered` — Question answered
+- `q_explain` — Mistake explained by NonStopAI
+- `q_explain2` — Mistake explanation with memory trick
+- `q_question` — A quiz question
+- `q_right` — Question answered correctly (green)
+- `q_wrong` — Question answered wrong (red)
+- `rank` — Leaderboard
+- `results` — Quiz results (score, correct/wrong)
+- `sch0` — Outline: choose source / create
+- `sch1` — Visual outline (mind map) of a topic
+- `sch2` — Outline detail
+- `sec_cards` — Flashcards section
+- `sec_exams` — Exams section
+- `sec_tests` — Quizzes section
+- `sec_tutor` — NonStopAI section
+- `study` — Study tab: sections list (quizzes, flashcards, exams…) and subjects
+- `subj` — Subjects list
+- `subject0` — A subject with its topics
+- `tests_cfg` — Quiz settings (difficulty, length, mode)
+- `today` — Today tab (home): streak, daily goal ring, AI recommendation, shortcuts
+- `today2` — Today tab scrolled: tasks and shortcuts
+- `today_ca` — Today in Catalan
+- `today_en` — Today in English
+- `topic_chat` — NonStopAI chat answering a question about the topic
+- `topic_notes` — A topic's notes (well formatted)
+- `tutor_paste` — Notes → quiz screen with pasted notes (button 'Generate quiz' near bottom)
+- `tutor_test` — Quiz generated from notes
+- `tv_notes4` — Topic notes view
+- `tv_quiz_cfg` — Quiz from topic
+
+## en_uni/
+- `en_uni/cards1` — Flashcard front
+- `en_uni/cards2` — Flashcard flipped (answer)
+- `en_uni/cel_lvl` — Level-up celebration
+- `en_uni/cel_medal` — Badge unlocked celebration
+- `en_uni/exam_cal` — Calendar with planned sessions
+- `en_uni/exam_card` — Exam date card
+- `en_uni/exam_plan` — Plan an exam (pick exam)
+- `en_uni/oral0` — Oral practice setup (topic, minutes)
+- `en_uni/oral1` — Oral in progress (timer, sections)
+- `en_uni/oral_eval` — Oral marked by NonStopAI (grade + feedback)
+- `en_uni/oral_typing` — Oral transcript appearing
+- `en_uni/paywall` — Premium screen
+- `en_uni/prof` — Profile
+- `en_uni/q5sheet` — 5-minute review: pick topics
+- `en_uni/q_explain` — Mistake explained by NonStopAI
+- `en_uni/q_explain2` — Mistake explanation with memory trick
+- `en_uni/q_question` — A quiz question
+- `en_uni/q_right` — Question answered correctly (green)
+- `en_uni/q_wrong` — Question answered wrong (red)
+- `en_uni/rank` — Leaderboard
+- `en_uni/results` — Quiz results (score, correct/wrong)
+- `en_uni/sch0` — Outline: choose source / create
+- `en_uni/sch1` — Visual outline (mind map) of a topic
+- `en_uni/sch2` — Outline detail
+- `en_uni/study` — Study tab: sections list (quizzes, flashcards, exams…) and subjects
+- `en_uni/subject0` — A subject with its topics
+- `en_uni/tests_cfg` — Quiz settings (difficulty, length, mode)
+- `en_uni/today` — Today tab (home): streak, daily goal ring, AI recommendation, shortcuts
+- `en_uni/today2` — Today tab scrolled: tasks and shortcuts
+- `en_uni/topic_chat` — NonStopAI chat answering a question about the topic
+- `en_uni/topic_notes` — A topic's notes (well formatted)
+- `en_uni/tutor_paste` — Notes → quiz screen with pasted notes (button 'Generate quiz' near bottom)
+- `en_uni/tutor_test` — Quiz generated from notes
+
+## en_batx/
+- `en_batx/book_ch` — Set book character map
+- `en_batx/book_ch2` — Character map detail
+- `en_batx/book_sum` — Set book summary
+- `en_batx/cards1` — Flashcard front
+- `en_batx/cards2` — Flashcard flipped (answer)
+- `en_batx/cel_lvl` — Level-up celebration
+- `en_batx/cel_medal` — Badge unlocked celebration
+- `en_batx/exam_cal` — Calendar with planned sessions
+- `en_batx/exam_card` — Exam date card
+- `en_batx/exam_plan` — Plan an exam (pick exam)
+- `en_batx/oral0` — Oral practice setup (topic, minutes)
+- `en_batx/oral1` — Oral in progress (timer, sections)
+- `en_batx/oral_eval` — Oral marked by NonStopAI (grade + feedback)
+- `en_batx/oral_typing` — Oral transcript appearing
+- `en_batx/pau0` — PAU prep: pick subjects
+- `en_batx/pau1` — PAU prep: exam timetable
+- `en_batx/pau2` — PAU prep: plan
+- `en_batx/pau3` — PAU plan created
+- `en_batx/paywall` — Premium screen
+- `en_batx/prof` — Profile
+- `en_batx/q5sheet` — 5-minute review: pick topics
+- `en_batx/q_explain` — Mistake explained by NonStopAI
+- `en_batx/q_explain2` — Mistake explanation with memory trick
+- `en_batx/q_question` — A quiz question
+- `en_batx/q_right` — Question answered correctly (green)
+- `en_batx/q_wrong` — Question answered wrong (red)
+- `en_batx/rank` — Leaderboard
+- `en_batx/results` — Quiz results (score, correct/wrong)
+- `en_batx/sch0` — Outline: choose source / create
+- `en_batx/sch1` — Visual outline (mind map) of a topic
+- `en_batx/sch2` — Outline detail
+- `en_batx/study` — Study tab: sections list (quizzes, flashcards, exams…) and subjects
+- `en_batx/subject0` — A subject with its topics
+- `en_batx/term0` — Term exams: pick subjects
+- `en_batx/term1` — Term exams: exam week
+- `en_batx/tests_cfg` — Quiz settings (difficulty, length, mode)
+- `en_batx/today` — Today tab (home): streak, daily goal ring, AI recommendation, shortcuts
+- `en_batx/today2` — Today tab scrolled: tasks and shortcuts
+- `en_batx/topic_chat` — NonStopAI chat answering a question about the topic
+- `en_batx/topic_notes` — A topic's notes (well formatted)
+- `en_batx/tutor_paste` — Notes → quiz screen with pasted notes (button 'Generate quiz' near bottom)
+- `en_batx/tutor_test` — Quiz generated from notes
+
+## es_batx/
+- `es_batx/book_ch` — Set book character map
+- `es_batx/book_ch2` — Character map detail
+- `es_batx/book_sum` — Set book summary
+- `es_batx/cards1` — Flashcard front
+- `es_batx/cards2` — Flashcard flipped (answer)
+- `es_batx/cel_lvl` — Level-up celebration
+- `es_batx/cel_medal` — Badge unlocked celebration
+- `es_batx/exam_cal` — Calendar with planned sessions
+- `es_batx/exam_card` — Exam date card
+- `es_batx/exam_plan` — Plan an exam (pick exam)
+- `es_batx/oral0` — Oral practice setup (topic, minutes)
+- `es_batx/oral1` — Oral in progress (timer, sections)
+- `es_batx/oral_eval` — Oral marked by NonStopAI (grade + feedback)
+- `es_batx/oral_typing` — Oral transcript appearing
+- `es_batx/pau0` — PAU prep: pick subjects
+- `es_batx/pau1` — PAU prep: exam timetable
+- `es_batx/pau2` — PAU prep: plan
+- `es_batx/pau3` — PAU plan created
+- `es_batx/paywall` — Premium screen
+- `es_batx/prof` — Profile
+- `es_batx/q5sheet` — 5-minute review: pick topics
+- `es_batx/q_explain` — Mistake explained by NonStopAI
+- `es_batx/q_explain2` — Mistake explanation with memory trick
+- `es_batx/q_question` — A quiz question
+- `es_batx/q_right` — Question answered correctly (green)
+- `es_batx/q_wrong` — Question answered wrong (red)
+- `es_batx/rank` — Leaderboard
+- `es_batx/results` — Quiz results (score, correct/wrong)
+- `es_batx/sch0` — Outline: choose source / create
+- `es_batx/sch1` — Visual outline (mind map) of a topic
+- `es_batx/sch2` — Outline detail
+- `es_batx/study` — Study tab: sections list (quizzes, flashcards, exams…) and subjects
+- `es_batx/subject0` — A subject with its topics
+- `es_batx/term0` — Term exams: pick subjects
+- `es_batx/term1` — Term exams: exam week
+- `es_batx/tests_cfg` — Quiz settings (difficulty, length, mode)
+- `es_batx/today` — Today tab (home): streak, daily goal ring, AI recommendation, shortcuts
+- `es_batx/today2` — Today tab scrolled: tasks and shortcuts
+- `es_batx/topic_chat` — NonStopAI chat answering a question about the topic
+- `es_batx/topic_notes` — A topic's notes (well formatted)
+- `es_batx/tutor_paste` — Notes → quiz screen with pasted notes (button 'Generate quiz' near bottom)
+- `es_batx/tutor_test` — Quiz generated from notes

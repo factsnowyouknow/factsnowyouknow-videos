@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/inter.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:540px;height:960px;overflow:hidden;font-family:Inter,"Apple Color Emoji",sans-serif;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(120% 60% at 50% 0%,#ffffff 0%,#eef0f6 55%,#e6e8f0 100%)}
+#cap{position:absolute;left:34px;right:34px;top:96px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center}
+#cap .in{color:#0c0d12;font-weight:900;font-size:35px;line-height:1.14;letter-spacing:-.025em}
+#cap.big .in{font-size:39px}
+#cap .w{display:inline-block;white-space:pre}
+#cap .hl{background:linear-gradient(transparent 58%,#ffd84d 58%,#ffd84d 92%,transparent 92%);padding:0 3px;margin:0 -3px}
+#cap .e{display:inline-block;width:1.05em;height:1.05em;vertical-align:-0.16em;margin:0 .02em}
+#card{position:absolute;left:30px;width:480px;top:262px;height:760px;border-radius:38px;overflow:hidden;background:#f5f5f7;
+ box-shadow:0 30px 70px rgba(20,24,60,.16),0 4px 14px rgba(20,24,60,.07),0 0 0 1px rgba(20,24,60,.06)}
+.pg{position:absolute;left:0;top:0;width:480px;height:100%;overflow:hidden;background:#f5f5f7;display:none}
+.pg img{position:absolute;left:0;top:0;width:480px;display:block}
+.pg .dim{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.tap{position:absolute;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(40,40,60,.22);box-shadow:0 0 0 2px rgba(255,255,255,.85);display:none;z-index:3}
+</style></head><body>
+<div id="cap"><div class="in"></div></div>
+<div id="card"></div>
+<script>
+const ease=t=>t<0?0:t>1?1:1-Math.pow(1-t,3);
+const easeIO=t=>t<0?0:t>1?1:t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const back=t=>{if(t<=0)return 0;if(t>=1)return 1;const c1=1.4,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const IH=1040,TR=0.34;let S,pgs=[];
+const emoRe=/(\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*)/gu;
+const cpOf=e=>[...e].map(c=>c.codePointAt(0).toString(16)).filter(x=>x!='fe0f').join('-');
+function fmt(txt){const W=w=>`<span class="w">${w.replace(emoRe,m=>`<img class="e" src="emoji/${cpOf(m)}.png">`)}</span>`;
+ return txt.split(/(\*[^*]+\*)/).filter(x=>x).map(seg=>seg.startsWith("*")?`<span class="hl">${seg.slice(1,-1).trim().split(" ").map(W).join(" ")}</span>`:seg.trim().split(" ").filter(x=>x).map(W).join(" ")).join(" ")}
+function setup(spec){S=spec;const c=document.getElementById("card");c.innerHTML="";pgs=[];let a=0;
+ spec.scenes.forEach(s=>{s.t0=a;a+=s.d;const d=document.createElement("div");d.className="pg";
+  d.innerHTML=`<img src="img/${s.img}.jpg"><div class="dim"></div>`;
+  if(s.tap){const tp=document.createElement("div");tp.className="tap";tp.style.left=s.tap[0]*480+"px";tp.style.top=s.tap[1]*IH+"px";d.appendChild(tp);d._tap=tp}
+  c.appendChild(d);pgs.push(d)});
+ S.total=a;S.caps.forEach(x=>x.html=fmt(x.text));return a}
+function pan(s,l){const [a,b,p0,p1]=s.pan||[0,0,0,1];const k=easeIO((l-p0)/(p1-p0));return a+(b-a)*k}
+function render(t){let cur=0;S.scenes.forEach((s,i)=>{if(t>=s.t0)cur=i});
+ pgs.forEach(p=>p.style.display="none");
+ const s=S.scenes[cur],l=t-s.t0;
+ const show=(i,x,dim)=>{const sc=S.scenes[i],p=pgs[i],ll=t-sc.t0;p.style.display="block";p.style.zIndex=i==cur?2:1;
+   p.style.transform=`translateX(${x}px)`;p.querySelector(".dim").style.opacity=dim;
+   const im=p.querySelector("img"),py=pan(sc,Math.max(0,ll));im.style.transform=`translateY(${-py*IH}px)`;
+   if(p._tap){p._tap.style.transform+= "";}
+   return {p,ll,py}};
+ // iOS-like push transition at start of each scene (not on first)
+ if(cur>0&&l<TR){const k=ease(l/TR);show(cur-1,-150*k,0.12*k);const r=show(cur,480*(1-k),0);r.p.style.boxShadow="-10px 0 30px rgba(0,0,0,.12)"}
+ else{const r=show(cur,0,0);r.p.style.boxShadow="none"}
+ const P=pgs[cur];
+ if(P._tap){const tt=l-(s.tapT||0.6);const on=tt>0&&tt<0.5;P._tap.style.display=on?"block":"none";
+  P._tap.style.top=(s.tap[1]*IH-pan(s,l)*IH)+"px";
+  P._tap.style.transform=`scale(${tt<0.12?0.6+0.4*ease(tt/0.12):1+0.35*ease((tt-0.12)/0.38)})`;P._tap.style.opacity=tt<0.2?1:1-ease((tt-0.2)/0.3)}
+ // card pop on beat-accent scenes
+ const card=document.getElementById("card");const pop=s.pop?Math.sin(Math.min(1,l/0.35)*Math.PI)*0.022:0;card.style.transform=`scale(${1+pop})`;
+ // captions
+ const cp=document.getElementById("cap"),inn=cp.querySelector(".in");let ci=0;S.caps.forEach((x,i)=>{if(t>=x.t0)ci=i});const C=S.caps[ci];
+ if(cp._k!==ci){cp._k=ci;inn.innerHTML=C.html;cp.className=C.big?"big":""}
+ const lc=t-C.t0;const ws=inn.querySelectorAll(".w");
+ ws.forEach((w,i)=>{if(C.t0===0){w.style.opacity=1;w.style.transform="none";return}
+  const k=back((lc-i*0.035)/0.28);w.style.opacity=Math.min(1,Math.max(0,(lc-i*0.035)/0.12));w.style.transform=`translateY(${(1-k)*14}px)`});
+}
+</script></body></html>

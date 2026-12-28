@@ -1,0 +1,1325 @@
+[
+{
+"id": "01-ES-apuntes-a-test",
+"scenes": [
+{
+"img": "results",
+"d": 1.5
+},
+{
+"img": "tutor_paste",
+"d": 1.5,
+"pan": [
+0,
+0.16,
+0.35,
+1.0
+],
+"tap": [
+0.5,
+0.76
+],
+"tapT": 1.05
+},
+{
+"img": "tutor_test",
+"d": 1.0,
+"pan": [
+0.2,
+0.33,
+0,
+0.6
+]
+},
+{
+"img": "q_wrong",
+"d": 1.0,
+"tap": [
+0.5,
+0.458
+],
+"tapT": 0.3
+},
+{
+"img": "q_explain",
+"d": 2.0,
+"pan": [
+0.12,
+0.33,
+0.3,
+1.4
+]
+},
+{
+"img": "results",
+"d": 1.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Si opositas y sigues *releyendo apuntes…* para ✋",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Pego mis apuntes 📝"
+},
+{
+"t0": 3,
+"text": "y la IA me hace un test en segundos ⚡️"
+},
+{
+"t0": 4,
+"text": "Si fallo… 😬"
+},
+{
+"t0": 5,
+"text": "me explica *por qué* y un truco para no olvidarlo 🧠"
+},
+{
+"t0": 7,
+"text": "Así sí se me queda ✅"
+}
+]
+},
+{
+"id": "02-EN-apuntes-a-test",
+"scenes": [
+{
+"img": "en_uni/results",
+"d": 1.5
+},
+{
+"img": "en_uni/tutor_paste",
+"d": 1.5,
+"pan": [
+0,
+0.16,
+0.35,
+1.0
+],
+"tap": [
+0.5,
+0.76
+],
+"tapT": 1.05
+},
+{
+"img": "en_uni/tutor_test",
+"d": 1.0,
+"pan": [
+0.2,
+0.33,
+0,
+0.6
+]
+},
+{
+"img": "en_uni/q_wrong",
+"d": 1.0,
+"tap": [
+0.5,
+0.365
+],
+"tapT": 0.3
+},
+{
+"img": "en_uni/q_explain",
+"d": 2.0,
+"pan": [
+0.12,
+0.33,
+0.3,
+1.4
+]
+},
+{
+"img": "en_uni/results",
+"d": 1.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "If you're still *re-reading your notes…* stop ✋",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "I paste my notes 📝"
+},
+{
+"t0": 3,
+"text": "and AI turns them into a quiz ⚡️"
+},
+{
+"t0": 4,
+"text": "If I get one wrong… 😬"
+},
+{
+"t0": 5,
+"text": "it explains *why* plus a trick to remember it 🧠"
+},
+{
+"t0": 7,
+"text": "Now it actually sticks ✅"
+}
+]
+},
+{
+"id": "03-ES-flashcards",
+"scenes": [
+{
+"img": "cards1",
+"d": 1.5,
+"tap": [
+0.5,
+0.42
+],
+"tapT": 1.0
+},
+{
+"img": "cards2",
+"d": 1.5,
+"tap": [
+0.75,
+0.645
+],
+"tapT": 1.0
+},
+{
+"img": "sec_cards",
+"d": 1.5
+},
+{
+"img": "cel_medal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "cards1",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Memorizar artículos sin *morir en el intento* 😮‍💨",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Toco y le doy la vuelta 🔄"
+},
+{
+"t0": 3,
+"text": "Por temas, sin hacer ni una tarjeta a mano ✍️"
+},
+{
+"t0": 4.5,
+"text": "Desbloqueas medallas 🏅"
+},
+{
+"t0": 6,
+"text": "Lo que no sabes vuelve hasta que te lo sepas 🔁"
+}
+]
+},
+{
+"id": "04-EN-flashcards",
+"scenes": [
+{
+"img": "en_uni/cards1",
+"d": 1.5,
+"tap": [
+0.5,
+0.42
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/cards2",
+"d": 1.5,
+"tap": [
+0.75,
+0.645
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/study",
+"d": 1.5
+},
+{
+"img": "en_uni/cel_medal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "en_uni/cards1",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "How to memorise *anything* without dying 😮‍💨",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Tap to flip it 🔄"
+},
+{
+"t0": 3,
+"text": "Sorted by topic, no cards made by hand ✍️"
+},
+{
+"t0": 4.5,
+"text": "Unlock badges as you go 🏅"
+},
+{
+"t0": 6,
+"text": "What you don't know keeps coming back 🔁"
+}
+]
+},
+{
+"id": "05-ES-cantar-temas",
+"scenes": [
+{
+"img": "oral_eval",
+"d": 1.5,
+"pan": [
+0.3,
+0.33,
+0,
+1.5
+]
+},
+{
+"img": "oral0",
+"d": 1.5,
+"tap": [
+0.5,
+0.455
+],
+"tapT": 1.0
+},
+{
+"img": "oral1",
+"d": 1.5
+},
+{
+"img": "oral_typing",
+"d": 1.0
+},
+{
+"img": "oral_eval",
+"d": 2.5,
+"pan": [
+0.25,
+0.42,
+0.3,
+2.2
+],
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Canto el tema en voz alta y la IA me pone *nota* 🎤",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Elijo el tema y el tiempo ⏱️"
+},
+{
+"t0": 3,
+"text": "Hablo como en el examen 🗣️"
+},
+{
+"t0": 4.5,
+"text": "Se transcribe solo ✍️"
+},
+{
+"t0": 5.5,
+"text": "y me dice qué me he dejado y cómo mejorar ✅"
+}
+]
+},
+{
+"id": "06-EN-cantar-temas",
+"scenes": [
+{
+"img": "en_uni/oral_eval",
+"d": 1.5,
+"pan": [
+0.3,
+0.33,
+0,
+1.5
+]
+},
+{
+"img": "en_uni/oral0",
+"d": 1.5,
+"tap": [
+0.5,
+0.455
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/oral1",
+"d": 1.5
+},
+{
+"img": "en_uni/oral_typing",
+"d": 1.0
+},
+{
+"img": "en_uni/oral_eval",
+"d": 2.5,
+"pan": [
+0.25,
+0.42,
+0.3,
+2.2
+],
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "I say the topic out loud and AI *grades me* 🎤",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Pick a topic and a time ⏱️"
+},
+{
+"t0": 3,
+"text": "Talk like it's the real exam 🗣️"
+},
+{
+"t0": 4.5,
+"text": "It transcribes everything ✍️"
+},
+{
+"t0": 5.5,
+"text": "then tells me what I missed and how to improve ✅"
+}
+]
+},
+{
+"id": "07-ES-esquemas",
+"scenes": [
+{
+"img": "sch1",
+"d": 1.5
+},
+{
+"img": "topic_notes",
+"d": 1.5,
+"tap": [
+0.79,
+0.26
+],
+"tapT": 1.0
+},
+{
+"img": "sch0",
+"d": 1.5,
+"tap": [
+0.5,
+0.54
+],
+"tapT": 0.9
+},
+{
+"img": "sch2",
+"d": 2.0,
+"pan": [
+0,
+0.2,
+0.2,
+1.8
+],
+"pop": true
+},
+{
+"img": "sch1",
+"d": 1.5,
+"pan": [
+0.1,
+0.2,
+0,
+1.4
+]
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Tus apuntes convertidos en un *esquema* en 1 toque 🗺️",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Tengo mis apuntes del tema 📄"
+},
+{
+"t0": 3,
+"text": "Le doy a esquema ✨"
+},
+{
+"t0": 4.5,
+"text": "y lo veo todo claro de un vistazo 👀"
+},
+{
+"t0": 6.5,
+"text": "Con truco para memorizar incluido 💡"
+}
+]
+},
+{
+"id": "08-EN-esquemas",
+"scenes": [
+{
+"img": "en_uni/sch1",
+"d": 1.5
+},
+{
+"img": "en_uni/topic_notes",
+"d": 1.5,
+"tap": [
+0.79,
+0.26
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/sch0",
+"d": 1.5,
+"tap": [
+0.5,
+0.54
+],
+"tapT": 0.9
+},
+{
+"img": "en_uni/sch2",
+"d": 2.0,
+"pan": [
+0,
+0.2,
+0.2,
+1.8
+],
+"pop": true
+},
+{
+"img": "en_uni/sch1",
+"d": 1.5,
+"pan": [
+0.1,
+0.2,
+0,
+1.4
+]
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Your notes turned into an *outline* in one tap 🗺️",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "I've got my notes for the topic 📄"
+},
+{
+"t0": 3,
+"text": "Tap outline ✨"
+},
+{
+"t0": 4.5,
+"text": "and everything is clear at a glance 👀"
+},
+{
+"t0": 6.5,
+"text": "Memory trick included 💡"
+}
+]
+},
+{
+"id": "09-ES-plan-examen",
+"scenes": [
+{
+"img": "exam_plan",
+"d": 1.5
+},
+{
+"img": "exam_after",
+"d": 1.5,
+"pan": [
+0.25,
+0.32,
+0,
+1.2
+],
+"tap": [
+0.5,
+0.84
+],
+"tapT": 1.0
+},
+{
+"img": "exam_cal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "today",
+"d": 1.5
+},
+{
+"img": "exam_plan",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Le digo cuándo es el examen y me hace el *plan* 📅",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Elijo cuántos días antes empiezo ⏳"
+},
+{
+"t0": 3,
+"text": "y me reparte los temas en el calendario 🗓️"
+},
+{
+"t0": 4.5,
+"text": "Cada día sé qué me toca 👌"
+},
+{
+"t0": 6,
+"text": "Cero agobio hasta el examen 😌"
+}
+]
+},
+{
+"id": "10-EN-plan-examen",
+"scenes": [
+{
+"img": "en_uni/exam_cal",
+"d": 1.5
+},
+{
+"img": "en_uni/exam_card",
+"d": 1.5,
+"pan": [
+0.25,
+0.32,
+0,
+1.2
+],
+"tap": [
+0.5,
+0.84
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/exam_cal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "en_uni/today",
+"d": 1.5
+},
+{
+"img": "en_uni/exam_cal",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "I tell it my exam date and it builds the *plan* 📅",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Choose how many days before to start ⏳"
+},
+{
+"t0": 3,
+"text": "and it spreads the topics across my calendar 🗓️"
+},
+{
+"t0": 4.5,
+"text": "Every day I know what to study 👌"
+},
+{
+"t0": 6,
+"text": "Zero stress until exam day 😌"
+}
+]
+},
+{
+"id": "11-ES-repaso-5-minutos",
+"scenes": [
+{
+"img": "results",
+"d": 1.5
+},
+{
+"img": "today",
+"d": 1.5,
+"tap": [
+0.86,
+0.556
+],
+"tapT": 1.0
+},
+{
+"img": "q5sheet",
+"d": 1.5,
+"pan": [
+0.2,
+0.3,
+0,
+1.0
+],
+"tap": [
+0.5,
+0.925
+],
+"tapT": 1.0
+},
+{
+"img": "q_right",
+"d": 1.5
+},
+{
+"img": "results",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "¿Solo tienes *5 minutos?* Úsalos así ⏱️",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Le doy a repaso de 5 minutos ⚡️"
+},
+{
+"t0": 3,
+"text": "Elijo los temas que quiero 📚"
+},
+{
+"t0": 4.5,
+"text": "10 preguntas rápidas 🔥"
+},
+{
+"t0": 6,
+"text": "En el bus, en la cola del súper… 🚌"
+}
+]
+},
+{
+"id": "12-EN-repaso-5-minutos",
+"scenes": [
+{
+"img": "en_uni/results",
+"d": 1.5
+},
+{
+"img": "en_uni/today",
+"d": 1.5,
+"tap": [
+0.86,
+0.555
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/q5sheet",
+"d": 1.5,
+"pan": [
+0.2,
+0.3,
+0,
+1.0
+],
+"tap": [
+0.5,
+0.925
+],
+"tapT": 1.0
+},
+{
+"img": "en_uni/q_right",
+"d": 1.5
+},
+{
+"img": "en_uni/results",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Only got *5 minutes?* Use them like this ⏱️",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Tap 5-minute review ⚡️"
+},
+{
+"t0": 3,
+"text": "Pick the topics you want 📚"
+},
+{
+"t0": 4.5,
+"text": "10 quick questions 🔥"
+},
+{
+"t0": 6,
+"text": "On the bus, in the queue, anywhere 🚌"
+}
+]
+},
+{
+"id": "13-ES-profe-ia",
+"scenes": [
+{
+"img": "topic_chat",
+"d": 1.5,
+"pan": [
+0.05,
+0.1,
+0,
+1.5
+]
+},
+{
+"img": "topic_notes",
+"d": 1.5,
+"pan": [
+0.3,
+0.4,
+0,
+1.4
+]
+},
+{
+"img": "topic_chat",
+"d": 2.5,
+"pan": [
+0.0,
+0.25,
+0.2,
+2.3
+]
+},
+{
+"img": "q_explain2",
+"d": 1.5
+},
+{
+"img": "topic_chat",
+"d": 1.0,
+"pan": [
+0.1,
+0.12,
+0,
+1
+]
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Un profe que te responde a las *3 de la mañana* 🦉",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Estoy estudiando y me surge una duda 🤔"
+},
+{
+"t0": 3,
+"text": "Le pregunto y me lo explica con ejemplos 💬"
+},
+{
+"t0": 5.5,
+"text": "Si fallo una pregunta, también me la explica 🧠"
+},
+{
+"t0": 7,
+"text": "Sin esperar a la tutoría 🙌"
+}
+]
+},
+{
+"id": "14-EN-profe-ia",
+"scenes": [
+{
+"img": "en_uni/topic_chat",
+"d": 1.5,
+"pan": [
+0.05,
+0.1,
+0,
+1.5
+]
+},
+{
+"img": "en_uni/topic_notes",
+"d": 1.5,
+"pan": [
+0.3,
+0.4,
+0,
+1.4
+]
+},
+{
+"img": "en_uni/topic_chat",
+"d": 2.5,
+"pan": [
+0.0,
+0.25,
+0.2,
+2.3
+]
+},
+{
+"img": "en_uni/q_explain2",
+"d": 1.5
+},
+{
+"img": "en_uni/topic_chat",
+"d": 1.0,
+"pan": [
+0.1,
+0.12,
+0,
+1
+]
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "A tutor that answers at *3am* 🦉",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "I'm studying and get stuck 🤔"
+},
+{
+"t0": 3,
+"text": "I ask and it explains with examples 💬"
+},
+{
+"t0": 5.5,
+"text": "Get a question wrong? It explains that too 🧠"
+},
+{
+"t0": 7,
+"text": "No waiting for office hours 🙌"
+}
+]
+},
+{
+"id": "15-ES-como-un-videojuego",
+"scenes": [
+{
+"img": "cel_lvl",
+"d": 1.5
+},
+{
+"img": "today",
+"d": 1.5,
+"pan": [
+0.1,
+0.12,
+0,
+1.5
+]
+},
+{
+"img": "cel_medal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "rank",
+"d": 1.5
+},
+{
+"img": "cel_lvl",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Estudiar enganchado como a un *videojuego* 🎮",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Mantienes la racha cada día 🔥"
+},
+{
+"t0": 3,
+"text": "Desbloqueas medallas 🏅"
+},
+{
+"t0": 4.5,
+"text": "Subes de nivel ⬆️"
+},
+{
+"t0": 6,
+"text": "Y ya no te cuesta ponerte a estudiar 😎"
+}
+]
+},
+{
+"id": "16-EN-como-un-videojuego",
+"scenes": [
+{
+"img": "en_uni/cel_lvl",
+"d": 1.5
+},
+{
+"img": "en_uni/today",
+"d": 1.5,
+"pan": [
+0.1,
+0.12,
+0,
+1.5
+]
+},
+{
+"img": "en_uni/cel_medal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "en_uni/rank",
+"d": 1.5
+},
+{
+"img": "en_uni/cel_lvl",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Studying that feels like a *video game* 🎮",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Keep your streak alive every day 🔥"
+},
+{
+"t0": 3,
+"text": "Unlock badges 🏅"
+},
+{
+"t0": 4.5,
+"text": "Level up ⬆️"
+},
+{
+"t0": 6,
+"text": "Suddenly studying isn't a struggle 😎"
+}
+]
+},
+{
+"id": "17-ES-bachiller-pau",
+"scenes": [
+{
+"img": "es_batx/pau1",
+"d": 1.5
+},
+{
+"img": "es_batx/pau0",
+"d": 1.5,
+"tap": [
+0.53,
+0.425
+],
+"tapT": 1.0
+},
+{
+"img": "es_batx/pau1",
+"d": 1.5,
+"pan": [
+0.15,
+0.3,
+0,
+1.0
+],
+"tap": [
+0.5,
+0.95
+],
+"tapT": 1.1
+},
+{
+"img": "es_batx/pau3",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "es_batx/exam_cal",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Bachiller: tu *PAU* organizada en 1 minuto 🎓",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Marco mis asignaturas ✅"
+},
+{
+"t0": 3,
+"text": "Pongo el horario de cada examen 🗓️"
+},
+{
+"t0": 4.5,
+"text": "y me hace el plan con todos los temas 📈"
+},
+{
+"t0": 6,
+"text": "Llegas a junio con todo repasado 💪"
+}
+]
+},
+{
+"id": "18-EN-term-exams",
+"scenes": [
+{
+"img": "en_batx/term1",
+"d": 1.5
+},
+{
+"img": "en_batx/term0",
+"d": 1.5,
+"tap": [
+0.53,
+0.395
+],
+"tapT": 1.0
+},
+{
+"img": "en_batx/term1",
+"d": 1.5,
+"pan": [
+0,
+0.15,
+0,
+1.2
+]
+},
+{
+"img": "en_batx/exam_cal",
+"d": 1.5,
+"pop": true
+},
+{
+"img": "en_batx/today",
+"d": 2.0
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "3 exams in one week? Here's the *plan* 📅",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "I pick my subjects ✅"
+},
+{
+"t0": 3,
+"text": "Set the exam week 🗓️"
+},
+{
+"t0": 4.5,
+"text": "and it spreads every topic across my days 📈"
+},
+{
+"t0": 6,
+"text": "Every day I know exactly what to study 👌"
+}
+]
+},
+{
+"id": "19-ES-lecturas",
+"scenes": [
+{
+"img": "es_batx/book_ch",
+"d": 1.5
+},
+{
+"img": "es_batx/book_sum",
+"d": 1.5,
+"tap": [
+0.18,
+0.2
+],
+"tapT": 0.2
+},
+{
+"img": "es_batx/book_ch",
+"d": 1.5,
+"tap": [
+0.83,
+0.2
+],
+"tapT": 1.0
+},
+{
+"img": "es_batx/topic_chat",
+"d": 1.5,
+"pan": [
+0.05,
+0.12,
+0,
+1.4
+]
+},
+{
+"img": "es_batx/book_sum",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "¿Lectura obligatoria y vas *tarde?* 📚",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "Resumen claro en segundos ✨"
+},
+{
+"t0": 3,
+"text": "Personajes explicados uno a uno 🎭"
+},
+{
+"t0": 4.5,
+"text": "y un chat para resolver cualquier duda 💬"
+},
+{
+"t0": 6,
+"text": "Llegas al examen entendiendo el libro ✅"
+}
+]
+},
+{
+"id": "20-EN-lecturas",
+"scenes": [
+{
+"img": "en_batx/book_ch",
+"d": 1.5
+},
+{
+"img": "en_batx/book_sum",
+"d": 1.5,
+"tap": [
+0.18,
+0.2
+],
+"tapT": 0.2
+},
+{
+"img": "en_batx/book_ch",
+"d": 1.5,
+"tap": [
+0.83,
+0.2
+],
+"tapT": 1.0
+},
+{
+"img": "en_batx/topic_chat",
+"d": 1.5,
+"pan": [
+0.05,
+0.12,
+0,
+1.4
+]
+},
+{
+"img": "en_batx/book_sum",
+"d": 2.0,
+"pop": true
+}
+],
+"caps": [
+{
+"t0": 0,
+"text": "Set book for class and you're *behind?* 📚",
+"big": true
+},
+{
+"t0": 1.5,
+"text": "A clear summary in seconds ✨"
+},
+{
+"t0": 3,
+"text": "Every character explained 🎭"
+},
+{
+"t0": 4.5,
+"text": "plus a chat for any question you have 💬"
+},
+{
+"t0": 6,
+"text": "Walk into the exam actually getting the book ✅"
+}
+]
+}
+]
