@@ -99,7 +99,7 @@ class NeoVideo(Video):
         D = self.dur[i]
         s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
         z = 1 + 0.035 * clamp(t / D)
-        c.save(); c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-W / 2, -H * 0.55)
+        c.save(); fx.safe(c, "neo", (0.016, 0.02, 0.06)); c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-W / 2, -H * 0.55)
         self.scenes[i](c, t, D)
         c.restore()
         s.flush(); bloom(s); vignette(s); s.mark_dirty()

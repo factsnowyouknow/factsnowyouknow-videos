@@ -7,6 +7,13 @@ import cairocffi as cairo
 W, H, FPS = 1080, 1920, 30
 LEAD, TAIL = 0.15, 0.32
 ROOT = "/home/claude/facts"
+# Safe zone for TikTok / Reels / Shorts UI: scenes are drawn scaled by SAFE_S around (W/2, SAFE_Y).
+SAFE_NEO = (0.80, 120)
+SAFE_MONEY = (0.88, 120)
+def safe(c, kind, bg):
+    s, ay = SAFE_NEO if kind == "neo" else SAFE_MONEY
+    c.set_source_rgb(*bg); c.paint()
+    c.translate(W / 2, ay); c.scale(s, s); c.translate(-W / 2, -ay)
 
 # ---------- timing ----------
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
@@ -281,7 +288,7 @@ class Video:
         D = self.dur[i]; n = int(round(D * FPS))
         out = f"{self.base}/sc{i}.tmp.mp4"
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}",
-                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-profile:v", "high",
                                "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
         for f in range(n):
             s = self.frame(i, f / FPS)

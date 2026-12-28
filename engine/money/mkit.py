@@ -91,7 +91,7 @@ class MV(Video):
         sh = 0
         for tt in self.hits.get(i, []):
             if tt <= t < tt + 0.3: sh = 14 * (1 - (t - tt) / 0.3)
-        c.save(); c.translate(W / 2 + sh * math.sin(t * 90), 1000 + sh * math.cos(t * 77))
+        c.save(); fx.safe(c, "money", (0.0, 0.0, 0.0)); c.translate(W / 2 + sh * math.sin(t * 90), 1000 + sh * math.cos(t * 77))
         c.scale(z * punch, z * punch); c.translate(-cx, -cy)
         self.scenes[i](c, t, D)
         c.restore()

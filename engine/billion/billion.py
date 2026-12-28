@@ -185,7 +185,7 @@ def s6(c, t, D): h.s14(c, t, D)
 
 SC = [(s0, cam0), (s1, cam1), (s2, cam2), (s3, cam3), (s4, cam4), (s5, cam5), (s6, cam6)]
 
-def kcaptions(c, t, words, key, y=1700, size=50):
+def kcaptions(c, t, words, key, y=1470, size=50):
     if t < words[0][0]: return
     wins, cur = [], []
     for wt in words:

@@ -38,6 +38,10 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 - Script: copy `short/brain.py` (neon style) or `short/vanish.py` (money style) to `short/<slug>.py`, change scenes,
   keys, title. Money templates (TC counter, TA years, TB bars, TS slam, TT tiles, TX intro) are in m25/mt.py, examples in
   m25/specs.py; neon icons in kit.py + f25/icons.py, examples in f25/specs.py. Watermark "@factsnowyouknow" is automatic.
+- Quality & framing (Oriol insists): the engine draws every scene inside the platform safe zone (fx.SAFE_NEO / SAFE_MONEY)
+  and encodes at CRF 16. Keep all text, numbers and key visuals between y≈150 and y≈1480 and x≈60–960 of the 1080×1920
+  canvas AFTER the safe-zone scaling (TikTok/Reels buttons cover the right edge, captions cover the bottom ~420 px).
+  Nothing may be cut off, overlap, or sit tiny in a corner; main subject large and centred.
 - Check: `python3 short/<slug>.py still 0.2` and `still 0.8`, look at stills.jpg (no overlaps, text readable,
   first frame not black), then `python3 short/<slug>.py all`. Output: /home/claude/facts/out/<title>.mp4, 11–16 s, has audio.
 
@@ -48,8 +52,8 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
    title ≤100 chars ending "#shorts", description with hashtags, tags, category_id "27", made_for_kids false.
 3. TikTok + Instagram can't schedule: create ONE one-time scheduled task per slot (create_trigger, run_once_at = slot,
    Europe/Madrid) whose prompt is self-contained: publish <URL> to TikTok (`tiktok_organic_create_video_post`, account id,
-   caption with hashtags, is_ai_generated true) and Instagram (`instagram_create_video_post`, account id, caption,
-   is_ai_generated true, share_to_feed true), then append the result to posted.json in the repo and push.
+   caption with hashtags, is_ai_generated false) and Instagram (`instagram_create_video_post`, account id, caption,
+   is_ai_generated false, share_to_feed true). Oriol does NOT want the AI-generated label, then append the result to posted.json in the repo and push.
    If Instagram isn't connected, skip it and say so.
 4. Append each video to `posted.json`: {date, slot, slug, title, topic, style, file, youtube_id, tiktok, instagram}.
 

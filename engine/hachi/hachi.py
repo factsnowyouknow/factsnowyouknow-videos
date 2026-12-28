@@ -15,8 +15,8 @@ def stage(c, t, floor=True):
     if floor:
         g = cairo.LinearGradient(0, FY, 0, H)
         g.add_color_stop_rgba(0, 1, 1, 1, 0.05); g.add_color_stop_rgba(1, 1, 1, 1, 0.0)
-        c.rectangle(0, FY, W, H - FY); c.set_source(g); c.fill()
-        line(c, 0, FY, W, FY, WH, 2, 0.28, dash=[10, 12])
+        c.rectangle(-400, FY, W + 800, H - FY + 400); c.set_source(g); c.fill()
+        line(c, -400, FY, W + 400, FY, WH, 2, 0.28, dash=[10, 12])
 
 def spot(c, x, a=1.0, w0=70, w1=330, y1=FY):
     if a <= 0: return
