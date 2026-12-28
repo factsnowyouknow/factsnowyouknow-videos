@@ -1,8 +1,7 @@
 # NonStopStudy — daily TikTok autopilot
 
 NonStopStudy is Oriol's AI study app (quizzes from your notes, flashcards, oral practice marked by AI, study plans,
-outlines, set-book summaries; tutor called NonStopAI). Every day: **2 new promo videos**, made in **English and Spanish**
-(same idea, two languages). Oriol approved publishing automatically: never ask him first. Reports to him **in Catalan**.
+outlines, set-book summaries; tutor called NonStopAI). Every day: **2 promo videos in English** (Oriol, 2026-12-28: "for now only English"; Spanish is paused until he says otherwise). Oriol approved publishing automatically and gave permission for everything: never ask him for approval (except queue items marked pending_oriol, which he wants to see first). Reports to him **in Catalan**.
 
 This folder is separate from @factsnowyouknow: never post NonStopStudy videos to the "now you know" accounts, and never
 post factsnowyouknow videos to NonStopStudy.
@@ -19,11 +18,9 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
 ## 1. Accounts and languages
 - Windsor `get_connectors` → tiktok_organic. **English** videos go to the account named **"NonStopStudy"**
   (data from Dec 2026: the English posts there got 200–750 views; the Spanish one got 10, so this account is English).
-- **Spanish** videos go to a second TikTok account only if one is connected whose name contains "ES", "Español" or
-  "España" (e.g. "NonStopStudy ES"). If there is none yet, keep the Spanish file in `queue/es/` and mention it in the
-  report (Oriol may create @nonstopstudy.es and connect it in Windsor; when it appears, post the queued ones there first,
-  oldest first, max 2 a day).
-- Never mix languages on one account.
+- Spanish is paused: make English only. Never post Spanish to the English account.
+- Queue first: `queue/en/queue.json` lists prepared videos. Entries with status "approved" count as today's videos
+  (oldest first; set "posted" after posting). Entries "pending_oriol" are waiting for Oriol: don't post them, don't count them.
 
 ## 2. Posting times (analysis, every day)
 1. `get_fields` then `get_data` for tiktok_organic, account NonStopStudy, last 28 days (trial plan = max 28–30 days):
@@ -50,10 +47,10 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
 - Always Apple emojis (render.py fetches Apple PNGs automatically for any emoji in captions).
 
 ## 4. Build
-- Write `specs/YYYY-MM-DD.json` with 4 specs: `YYYY-MM-DD-EN-<slug>`, `YYYY-MM-DD-ES-<slug>` for each idea.
+- Write `specs/YYYY-MM-DD.json` with 2 specs: `YYYY-MM-DD-EN-<slug>`.
   Spec format is in render.py's docstring; examples in specs/examples.json (`mk` structure: scenes {img,d,pan,tap,tapT,pop},
   caps {t0,text,big}). `*word*` = yellow highlight.
-- Screenshots: `img/CATALOG.md`. English → `en_uni/…` or `en_batx/…`; Spanish → root names (Spanish exam-prep UI) or
+- Screenshots: `img/CATALOG.md`. English → prefer `en_uni/…` (captured from the LATEST app on 2026-12-28; use the newest look), `en_batx/…` is older; Spanish → root names (Spanish exam-prep UI) or
   `es_batx/…`. tap = [x 0–1, y 0–1 of the full screenshot]; pan = [from, to, t0, t1] scroll as fraction of image height.
 - Check framing before rendering: `STILLS=0.1,<mid>,<end-0.3> python3 render.py specs/DATE.json ID` and LOOK at the
   sheet: hook readable at 0.1 s, nothing cut off, caption ≤ 3 lines, emojis rendered, no empty screen. Fix and re-check.
@@ -63,12 +60,11 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
   Check duration 6–10 s and audio present (ffprobe).
 
 ## 5. Publish
-1. Copy English files to `nonstopstudy/videos/`, Spanish to `nonstopstudy/queue/es/` (or `videos/` if a Spanish account
-   exists), commit, `git pull --rebase` then `git push origin main` (the factsnowyouknow autopilot pushes to the same repo).
+1. Copy the files to `nonstopstudy/videos/`, commit, `git pull --rebase` then `git push origin main` (the factsnowyouknow autopilot pushes to the same repo).
    URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/nonstopstudy/videos/<file>`
 2. TikTok can't schedule: per slot create ONE one-time scheduled task (create_trigger, run_once_at = slot,
    Europe/Madrid, permission auto) whose prompt is self-contained: post <URL> with `tiktok_organic_create_video_post`,
-   account id of "NonStopStudy" (and the Spanish one with the Spanish URL if it exists), caption, is_ai_generated false
+   account id of "NonStopStudy", caption, is_ai_generated false
    (screen recordings, not AI imagery), then clone the repo, append the result to `nonstopstudy/posted.json`, pull --rebase, push.
 3. Caption: hook sentence + 1 line value + "Link in bio 📲" + 4–6 hashtags (#studytok #studywithme #studytips
    #exams #university #nonstopstudy; Spanish: #estudiar #oposiciones #selectividad #universidad #studytok #nonstopstudy).

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "2026-12-29-EN-notes-to-quiz",
+  "scenes": [
+   {
+    "img": "en_uni/results",
+    "d": 1.3,
+    "pop": true
+   },
+   {
+    "img": "en_uni/today",
+    "d": 1.4,
+    "tap": [
+     0.5,
+     0.2
+    ],
+    "tapT": 0.7
+   },
+   {
+    "img": "en_uni/tutor_paste",
+    "d": 1.5,
+    "pan": [
+     0,
+     0.18,
+     0.05,
+     0.8
+    ],
+    "tap": [
+     0.5,
+     0.815
+    ],
+    "tapT": 1.0
+   },
+   {
+    "img": "en_uni/q_wrong",
+    "d": 1.3,
+    "tap": [
+     0.5,
+     0.395
+    ],
+    "tapT": 0.35
+   },
+   {
+    "img": "en_uni/q_explain",
+    "d": 1.9,
+    "pan": [
+     0,
+     0.26,
+     0.2,
+     1.6
+    ]
+   },
+   {
+    "img": "en_uni/results",
+    "d": 1.4,
+    "pop": true
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "POV: you stopped *re-reading* your notes 📚",
+    "big": true
+   },
+   {
+    "t0": 1.3,
+    "text": "Snap your notes 📸"
+   },
+   {
+    "t0": 2.7,
+    "text": "AI turns them into a *quiz* ⚡️"
+   },
+   {
+    "t0": 4.2,
+    "text": "Get one wrong? 😬"
+   },
+   {
+    "t0": 5.5,
+    "text": "It explains *why* + a memory trick 🧠"
+   },
+   {
+    "t0": 7.4,
+    "text": "Now it actually sticks ✅"
+   }
+  ]
+ }
+]
