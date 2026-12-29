@@ -83,5 +83,71 @@
     "text": "Now it actually sticks ✅"
    }
   ]
+ },
+ {
+  "id": "2026-12-29-EN-stop-silent-revision",
+  "scenes": [
+   {
+    "img": "en_uni/oral_eval",
+    "d": 1.5,
+    "pan": [
+     0.3,
+     0.32,
+     0,
+     1.5
+    ]
+   },
+   {
+    "img": "en_uni/oral0",
+    "d": 1.2,
+    "tap": [
+     0.5,
+     0.755
+    ],
+    "tapT": 0.8
+   },
+   {
+    "img": "en_uni/oral1",
+    "d": 1.0
+   },
+   {
+    "img": "en_uni/oral_typing",
+    "d": 1.0
+   },
+   {
+    "img": "en_uni/oral_eval",
+    "d": 2.3,
+    "pan": [
+     0.3,
+     0.45,
+     0.2,
+     2.0
+    ],
+    "pop": true
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "*Stop* revising in silence 🤫",
+    "big": true
+   },
+   {
+    "t0": 1.5,
+    "text": "Say the topic out loud 🎤"
+   },
+   {
+    "t0": 2.7,
+    "text": "Like it's the real exam ⏱️"
+   },
+   {
+    "t0": 3.7,
+    "text": "It writes down what you say ✍️"
+   },
+   {
+    "t0": 4.7,
+    "text": "NonStopAI marks it + says what you *missed* ✅"
+   }
+  ]
  }
 ]
