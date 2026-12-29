@@ -26,7 +26,7 @@
  },
  {
   "date": "2026-12-29",
-  "slot": "10:30",
+  "slot": "10:07",
   "slug": "taller-in-the-morning",
   "title": "You're about 1 cm taller every morning",
   "topic": "height drops ~1 cm over the day (spinal discs lose fluid), restored overnight",
@@ -37,14 +37,15 @@
   "experiment": false,
   "file": "videos/2026-12-29-taller-in-the-morning.mp4",
   "youtube_id": null,
-  "tiktok": "pending",
-  "instagram": "pending",
+  "tiktok": "posted 2026-12-29 10:07 (no id returned)",
+  "instagram": "18010787211008340",
   "caption": "You're about 1 cm taller every morning 📏😴 Gravity squeezes the discs in your spine all day… and they refill while you sleep. Follow for more! #facts #humanbody #science #didyouknow #funfacts #nowyouknow #fyp",
   "sources": [
    "scienceblog.com measurably-taller (17 mm, ~1 cm)",
    "pubmed 24099165 (disc fluid loss)",
    "nzherald (15 mm, disc compression)"
-  ]
+  ],
+  "note": "Posted directly from the daily run (scheduled-task creation was blocked)."
  },
  {
   "date": "2026-12-29",
