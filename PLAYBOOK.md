@@ -20,7 +20,7 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 4. With little data (<15 posts), use research defaults in the AUDIENCE's local time. The content is English, so assume a
    mostly US/UK audience unless the data shows otherwise: TikTok best 6–11 pm daily (weekend mornings too), Shorts 4–7 pm,
    Reels 6–9 pm (Buffer/Sprout 2026). Default Madrid slots if no data: 13:30, 19:30, 01:30.
-5. Slots must be ≥3 h apart and at least 90 min after the run starts. Write the reasoning to `schedule-log.md`.
+5. Slots are 3 of the publisher's run times (12:27, 15:27, 18:27, 22:27 Madrid). Write the reasoning to `schedule-log.md`.
 
 ## 1b. Queue (no approval needed)
 - Oriol (2026-12-28): publish ALL videos yourself, never ask him for approval first.
@@ -89,11 +89,12 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
    day's strongest video to YouTube; the other 2 go to TikTok + Instagram only. If Oriol upgrades Windsor, upload all 3.
    YouTube now: `youtube_upload_video` privacy_status "private" + `publish_at` = slot time (ISO with +01:00 / +02:00),
    title ≤100 chars ending "#shorts", description with hashtags, tags, category_id "27", made_for_kids false.
-3. TikTok + Instagram can't schedule: create ONE one-time scheduled task per slot (create_trigger, run_once_at = slot,
-   Europe/Madrid) whose prompt is self-contained: publish <URL> to TikTok (`tiktok_organic_create_video_post`, account id,
-   caption with hashtags, is_ai_generated false) and Instagram (`instagram_create_video_post`, account id, caption,
-   is_ai_generated false, share_to_feed true). Oriol does NOT want the AI-generated label, then append the result to posted.json in the repo and push.
-   If Instagram isn't connected, skip it and say so.
+3. TikTok + Instagram can't schedule, and a scheduled run can't create one-time tasks (blocked without approval).
+   So (Oriol, 2026-12-29: always publish, never wait for approval) put each video in `queue/queue.json` with status
+   "approved", "slot_date" (YYYY-MM-DD), "slot" (one of 12:27 / 15:27 / 18:27 / 22:27 Madrid), "file", "slug", "title", "caption".
+   The recurring task "@factsnowyouknow publicador de la cola" runs at those times, publishes one due entry per run to
+   TikTok "now you know" + Instagram "factsnowuknow" (is_ai_generated false, share_to_feed true; Oriol does NOT want the AI label),
+   sets it "posted" and records the result in posted.json.
 4. Append each video to `posted.json`: {date, slot, slug, title, topic, style, file, youtube_id, tiktok, instagram}.
 
 ## 5. Housekeeping
