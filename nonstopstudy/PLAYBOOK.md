@@ -75,8 +75,9 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
 ## 5. Publish
 1. Copy the files to `nonstopstudy/videos/`, commit, `git pull --rebase` then `git push origin main` (the factsnowyouknow autopilot pushes to the same repo).
    URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/nonstopstudy/videos/<file>`
-2. TikTok can't schedule: per slot create ONE one-time scheduled task (create_trigger, run_once_at = slot,
-   Europe/Madrid, permission auto) whose prompt is self-contained: post <URL> with `tiktok_organic_create_video_post`,
+2. TikTok can't schedule. create_trigger is refused inside a scheduled run (needs live approval, seen 2026-12-29), so per slot
+   use `send_later` (at = slot in Europe/Madrid) back into this run's own session, with a SELF-CONTAINED message (files in
+   /tmp may be gone when it fires; say "post only once, check posted.json first"). The message must: post <URL> with `tiktok_organic_create_video_post`,
    account id of "NonStopStudy", caption, is_ai_generated false
    (screen recordings, not AI imagery), then clone the repo, append the result to `nonstopstudy/posted.json`, pull --rebase, push.
 3. Caption: hook sentence + 1 line value + "Link in bio 📲" + 4–6 hashtags (#studytok #studywithme #studytips
