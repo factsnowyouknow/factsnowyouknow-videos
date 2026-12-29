@@ -5,5 +5,29 @@
   "topic": "Apollo footprints last millions of years",
   "style": "neon",
   "status": "posted"
+ },
+ {
+  "file": "videos/2026-12-29-janitor-8-million.mp4",
+  "slug": "janitor-8-million",
+  "title": "A janitor quietly saved $8 million",
+  "caption": "A janitor quietly saved $8 million 🤫💰 Ronald Read pumped gas, mopped floors, drove a used car… and bought stocks he never sold. He left $6M to his town's hospital and library. Succeed quietly. #money #investing #quietwealth #stocks #moneyfacts #facts #nowyouknow #fyp",
+  "topic": "Ronald Read: gas attendant/janitor, ~$8M in dividend stocks, left $4.8M hospital + $1.2M library",
+  "style": "money",
+  "hook_type": "aspirational",
+  "topic_area": "money",
+  "status": "approved",
+  "note": "Made 2026-12-29; TikTok+Instagram not yet posted (scheduling blocked). Post to TikTok 'now you know' + Instagram only; YouTube already scheduled (kCOJW168KOk). Update the existing posted.json entry (slug, date 2026-12-29) instead of adding a new one."
+ },
+ {
+  "file": "videos/2026-12-29-bulls-cant-see-red.mp4",
+  "slug": "bulls-cant-see-red",
+  "title": "Bulls can't even see red",
+  "caption": "Bulls can't even see red 🐂❌ Cattle are colorblind to red. In tests they charged red, blue and white flags alike: it's the cape's MOVEMENT that sets them off. #animals #bulls #mythbusting #facts #didyouknow #funfacts #nowyouknow #fyp",
+  "topic": "cattle colorblind to red; MythBusters bulls charged red/blue/white alike; movement triggers charge",
+  "style": "neon",
+  "hook_type": "myth_bust",
+  "topic_area": "animals",
+  "status": "approved",
+  "note": "Made 2026-12-29; TikTok+Instagram not yet posted (scheduling blocked). Post to TikTok 'now you know' + Instagram only; not on YouTube yet. Update the existing posted.json entry (slug, date 2026-12-29) instead of adding a new one."
  }
 ]

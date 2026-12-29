@@ -23,5 +23,69 @@
   "tiktok": "posted (no id returned)",
   "instagram": "18103271405115476",
   "note": "YouTube skipped: Windsor free plan = 1 YouTube upload/day, already used"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "10:30",
+  "slug": "taller-in-the-morning",
+  "title": "You're about 1 cm taller every morning",
+  "topic": "height drops ~1 cm over the day (spinal discs lose fluid), restored overnight",
+  "style": "neon",
+  "hook_type": "you_framing",
+  "topic_area": "human_body",
+  "duration": 12.9,
+  "experiment": false,
+  "file": "videos/2026-12-29-taller-in-the-morning.mp4",
+  "youtube_id": null,
+  "tiktok": "pending",
+  "instagram": "pending",
+  "caption": "You're about 1 cm taller every morning 📏😴 Gravity squeezes the discs in your spine all day… and they refill while you sleep. Follow for more! #facts #humanbody #science #didyouknow #funfacts #nowyouknow #fyp",
+  "sources": [
+   "scienceblog.com measurably-taller (17 mm, ~1 cm)",
+   "pubmed 24099165 (disc fluid loss)",
+   "nzherald (15 mm, disc compression)"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "18:30",
+  "slug": "janitor-8-million",
+  "title": "A janitor quietly saved $8 million",
+  "topic": "Ronald Read: gas attendant/janitor, ~$8M in dividend stocks, left $4.8M hospital + $1.2M library",
+  "style": "money",
+  "hook_type": "aspirational",
+  "topic_area": "money",
+  "duration": 14.9,
+  "experiment": false,
+  "file": "videos/2026-12-29-janitor-8-million.mp4",
+  "youtube_id": "kCOJW168KOk",
+  "tiktok": "pending",
+  "instagram": "pending",
+  "caption": "A janitor quietly saved $8 million 🤫💰 Ronald Read pumped gas, mopped floors, drove a used car… and bought stocks he never sold. He left $6M to his town's hospital and library. Succeed quietly. #money #investing #quietwealth #stocks #moneyfacts #facts #nowyouknow #fyp",
+  "sources": [
+   "en.wikipedia.org/wiki/Ronald_Read_(philanthropist)",
+   "cnbc.com 2016/08/29 janitor 8 million"
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "22:30",
+  "slug": "bulls-cant-see-red",
+  "title": "Bulls can't even see red",
+  "topic": "cattle colorblind to red; MythBusters bulls charged red/blue/white alike; movement triggers charge",
+  "style": "neon",
+  "hook_type": "myth_bust",
+  "topic_area": "animals",
+  "duration": 13.5,
+  "experiment": true,
+  "file": "videos/2026-12-29-bulls-cant-see-red.mp4",
+  "youtube_id": null,
+  "tiktok": "pending",
+  "instagram": "pending",
+  "caption": "Bulls can't even see red 🐂❌ Cattle are colorblind to red. In tests they charged red, blue and white flags alike: it's the cape's MOVEMENT that sets them off. #animals #bulls #mythbusting #facts #didyouknow #funfacts #nowyouknow #fyp",
+  "sources": [
+   "livescience.com/33700-bulls-charge-red.html",
+   "ripleys.com bulls-seeing-red"
+  ]
  }
 ]
