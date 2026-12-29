@@ -14,5 +14,21 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-29T16:31:19Z"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "21:30 Europe/Madrid",
+  "lang": "en",
+  "id": "2026-12-29-EN-stop-silent-revision",
+  "hook": "Stop revising in silence 🤫",
+  "hook_type": "mistake/stop-doing+result-first",
+  "feature": "oral practice marked by AI",
+  "duration": 7.0,
+  "scenes": 5,
+  "experiment": "E2",
+  "file": "videos/2026-12-29-EN-stop-silent-revision.mp4",
+  "tiktok_account": "NonStopStudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2026-12-29T20:31:27Z"
  }
 ]
