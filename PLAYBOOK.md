@@ -70,6 +70,14 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
   e.g. `E(scene, ("1f9e0", 540, 900, 260))`; code points from emoji-data (img-apple-160).
 
 ## 3. Make each video
+- MINIMUM LEVEL (Oriol, 2026-12-29, after calling the first janitor video "horrible"): use `engine/short/secret.py` as the
+  reference. A video is NOT publishable if it is a black screen with one or two still emojis and labels.
+  - Every shot is a full-frame illustrated set (background, middle, foreground), never empty black; something always moves.
+  - Tell a story: hook that opens a question, build-up, reveal in the last third, ending that invites a comment. For story
+    videos do NOT give away the payoff number in the first second (this overrides the general "payoff first" rule there).
+  - New shot or strong visual change every 1.5-3 s. Show the idea with a visual metaphor (e.g. money vault growing under
+    the street), don't list words. Characters with emoji faces and drawn bodies. 12-21 s.
+  - Look at a contact sheet of the finished video; if any shot looks empty or static, redo it before publishing.
 - Folder: /home/claude/facts/short/<slug>/ with `lines.txt` (one sentence per line, last line "Follow for more.").
 - Voice: `python3 /home/claude/facts/voice.py /home/claude/facts/short/<slug> 1.15`
 - Script: copy `short/brain.py` (neon style) or `short/vanish.py` (money style) to `short/<slug>.py`, change scenes,
