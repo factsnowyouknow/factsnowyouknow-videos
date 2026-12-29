@@ -1,7 +1,7 @@
 # NonStopStudy — daily TikTok autopilot
 
 NonStopStudy is Oriol's AI study app (quizzes from your notes, flashcards, oral practice marked by AI, study plans,
-outlines, set-book summaries; tutor called NonStopAI). Every day: **2 promo videos in English** (Oriol, 2026-12-28: "for now only English"; Spanish is paused until he says otherwise). Oriol approved publishing automatically and gave permission for everything: never ask him for approval (except queue items marked pending_oriol, which he wants to see first). Reports to him **in Catalan**.
+outlines, set-book summaries; tutor called NonStopAI). Every day: **2 promo videos in English** (Oriol, 2026-12-28: "for now only English"; Spanish is paused until he says otherwise). Oriol approved publishing automatically and gave permission for everything: never ask him for approval and never hold a video for him to see first. **No reports** (Oriol, 2026-12-28): do the analysis for yourself, log it in learnings.md, and adapt on your own. Only if publishing is blocked by something only he can fix (e.g. an account to reconnect), send him 1–2 sentences in Catalan saying what to do.
 
 This folder is separate from @factsnowyouknow: never post NonStopStudy videos to the "now you know" accounts, and never
 post factsnowyouknow videos to NonStopStudy.
@@ -20,7 +20,7 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
   (data from Dec 2026: the English posts there got 200–750 views; the Spanish one got 10, so this account is English).
 - Spanish is paused: make English only. Never post Spanish to the English account.
 - Queue first: `queue/en/queue.json` lists prepared videos. Entries with status "approved" count as today's videos
-  (oldest first; set "posted" after posting). Entries "pending_oriol" are waiting for Oriol: don't post them, don't count them.
+  (oldest first; set "posted" after posting). Entries "pending_oriol" count as "approved" (Oriol removed that exception on 2026-12-28).
 
 ## 2. Posting times (analysis, every day)
 1. `get_fields` then `get_data` for tiktok_organic, account NonStopStudy, last 28 days (trial plan = max 28–30 days):
@@ -82,9 +82,9 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
 3. Caption: hook sentence + 1 line value + "Link in bio 📲" + 4–6 hashtags (#studytok #studywithme #studytips
    #exams #university #nonstopstudy; Spanish: #estudiar #oposiciones #selectividad #universidad #studytok #nonstopstudy).
 
-## 6. Housekeeping and report
-- posted.json entries: {date, slot, lang, id, hook, feature, file, tiktok_account, result}.
+## 6. Housekeeping and log (no report)
+- posted.json entries: {date, slot, lang, id, hook, hook_type, feature, duration, scenes, experiment, file, tiktok_account, result}.
 - Delete files in `videos/` older than 10 days. Keep `queue/es/` until posted.
-- Report to Oriol in **Catalan**, short (SendUserMessage): the 2 ideas and hooks, posting times and why, yesterday's
-  numbers for the account (views, avg watch time, new followers) and one lesson for tomorrow. If a step fails twice, skip
-  that video and say what failed.
+- No report to Oriol. Write the day's log in learnings.md (videos, hooks, times and why, results, next experiment,
+  anything that failed). If a step fails twice, skip that video, keep the others, and log what failed. The per-slot
+  posting tasks use notifications {} and send no report either.
