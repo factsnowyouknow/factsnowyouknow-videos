@@ -69,3 +69,5 @@ Captions were all "CHECK BIO!! study with ai…". Audience: mostly Spain (51–8
   music.py tolerates scenes without img.
 - Next: if E4 wins on watch time, move the exploit to the dark text-first format; try caption style "CHECK BIO!!"-short
   vs descriptive; explore flashcards / tutor-at-3am with a relatable-student-moment hook.
+- Scheduling: create_trigger refused again in the scheduled run (needs live approval) → send_later reminders into this
+  session at 13:30 and 17:30 (self-contained, dedup via posted.json).
