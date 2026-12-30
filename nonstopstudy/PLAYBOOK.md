@@ -43,21 +43,37 @@ Test: `STILLS=0.1,3 python3 render.py specs/examples.json 04-EN-flashcards` → 
 6. Every Monday add a short "Weekly review" section: top 3 videos and why, what to stop, what to double down on.
 7. Store in posted.json for every post: hook_type, feature, duration, scenes, slot, experiment id.
 
-## 3. What to make (the hook is everything)
-- Dec 2026 data: average watch time 1.2–3.6 s, so people swipe in the first 2 seconds. The FIRST frame must show a big,
-  relatable hook (caption t0=0, "big":true, ≤ 9 words, one *highlighted* word, 1 Apple emoji). Patterns that work for
-  study apps: pain point ("3 exams this week and you haven't started?"), POV ("POV: you finally stopped re-reading your
-  notes"), curiosity ("This is why you forget everything you study"), challenge ("Your notes → a quiz in 10 seconds").
-- 6–9 s total, 4–6 scenes, a caption change every 1.2–2 s, a tap or pan in most scenes, end on a "pop" result scene that
-  loops back to the start. Show the product working (screenshot sequence), not a slideshow of menus.
-- One feature per video. Rotate: notes→quiz (snap/paste), mistake explained, flashcards, oral marked by AI, exam plan,
-  5-minute review, outline, tutor chat at 3 am, streaks/levels, set books. Vary audience: university, high school,
-  exam prep (Spanish "oposiciones" only in Spanish videos).
-- Never repeat a hook: check `posted.json` and `specs/*.json`. The `specs/examples.json` videos were made earlier and may
-  already be posted: use them as style references only.
-- Honest claims only (no fake reviews, no "100% pass", no invented numbers). The app is not on the App Store yet:
-  CTA in captions = "link in bio" / "coming soon".
-- Always Apple emojis (render.py fetches Apple PNGs automatically for any emoji in captions).
+## 3. What to make (changed 2026-12-30 after the data review — read this first)
+**Data (Windsor, 12-26 → 12-30):** Oriol's own posts with a REAL photo of a study desk/notes and one short relatable line
+in TikTok's native white text got 10–114 likes and 2.5–4 s average watch. Every autopilot video in the
+"white/dark card with app screenshots" format got 0–2 likes, 0.7–1.1 s average watch and ~60–80 views. The app-demo
+look reads as an ad and people swipe in under a second. So:
+
+**Default format = "aes" (study-aesthetic photo), at least 1 of the 2 daily videos, ideally both:**
+- Background = a real photo from `img/aes/` (Oriol's own study photos; never stock, never AI-generated, never a photo
+  with text already burnt in). Full screen, slow Ken Burns zoom (`zoom`), 1–3 photos, 2–3 s each.
+- Text = ONE relatable student line, lower-case, TikTok native look (white, medium weight, centred, `\n` for line
+  breaks), ≤ 14 words, max 1 Apple emoji. Feelings, not features: "me promising myself I'll start tomorrow 🫠",
+  "3 exams in 5 days and I'm still choosing a pen colour", "the library at 8 am vs me at 8 am".
+- A second line may turn it towards the app in plain words ("until an app started telling me what to do each day").
+- End card (1.5–1.8 s): `end` with a phone showing ONE app screenshot + "NonStopStudy / link in bio". The app appears
+  only at the end — never in the first 3 seconds.
+- 5–8 s total. Music = lofi.py (automatic for tpl "aes").
+- Spec example:
+  `{"id":"…","tpl":"aes","scenes":[{"bg":"aes/desk_night_01","d":2.6,"zoom":[1.02,1.1]},{"bg":"aes/notes_02","d":2.6,"zoom":[1.1,1.03],"dx":-10}],
+    "caps":[{"t0":0,"text":"me promising myself\nI'll start studying tomorrow 🫠"},{"t0":2.6,"text":"until an app started\ntelling me what to study each day 📚"}],
+    "end":{"img":"en_uni/today","d":1.8,"label":"NonStopStudy","sub":"link in bio"}}`
+- Never reuse the same photo two days running; track it in posted.json ("bg").
+- If `img/aes/` has fewer than 6 photos, post only ONE video that day (the old card format, dark text-first hook,
+  ≤ 6 s) and remind Oriol in the report that the photo library is missing.
+
+**Old card format (tpl.html):** at most 1 per day and only as an EXPLORE test, dark theme, text-only first 1.3 s.
+
+**Captions:** short and human, like Oriol's: 1 line + a question that invites comments ("what's your worst study
+habit?") + 3–4 hashtags (#studytok #studywithme #university #nonstopstudy). No long feature descriptions.
+
+**General rules (unchanged):** honest claims only (no fake reviews, no "100% pass", no invented numbers); the app is not
+on the App Store yet, CTA = "link in bio"; never repeat a hook (check posted.json and specs/*.json); always Apple emojis.
 
 ## 4. Build
 - Write `specs/YYYY-MM-DD.json` with 2 specs: `YYYY-MM-DD-EN-<slug>`.

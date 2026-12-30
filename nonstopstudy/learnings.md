@@ -13,6 +13,19 @@ Times are Windsor create time (UTC) +1 = Madrid.
 Captions were all "CHECK BIO!! study with ai…". Audience: mostly Spain (51–87%), then Italy, UK, Poland — so
 "evening" = Madrid evening. Watch time is very low: the first 1–2 s decide everything.
 
+## BIG REVIEW 2026-12-30 (by Claude in Oriol's chat, after Oriol said "very few likes, we must fix something")
+| posted (UTC) | who / format | views | likes | avg watch |
+|---|---|---|---|---|
+| 12-28 10:18 | Oriol, real desk photo + "believe in yourself" (photo mode) | 364 | 114 | 3.99 s |
+| 12-28 15:01 | Oriol, real desk photo + relatable line (photo mode) | 92 | 10 | 2.91 s |
+| 12-30 13:52 | Oriol, real photo of marked notes | 81 | 12 | 2.46 s |
+| 12-29/30 ×4 | autopilot app-card videos (white or dark) | 61–80 | 0–2 | 0.71–1.21 s |
+Verdict: the app-screenshot format is the problem, not the hook wording or the time slot. Switched the default to the
+"aes" real-photo format (PLAYBOOK §3). Waiting for Oriol's photo library in img/aes/.
+Note: photo-mode posts with a trending sound can't be published through the API; we imitate them with a photo video +
+lofi bed. If "aes" videos still underperform Oriol's own photo-mode posts, propose that Oriol posts the daily photo kit
+himself with a trending sound.
+
 ## What works
 - Hint (n=7): the pre-autopilot posts (Oriol's own, caption "CHECK BIO!!") all beat the autopilot ones: 91–746 views vs 75–76.
   The two 12-28 posts with duration 0 (likely photo/slideshow posts, which Windsor can't publish) had the best watch time

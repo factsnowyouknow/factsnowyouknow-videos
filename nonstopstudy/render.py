@@ -43,7 +43,10 @@ def fetch_emoji(e):
 
 
 def render(pg, spec, stills=None):
-    for c in spec["caps"]:
+    want = os.path.join(HERE, "aes.html" if spec.get("tpl") == "aes" else "tpl.html")
+    if not pg.url.endswith(os.path.basename(want)):
+        pg.goto("file://" + want); pg.wait_for_timeout(500)
+    for c in spec["caps"] + ([{"text": spec["end"].get("label", "")}] if spec.get("end") else []):
         for e in emojis(c["text"]): fetch_emoji(e)
     total = pg.evaluate("s=>setup(s)", spec); pg.wait_for_timeout(400)
     pg.evaluate("()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))")
@@ -69,7 +72,7 @@ def render(pg, spec, stills=None):
     if ff.returncode: raise SystemExit("ffmpeg video failed")
     js = f"/tmp/{spec['id']}.spec.json"; json.dump([spec], open(js, "w"), ensure_ascii=False)
     wav = f"/tmp/{spec['id']}.wav"
-    subprocess.run(["python3", os.path.join(HERE, "music.py"), js, spec["id"], wav], check=True)
+    subprocess.run(["python3", os.path.join(HERE, "lofi.py" if spec.get("tpl") == "aes" else "music.py"), js, spec["id"], wav], check=True)
     final = os.path.join(OUT, spec["id"] + ".mp4"); tmp = final + ".part.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vid, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", tmp], check=True)
