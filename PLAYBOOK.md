@@ -105,6 +105,18 @@ Best evidence: "you" body fact (taller) = most likes on both apps; story format 
 - Check: `python3 short/<slug>.py still 0.2` and `still 0.8`, look at stills.jpg (no overlaps, text readable,
   first frame not black), then `python3 short/<slug>.py all`. Output: /home/claude/facts/out/<title>.mp4, 11–16 s, has audio.
 
+## 3b. Seamless loop + voice (Oriol 2026-12-30)
+- Every video must LOOP without the viewer noticing: no "Follow for more" end card. The last voice line is the start of a
+  sentence that the first line completes (e.g. last: "And scientists think that's because..." -> first: "foxes might hunt
+  using Earth's magnetic field."). The last frame must match the first frame (end on the opening shot/layout, e.g. play
+  the opening scene's camera move backwards, or return all elements to their starting positions). Music must wrap: render
+  it longer and crossfade the overflow onto the start. No fade-in/out of music or picture at either end.
+  Check: first and last frame nearly identical (mean abs diff < 5), audio level at start ~= end.
+- Voice: engine/voice.py (am_eric 0.7 + am_liam 0.3, speed 1.05, no echo): curious storyteller tone. Write lines like a
+  story told to a friend: short phrases, "..." for suspense, questions ("Any other direction?"), numbers in words.
+- 3D style (Blender, `pip install bpy`, Cycles CPU, no GPU): see /3d in this repo when present. ~3–8 s per frame at 42%
+  resolution, so keep 3D shots short and reuse renders.
+
 ## 4. Publish
 1. Copy to `videos/YYYY-MM-DD-<slug>.mp4` in the repo, commit, `git push origin main`.
    Public URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/videos/<file>`
