@@ -82,5 +82,19 @@
     "slot_date": "2026-12-31",
     "slot": "12:27",
     "note": "Oriol 2026-12-30: publish this one next. First 3D (Blender) + seamless loop + new voice. Moved from 22:27 (nights perform worst) to tomorrow 12:27, still the next post. Also upload to YouTube tomorrow if the daily upload is free."
+  },
+  {
+    "file": "videos/2026-12-31-octopus-three-hearts.mp4",
+    "slug": "octopus-three-hearts",
+    "title": "An octopus has three hearts",
+    "caption": "An octopus has THREE hearts… and blue blood 🐙💙 Two pump blood through the gills, one to the body, and that main heart stops when it swims. That's why they'd rather crawl! Did you know this? 👇 #octopus #animals #ocean #science #facts #didyouknow #nowyouknow #fyp",
+    "topic": "Octopus: 3 hearts (2 branchial, 1 systemic), copper-based blue blood (hemocyanin); systemic heart stops while swimming -> prefer crawling (Smithsonian, Shedd Aquarium)",
+    "style": "3d_blender_loop",
+    "hook_type": "shock_number",
+    "topic_area": "animals",
+    "status": "approved",
+    "slot_date": "2026-12-31",
+    "slot": "15:27",
+    "note": "Made 2026-12-30 evening, sent to Oriol. YouTube: Oriol uploads it himself."
   }
 ]
