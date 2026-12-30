@@ -6,3 +6,9 @@ Median views by Madrid hour: 08h 1071 (1 post), 10h 862 (2), 11h 917 (3), 12h 79
 Spread is narrow (~700–900): hour matters less than content right now; every slot gets a similar baseline push.
 Plan: 12:30 (proven 11–12h window), 18:30 (proven 18h, best video ever; US-East 12:30 lunch) and 22:30 as the explore slot (never tested; 16:30 US-East / 13:30 US-West, research default for Shorts/TikTok).
 What happened: creating the one-time publishing tasks was blocked in this run (scheduled task creation needs Oriol's approval in chat). So "taller" was published directly from this run in the morning window; janitor + bulls queued (see queue.json) and YouTube janitor scheduled 18:30 natively.
+
+## 2026-12-30
+Data: TikTok "now you know" 28 d, 27 videos (median 729 views); Instagram 4 reels (129–157 views each).
+By Madrid hour: 10–12h steady (705–929), 15h mixed (621/645/1490), 18h 676–2238 (best video ever + janitor-secret 729), 22h only 1 test: bulls 525 after ~11 h (lowest of the autopilot so far, but still young).
+Plan: 12:27 (proven late-morning window, human-body video), 18:27 (proven 18h, money story = strongest), 15:27 = exploration slot (only 1 outlier there; tests the history/comparison experiment). 22:27 dropped for now (one weak result; re-test later).
+YouTube: upload refused (daily limit already used by janitor-secret, which goes public 18:30 today).
