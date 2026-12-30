@@ -1,0 +1,28 @@
+# 3D story style (Blender) — the DEFAULT style since 2026-12-30 (Oriol)
+
+Reference look: stylised 3D story told by a narrator (like the "fox" video, 3d/fox/), word-by-word captions (2–3 words,
+white Inter Black with dark outline + soft shadow, y≈1290), a cut every 1.5–3 s, low/wide-angle cameras with slow push-ins,
+bright saturated lighting (blue sky gradient, warm sun, AgX Punchy, exposure +0.5). Apple emojis pop in near the top.
+Big stat overlays (green good / red bad) when there's a number. @factsnowyouknow watermark centred, semi-transparent.
+
+## Pipeline (see 3d/fox/ for a complete, working example)
+1. `pip install --break-system-packages bpy` (Blender 5.x as a Python module). Only Cycles CPU works (no GPU: EEVEE fails).
+2. Script lines (lines.txt) -> `python3 engine/voice.py <dir>` -> durations. Plan scenes to the voice.
+3. `scene.py <scene> still 0.3 [frame]` for quick checks of EVERY scene (fix framing first!), then
+   `scene.py <scene> anim 0.42` per scene. Settings: samples 6, denoise, adaptive 0.06, bounces 3, persistent data.
+   Cost: ~3–8 s/frame at 0.42 res -> keep a video ≤ ~450 rendered frames; run renders with run_in_background and poll.
+   Reuse: time-stretch frames (comp2.py src_frame blends neighbours) instead of re-rendering to fit the voice.
+4. comp2.py: upscale to 1080x1920 + sharpen + vignette, captions, emojis, stat overlays, watermark, audio, concat.
+
+## Seamless loop (mandatory)
+- Last voice line starts a sentence the first line completes ("And scientists think that's because..." -> "foxes might...").
+- Last scene = the opening shot's frames played backwards, so the final frame == the first frame. No end card, no fades.
+- Music rendered longer and the overflow crossfaded onto the start (comp2.audio).
+
+## Assets / licences
+- Only CC0 or CC-BY assets, or models built procedurally in the script (preferred: primitives, low-poly, procedural
+  materials — see moon3d.py for a procedural Moon). CC-BY assets MUST be credited in the caption.
+- 3d/assets/Fox.glb: Khronos glTF-Sample-Assets "Fox" — model PixelMannen (CC0), rigging & animation tomkranis (CC BY 4.0),
+  glTF conversion @AsoboStudio & @scurest (CC BY 4.0). Animations: Survey, Walk, Run.
+- More rigged/animated CC0/CC-BY glTF models: github.com/KhronosGroup/glTF-Sample-Assets (raw.githubusercontent.com works).
+- Never copy other creators' characters, logos or branded designs.

@@ -22,6 +22,14 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
    Reels 6–9 pm (Buffer/Sprout 2026). Default Madrid slots if no data: 13:30, 19:30, 01:30.
 5. Slots are 3 of the publisher's run times (12:27, 15:27, 18:27, 22:27 Madrid). Write the reasoning to `schedule-log.md`.
 
+## 0. STYLE (Oriol 2026-12-30): every video is now 3D (Blender), looping, with the curious voice
+- Read 3d/README.md first and build each video like 3d/fox/ (copy it as a template: scene.py, comp2.py).
+- Order of work: write + verify all 3 scripts and voices, check stills of every scene of every video, THEN start renders
+  in the background one video at a time; compose each as soon as its frames exist; queue it. If a video can't be
+  rendered in time for its slot, queue it for the next free slot instead of rushing it.
+- Slots: daytime only (12:27, 15:27, 18:27). Oriol says nights don't work and the data agrees (22h was the weakest);
+  only test 22:27 again if the data later shows night posts doing well.
+
 ## 1b. Queue (no approval needed)
 - Oriol (2026-12-28): publish ALL videos yourself, never ask him for approval first.
 - `queue/queue.json` holds videos made in advance. Use every entry whose status is "approved" or "pending_review"
