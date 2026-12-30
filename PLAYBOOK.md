@@ -131,6 +131,12 @@ Best evidence: "you" body fact (taller) = most likes on both apps; story format 
 - 3D style (Blender, `pip install bpy`, Cycles CPU, no GPU): see /3d in this repo when present. ~3–8 s per frame at 42%
   resolution, so keep 3D shots short and reuse renders.
 
+## 3c. YouTube split (Oriol 2026-12-30)
+- Every queue entry gets "youtube": "claude" (exactly ONE per slot_date: the strongest) or "oriol" (he uploads it himself).
+- The daily task "@factsnowyouknow subida a YouTube" (09:23 Madrid, after Windsor's daily quota resets at 09:00) uploads
+  today's "claude" entry as private with publish_at = its slot and writes the id back as "youtube_id". Don't upload
+  YouTube from the autopilot before 09:00 (the quota hasn't reset yet).
+
 ## 4. Publish
 1. Copy to `videos/YYYY-MM-DD-<slug>.mp4` in the repo, commit, `git push origin main`.
    Public URL: `https://raw.githubusercontent.com/factsnowyouknow/factsnowyouknow-videos/main/videos/<file>`
