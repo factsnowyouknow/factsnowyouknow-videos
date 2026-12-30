@@ -32,5 +32,17 @@
   "scenes": 5,
   "experiment": "E3",
   "caption": "Stop highlighting the whole page 🖍️ Paste or snap your notes, NonStopAI turns them into a quiz. Testing yourself is what makes it stick. Link in bio 📲 #studytok #studytips #studywithme #exams #university #nonstopstudy"
+ },
+ {
+  "id": "2026-12-31-EN-aes-start-tomorrow",
+  "file": "nonstopstudy/queue/en/2026-12-31-EN-aes-start-tomorrow.mp4",
+  "status": "approved",
+  "format": "aes",
+  "bg": [
+   "desk_night_papers_01",
+   "desk_lamp_warm_01"
+  ],
+  "caption": "be honest… how many times have you said \"tomorrow\" this week? 🫠 #studytok #studywithme #university #nonstopstudy",
+  "note": "first video in the new real-photo format (2026-12-30 review)"
  }
 ]

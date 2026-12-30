@@ -50,8 +50,10 @@ in TikTok's native white text got 10–114 likes and 2.5–4 s average watch. Ev
 look reads as an ad and people swipe in under a second. So:
 
 **Default format = "aes" (study-aesthetic photo), at least 1 of the 2 daily videos, ideally both:**
-- Background = a real photo from `img/aes/` (Oriol's own study photos; never stock, never AI-generated, never a photo
-  with text already burnt in). Full screen, slow Ken Burns zoom (`zoom`), 1–3 photos, 2–3 s each.
+- Background = a real photo from `img/aes/`: Oriol's own photos, or free-licence Unsplash photos listed in
+  `img/aes/CREDITS.md` (Unsplash License allows commercial use). NEVER Pinterest/TikTok/RedNote images or other people's
+  photos, never AI-generated, never a photo with text already burnt in. To add more, use images.unsplash.com photos that
+  are NOT Unsplash+ and add them to CREDITS.md. Full screen, slow Ken Burns zoom (`zoom`), 1–3 photos, 2–3 s each.
 - Text = ONE relatable student line, lower-case, TikTok native look (white, medium weight, centred, `\n` for line
   breaks), ≤ 14 words, max 1 Apple emoji. Feelings, not features: "me promising myself I'll start tomorrow 🫠",
   "3 exams in 5 days and I'm still choosing a pen colour", "the library at 8 am vs me at 8 am".
