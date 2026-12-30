@@ -5,7 +5,14 @@ white Inter Black with dark outline + soft shadow, y≈1290), a cut every 1.5–
 bright saturated lighting (blue sky gradient, warm sun, AgX Punchy, exposure +0.5). Apple emojis pop in near the top.
 Big stat overlays (green good / red bad) when there's a number. @factsnowyouknow watermark centred, semi-transparent.
 
-## Pipeline (see 3d/fox/ for a complete, working example)
+## Pipeline
+Reusable kit (preferred): 3d/lib3d.py (setup, materials, sky, camera, lights, glow, rings, labels, arrows, fox import, output)
+and 3d/compkit.py (Story class: captions, emojis/overlays, time-stretch to the voice, seamless loop, music, final mux).
+Templates: 3d/octo/ (procedural octopus, underwater) and 3d/pizza/ (room, table, pizza boxes, bitcoin coins, coin mountain,
+calendar, confetti): `python3 scene.py <scene> still 0.3 <frame>` / `scene.py <scene> anim 0.42`, then
+`python3 comp.py r 0 1 2 3 4 5 6 && python3 comp.py final`. They expect lib3d.py/compkit.py in /home/claude and output in
+/home/claude/<name>/r<scene>/ — copy them there (or edit the paths). Older example: 3d/fox/.
+
 1. `pip install --break-system-packages bpy` (Blender 5.x as a Python module). Only Cycles CPU works (no GPU: EEVEE fails).
 2. Script lines (lines.txt) -> `python3 engine/cbvoice.py <dir> 0.8 0.4` (expressive voice, see PLAYBOOK 3b) -> durations. Plan scenes to the voice.
 3. `scene.py <scene> still 0.3 [frame]` for quick checks of EVERY scene (fix framing first!), then
