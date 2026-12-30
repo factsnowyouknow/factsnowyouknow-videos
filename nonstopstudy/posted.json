@@ -46,5 +46,21 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-30T12:31:12Z"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "17:30 Europe/Madrid",
+  "lang": "en",
+  "id": "2026-12-30-EN-stop-highlighting",
+  "hook": "Stop highlighting the whole page 🖍️",
+  "hook_type": "mistake/stop-doing+result-first",
+  "feature": "notes to quiz (active recall)",
+  "duration": 6.6,
+  "scenes": 5,
+  "experiment": "E3",
+  "file": "videos/2026-12-30-EN-stop-highlighting.mp4",
+  "tiktok_account": "NonStopStudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2026-12-30T16:31:23Z"
  }
 ]
