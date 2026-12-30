@@ -106,5 +106,68 @@
   "tiktok": "posted 2026-12-29 18:28",
   "instagram": "18104670584551756",
   "note": "Remake after Oriol's feedback; compare retention with older money videos"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "12:27",
+  "slug": "heart-100000-beats",
+  "title": "Your heart will beat 100,000 times today",
+  "topic": "heart ~100,000 beats/day, ~1.5 gal (5.7 L)/min ≈ 2,000+ gal/day, >2.5 billion lifetime beats",
+  "style": "story_illustrated",
+  "hook_type": "you_framing",
+  "topic_area": "human_body",
+  "duration": 15.2,
+  "experiment": false,
+  "file": "videos/2026-12-30-heart-100000-beats.mp4",
+  "youtube_id": null,
+  "tiktok": "queued 12:27",
+  "instagram": "queued 12:27",
+  "caption": "Your heart will beat 100,000 times today ❤️ Every minute it pushes about 1.5 gallons of blood: over 2,000 gallons a day, and more than 2.5 billion beats in a lifetime. Put your hand on your chest… feel it? #humanbody #heart #science #facts #didyouknow #funfacts #nowyouknow #fyp",
+  "sources": [
+   "health.clevelandclinic.org/facts-about-the-heart (100,000/day, 1.5 gal/min, 2.6 billion lifetime)"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "15:27",
+  "slug": "cleopatra-moon-landing",
+  "title": "Cleopatra lived closer to the Moon landing than to the pyramids",
+  "topic": "Great Pyramid ~2560 BC, Cleopatra 69-30 BC, Apollo 11 1969",
+  "style": "story_illustrated",
+  "hook_type": "comparison",
+  "topic_area": "history",
+  "duration": 16.6,
+  "experiment": true,
+  "file": "videos/2026-12-30-cleopatra-moon-landing.mp4",
+  "youtube_id": null,
+  "tiktok": "queued 15:27",
+  "instagram": "queued 15:27",
+  "caption": "Cleopatra lived closer to the Moon landing than to the pyramids 👑🚀 The Great Pyramid: ~2560 BC. Cleopatra: ~2,500 years later. The Moon landing: ~2,000 years after her. What else is older than you think? 👇 #history #egypt #cleopatra #moonlanding #facts #didyouknow #nowyouknow #fyp",
+  "sources": [
+   "worldatlas.com cleopatra-lived-closer-in-time-to-the-first-lunar-landing",
+   "iflscience.com cleopatra closer to artemis ii than pyramids"
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "18:27",
+  "slug": "secretary-secret",
+  "title": "This secretary had a secret",
+  "topic": "Sylvia Bloom: legal secretary 1947-2016 at Cleary Gottlieb, copied boss's trades, died 2016 at 96, >$9M estate, $8.2M to charity ($6.24M Henry Street Settlement, scholarships)",
+  "style": "story_illustrated",
+  "hook_type": "curiosity_gap",
+  "topic_area": "money",
+  "duration": 20.4,
+  "experiment": false,
+  "file": "videos/2026-12-30-secretary-secret.mp4",
+  "youtube_id": null,
+  "tiktok": "queued 18:27",
+  "instagram": "queued 18:27",
+  "caption": "This secretary had a secret 🤫💰 Sylvia Bloom worked almost 70 years at one law firm and took the subway, even in snowstorms. Every time her boss bought a stock, she bought it too… just smaller. Who's the quietest saver you know? #money #investing #quietwealth #truestory #facts #didyouknow #nowyouknow",
+  "sources": [
+   "en.wikipedia.org/wiki/Sylvia_Bloom",
+   "abajournal.com frugal_cleary_gottlieb_secretary leaves_8.2m"
+  ],
+  "note": "YouTube upload refused today (1/day limit already used by janitor-secret). Candidate for a later YouTube slot."
  }
 ]
