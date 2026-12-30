@@ -30,5 +30,21 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-29T20:31:27Z"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "13:30 Europe/Madrid",
+  "lang": "en",
+  "id": "2026-12-30-EN-exam-zero-plan",
+  "hook": "Exam in a month and zero plan? 😭",
+  "hook_type": "pain-question+dark-text-hook",
+  "feature": "exam study plan",
+  "duration": 7.4,
+  "scenes": 5,
+  "experiment": "E4",
+  "file": "videos/2026-12-30-EN-exam-zero-plan.mp4",
+  "tiktok_account": "NonStopStudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2026-12-30T12:31:12Z"
  }
 ]

@@ -71,3 +71,4 @@ Captions were all "CHECK BIO!! study with ai…". Audience: mostly Spain (51–8
   vs descriptive; explore flashcards / tutor-at-3am with a relatable-student-moment hook.
 - Scheduling: create_trigger refused again in the scheduled run (needs live approval) → send_later reminders into this
   session at 13:30 and 17:30 (self-contained, dedup via posted.json).
+- 13:30 E4 exam-zero-plan posted OK (no post id returned by TikTok).
