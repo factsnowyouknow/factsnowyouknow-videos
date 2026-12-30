@@ -7,14 +7,14 @@ Big stat overlays (green good / red bad) when there's a number. @factsnowyouknow
 
 ## Pipeline (see 3d/fox/ for a complete, working example)
 1. `pip install --break-system-packages bpy` (Blender 5.x as a Python module). Only Cycles CPU works (no GPU: EEVEE fails).
-2. Script lines (lines.txt) -> `python3 engine/voice.py <dir>` -> durations. Plan scenes to the voice.
+2. Script lines (lines.txt) -> `python3 engine/cbvoice.py <dir> 0.8 0.4` (expressive voice, see PLAYBOOK 3b) -> durations. Plan scenes to the voice.
 3. `scene.py <scene> still 0.3 [frame]` for quick checks of EVERY scene (fix framing first!), then
    `scene.py <scene> anim 0.42` per scene. Settings: samples 6, denoise, adaptive 0.06, bounces 3, persistent data.
    Cost: ~3–8 s/frame at 0.42 res -> keep a video ≤ ~450 rendered frames; run renders with run_in_background and poll.
    Reuse: time-stretch frames (comp2.py src_frame blends neighbours) instead of re-rendering to fit the voice.
    Paths in the fox template are hard-coded (/home/claude/fox, /home/claude/fox2, /home/claude/assets/Fox.glb, emoji in
    /home/claude/emoji, engine in /home/claude/facts): copy the folder to a new work dir and change them.
-4. comp2.py: upscale to 1080x1920 + sharpen + vignette, captions, emojis, stat overlays, watermark, audio, concat.
+4. comp3.py (latest; scene lengths follow the voice automatically) / comp2.py: upscale to 1080x1920 + sharpen + vignette, captions, emojis, stat overlays, watermark, audio, concat.
 
 ## Seamless loop (mandatory)
 - Last voice line starts a sentence the first line completes ("And scientists think that's because..." -> "foxes might...").

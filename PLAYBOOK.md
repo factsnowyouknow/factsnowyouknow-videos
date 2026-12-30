@@ -120,8 +120,14 @@ Best evidence: "you" body fact (taller) = most likes on both apps; story format 
   the opening scene's camera move backwards, or return all elements to their starting positions). Music must wrap: render
   it longer and crossfade the overflow onto the start. No fade-in/out of music or picture at either end.
   Check: first and last frame nearly identical (mean abs diff < 5), audio level at start ~= end.
-- Voice: engine/voice.py (am_eric 0.7 + am_liam 0.3, speed 1.05, no echo): curious storyteller tone. Write lines like a
-  story told to a friend: short phrases, "..." for suspense, questions ("Any other direction?"), numbers in words.
+- Voice (Oriol 2026-12-30: "put intonation in it, questions must sound like questions, not flat, more human, closer to
+  the viewer"): use engine/cbvoice.py (Chatterbox TTS, expressive; male timbre from engine/voice_ref.wav;
+  exaggeration 0.8, cfg 0.4). Install once per run: `pip install --break-system-packages torch torchaudio --index-url
+  https://download.pytorch.org/whl/cpu && pip install --break-system-packages chatterbox-tts` (~3 GB, a few minutes;
+  ~30–45 s per line on CPU). Write lines for intonation: questions with "?", "..." for suspense, "!" for surprise,
+  CAPS on the one punch word ("and JUMPS!"), talk to the viewer ("you", "actually", "imagine"), numbers in words.
+  Listen-check proxy: every line must exist, no line longer than ~2x its expected length (Chatterbox can hallucinate):
+  if so, regenerate it with another seed. engine/voice.py (Kokoro) is only the fallback if Chatterbox fails.
 - 3D style (Blender, `pip install bpy`, Cycles CPU, no GPU): see /3d in this repo when present. ~3–8 s per frame at 42%
   resolution, so keep 3D shots short and reuse renders.
 
