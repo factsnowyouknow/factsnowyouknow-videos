@@ -59,6 +59,21 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
   and Reels old videos can still take off, and deleting them doesn't help the account. Oriol decides; he deletes it or
   tells Claude to in chat.
 
+## 2d. Instagram likes/sends test (Oriol asked 2026-12-30: Instagram gets no likes, change the videos). Run 12-31 to 01-03
+Baseline, first 6 reels: 754 views, 7 likes (0.9%), 0 comments, 0 sends, 0 saves; skip 35-55%. Same videos on TikTok: 2.2% likes.
+Best evidence: "you" body fact (taller) = most likes on both apps; story format (janitor-secret) = best watch time, lowest skip.
+- At least 2 of the 3 daily videos must be about the VIEWER or someone they know (body, sleep, habits, siblings, friends,
+  partner, money habits), told as a mini story in the full-frame illustrated style. Max 1 "encyclopedia" fact a day.
+- Every video needs a reason to SEND it: finish this sentence before making it: "I'd send this to my ___ because ___".
+  If you can't, choose another topic. Last scene says it on screen and in the voice (e.g. "Send this to the friend who's
+  always late"), instead of a FOLLOW button. One request only.
+- First 1.5 s: a face or character reacting + max 5 words. No date/number scenes first (Cleopatra: 55% skip).
+- Don't repeat a story template back to back: no more "had a secret / opened the will / millions" videos before 01-06.
+- Instagram caption is its own text: line 1 = hook, line 2 = "Send this to...", 3-5 specific hashtags, no #fyp.
+  Put it in the queue entry as "caption_instagram"; "caption" stays for TikTok.
+- Track sends, saves and likes per reach for each reel in insights.md. Verdict on 01-04: keep it if likes per view
+  at least double (>= 1.8%) or sends appear; otherwise change the visual style next, not only the topic.
+
 ## 2. Topics (no repeats)
 - Read `posted.json` (all topics ever posted) and `engine/m25/scripts.py`, `engine/f25/scripts.py` (older topics). Never repeat.
 - Daily mix: 1 money video (black/white spotlight style: big number OR aspirational "succeed quietly" angle),
