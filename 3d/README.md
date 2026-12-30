@@ -12,6 +12,8 @@ Big stat overlays (green good / red bad) when there's a number. @factsnowyouknow
    `scene.py <scene> anim 0.42` per scene. Settings: samples 6, denoise, adaptive 0.06, bounces 3, persistent data.
    Cost: ~3–8 s/frame at 0.42 res -> keep a video ≤ ~450 rendered frames; run renders with run_in_background and poll.
    Reuse: time-stretch frames (comp2.py src_frame blends neighbours) instead of re-rendering to fit the voice.
+   Paths in the fox template are hard-coded (/home/claude/fox, /home/claude/fox2, /home/claude/assets/Fox.glb, emoji in
+   /home/claude/emoji, engine in /home/claude/facts): copy the folder to a new work dir and change them.
 4. comp2.py: upscale to 1080x1920 + sharpen + vignette, captions, emojis, stat overlays, watermark, audio, concat.
 
 ## Seamless loop (mandatory)
