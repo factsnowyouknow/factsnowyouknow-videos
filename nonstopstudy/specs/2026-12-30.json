@@ -1,0 +1,141 @@
+[
+ {
+  "id": "2026-12-30-EN-stop-highlighting",
+  "scenes": [
+   {
+    "img": "en_uni/results",
+    "d": 1.2,
+    "pop": true
+   },
+   {
+    "img": "en_uni/tutor_paste",
+    "d": 1.6,
+    "pan": [
+     0,
+     0.18,
+     0.05,
+     0.8
+    ],
+    "tap": [
+     0.5,
+     0.815
+    ],
+    "tapT": 1.1
+   },
+   {
+    "img": "en_uni/tutor_test",
+    "d": 1.0,
+    "pan": [
+     0.2,
+     0.27,
+     0,
+     0.6
+    ]
+   },
+   {
+    "img": "en_uni/q_right",
+    "d": 1.4,
+    "tap": [
+     0.5,
+     0.396
+    ],
+    "tapT": 0.3
+   },
+   {
+    "img": "en_uni/results",
+    "d": 1.4,
+    "pop": true
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "*Stop* highlighting the whole page 🖍️",
+    "big": true
+   },
+   {
+    "t0": 1.2,
+    "text": "Paste or snap your notes 📸"
+   },
+   {
+    "t0": 2.8,
+    "text": "NonStopAI makes a *quiz* ⚡️"
+   },
+   {
+    "t0": 3.8,
+    "text": "Test yourself instead 🧠"
+   },
+   {
+    "t0": 5.2,
+    "text": "That's how it *sticks* ✅"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-EN-exam-zero-plan",
+  "theme": "dark",
+  "scenes": [
+   {
+    "txt": true,
+    "d": 1.3
+   },
+   {
+    "img": "en_uni/exam_card",
+    "d": 1.3,
+    "pop": true,
+    "tap": [
+     0.5,
+     0.52
+    ],
+    "tapT": 0.7
+   },
+   {
+    "img": "en_uni/exam_plan",
+    "d": 1.6,
+    "pan": [
+     0.15,
+     0.3,
+     0,
+     0.7
+    ],
+    "tap": [
+     0.88,
+     0.88
+    ],
+    "tapT": 1.0
+   },
+   {
+    "img": "en_uni/exam_cal",
+    "d": 1.8,
+    "pop": true
+   },
+   {
+    "img": "en_uni/today",
+    "d": 1.4
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "Exam in a month and *zero* plan? 😭",
+    "big": true
+   },
+   {
+    "t0": 1.3,
+    "text": "Add your exam date 📅"
+   },
+   {
+    "t0": 2.6,
+    "text": "Pick when to start ⏳"
+   },
+   {
+    "t0": 4.2,
+    "text": "NonStopAI builds the whole *plan* ✅"
+   },
+   {
+    "t0": 6.0,
+    "text": "Open it, do today's bit 🔥"
+   }
+  ]
+ }
+]

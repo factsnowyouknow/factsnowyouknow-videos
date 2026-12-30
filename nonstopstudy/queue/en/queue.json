@@ -6,5 +6,31 @@
   "hook": "POV: you stopped re-reading your notes 📚",
   "feature": "notes to quiz + mistake explained",
   "caption": "POV: you stopped re-reading your notes 📚 Snap them → AI quiz → every mistake explained. Link in bio 📲 #studytok #studytips #studywithme #exams #university #nonstopstudy"
+ },
+ {
+  "id": "2026-12-30-EN-exam-zero-plan",
+  "file": "videos/2026-12-30-EN-exam-zero-plan.mp4",
+  "status": "approved",
+  "slot": "13:30 Europe/Madrid",
+  "hook": "Exam in a month and zero plan? 😭",
+  "hook_type": "pain-question",
+  "feature": "exam study plan",
+  "duration": 7.4,
+  "scenes": 5,
+  "experiment": "E4",
+  "caption": "Exam in a month and zero plan? 😭 Add the date, pick when to start, NonStopAI builds the plan. Link in bio 📲 #studytok #studytips #exams #university #studyplan #nonstopstudy"
+ },
+ {
+  "id": "2026-12-30-EN-stop-highlighting",
+  "file": "videos/2026-12-30-EN-stop-highlighting.mp4",
+  "status": "approved",
+  "slot": "17:30 Europe/Madrid",
+  "hook": "Stop highlighting the whole page 🖍️",
+  "hook_type": "mistake/stop-doing+result-first",
+  "feature": "notes to quiz (active recall)",
+  "duration": 6.6,
+  "scenes": 5,
+  "experiment": "E3",
+  "caption": "Stop highlighting the whole page 🖍️ Paste or snap your notes, NonStopAI turns them into a quiz. Testing yourself is what makes it stick. Link in bio 📲 #studytok #studytips #studywithme #exams #university #nonstopstudy"
  }
 ]

@@ -16,6 +16,12 @@ body{background:radial-gradient(120% 60% at 50% 0%,#ffffff 0%,#eef0f6 55%,#e6e8f
 .pg img{position:absolute;left:0;top:0;width:480px;display:block}
 .pg .dim{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
 .tap{position:absolute;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(40,40,60,.22);box-shadow:0 0 0 2px rgba(255,255,255,.85);display:none;z-index:3}
+body.dark{background:radial-gradient(120% 70% at 50% 0%,#23243a 0%,#101118 60%,#0a0a0f 100%)}
+body.dark #cap .in{color:#fff}
+body.dark #cap .hl{background:none;color:#ffd84d}
+#cap.hook{top:300px;height:360px}
+#cap.hook .in{font-size:52px;line-height:1.12}
+#card.off{display:none}
 </style></head><body>
 <div id="cap"><div class="in"></div></div>
 <div id="card"></div>
@@ -28,9 +34,9 @@ const emoRe=/(\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic}
 const cpOf=e=>[...e].map(c=>c.codePointAt(0).toString(16)).filter(x=>x!='fe0f').join('-');
 function fmt(txt){const W=w=>`<span class="w">${w.replace(emoRe,m=>`<img class="e" src="emoji/${cpOf(m)}.png">`)}</span>`;
  return txt.split(/(\*[^*]+\*)/).filter(x=>x).map(seg=>seg.startsWith("*")?`<span class="hl">${seg.slice(1,-1).trim().split(" ").map(W).join(" ")}</span>`:seg.trim().split(" ").filter(x=>x).map(W).join(" ")).join(" ")}
-function setup(spec){S=spec;const c=document.getElementById("card");c.innerHTML="";pgs=[];let a=0;
+function setup(spec){S=spec;document.body.className=spec.theme||"";const c=document.getElementById("card");c.innerHTML="";pgs=[];let a=0;
  spec.scenes.forEach(s=>{s.t0=a;a+=s.d;const d=document.createElement("div");d.className="pg";
-  d.innerHTML=`<img src="img/${s.img}.jpg"><div class="dim"></div>`;
+  d.innerHTML=s.img?`<img src="img/${s.img}.jpg"><div class="dim"></div>`:`<div class="dim"></div>`;
   if(s.tap){const tp=document.createElement("div");tp.className="tap";tp.style.left=s.tap[0]*480+"px";tp.style.top=s.tap[1]*IH+"px";d.appendChild(tp);d._tap=tp}
   c.appendChild(d);pgs.push(d)});
  S.total=a;S.caps.forEach(x=>x.html=fmt(x.text));return a}
@@ -40,13 +46,13 @@ function render(t){let cur=0;S.scenes.forEach((s,i)=>{if(t>=s.t0)cur=i});
  const s=S.scenes[cur],l=t-s.t0;
  const show=(i,x,dim)=>{const sc=S.scenes[i],p=pgs[i],ll=t-sc.t0;p.style.display="block";p.style.zIndex=i==cur?2:1;
    p.style.transform=`translateX(${x}px)`;p.querySelector(".dim").style.opacity=dim;
-   const im=p.querySelector("img"),py=pan(sc,Math.max(0,ll));im.style.transform=`translateY(${-py*IH}px)`;
+   const im=p.querySelector("img"),py=pan(sc,Math.max(0,ll));if(im)im.style.transform=`translateY(${-py*IH}px)`;
    if(p._tap){p._tap.style.transform+= "";}
    return {p,ll,py}};
  // iOS-like push transition at start of each scene (not on first)
- if(cur>0&&l<TR){const k=ease(l/TR);show(cur-1,-150*k,0.12*k);const r=show(cur,480*(1-k),0);r.p.style.boxShadow="-10px 0 30px rgba(0,0,0,.12)"}
+ if(cur>0&&l<TR&&!S.scenes[cur-1].txt){const k=ease(l/TR);show(cur-1,-150*k,0.12*k);const r=show(cur,480*(1-k),0);r.p.style.boxShadow="-10px 0 30px rgba(0,0,0,.12)"}
  else{const r=show(cur,0,0);r.p.style.boxShadow="none"}
- const P=pgs[cur];
+ const P=pgs[cur];document.getElementById("card").className=s.txt?"off":"";
  if(P._tap){const tt=l-(s.tapT||0.6);const on=tt>0&&tt<0.5;P._tap.style.display=on?"block":"none";
   P._tap.style.top=(s.tap[1]*IH-pan(s,l)*IH)+"px";
   P._tap.style.transform=`scale(${tt<0.12?0.6+0.4*ease(tt/0.12):1+0.35*ease((tt-0.12)/0.38)})`;P._tap.style.opacity=tt<0.2?1:1-ease((tt-0.2)/0.3)}
@@ -55,6 +61,7 @@ function render(t){let cur=0;S.scenes.forEach((s,i)=>{if(t>=s.t0)cur=i});
  // captions
  const cp=document.getElementById("cap"),inn=cp.querySelector(".in");let ci=0;S.caps.forEach((x,i)=>{if(t>=x.t0)ci=i});const C=S.caps[ci];
  if(cp._k!==ci){cp._k=ci;inn.innerHTML=C.html;cp.className=C.big?"big":""}
+ if(s.txt)cp.classList.add("hook");else cp.classList.remove("hook");
  const lc=t-C.t0;const ws=inn.querySelectorAll(".w");
  ws.forEach((w,i)=>{if(C.t0===0){w.style.opacity=1;w.style.transform="none";return}
   const k=back((lc-i*0.035)/0.28);w.style.opacity=Math.min(1,Math.max(0,(lc-i*0.035)/0.12));w.style.transform=`translateY(${(1-k)*14}px)`});

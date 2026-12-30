@@ -128,7 +128,7 @@ acc = 0
 for i, s in enumerate(spec['scenes']):
     if i: add(whoosh(), max(0, acc - .16), 0, .55)
     if s.get('tap'): add(tick(), acc + s.get('tapT', .6), 0, 1)
-    if s['img'].endswith('q_wrong'): add(boop(), acc + s.get('tapT', .6) + .08, 0, 1)
+    if s.get('img','').endswith('q_wrong'): add(boop(), acc + s.get('tapT', .6) + .08, 0, 1)
     if s.get('pop'): add(ding(), acc + .02, 0, 1)
     acc += s['d']
 
