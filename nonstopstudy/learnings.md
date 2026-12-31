@@ -111,3 +111,4 @@ himself with a trending sound.
 - Engine: aes.html now shows the first caption instantly (no fade-in when t0=0) and supports per-scene "dim" (flat dark overlay) for bright photos.
   The queued E5 was re-rendered with the fix (same text and photos, dim 0.3) → videos/2026-12-31-EN-aes-start-tomorrow.mp4.
 - Next: judge E5/E6 on 01-02. On 01-01 keep aes for both; explore curiosity/why or challenge hook; try 1 photo only (6 s) vs 2 photos.
+- 12:00 E6 aes-pretty-notes posted OK (no post id returned by TikTok).

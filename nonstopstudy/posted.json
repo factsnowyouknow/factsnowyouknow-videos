@@ -62,5 +62,26 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-30T16:31:23Z"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "12:00 Europe/Madrid",
+  "lang": "en",
+  "id": "2026-12-31-EN-aes-pretty-notes",
+  "format": "aes",
+  "bg": [
+   "notes_highlighters_01",
+   "desk_books_highlighters_01"
+  ],
+  "hook": "stop making notes so pretty you're scared to actually use them ✍️",
+  "hook_type": "mistake/stop-doing",
+  "feature": "notes to quiz",
+  "duration": 7.0,
+  "scenes": 2,
+  "experiment": "E6",
+  "file": "videos/2026-12-31-EN-aes-pretty-notes.mp4",
+  "tiktok_account": "NonStopStudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2026-12-31T11:01:38Z"
  }
 ]
