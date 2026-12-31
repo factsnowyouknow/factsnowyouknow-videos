@@ -83,5 +83,26 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-31T11:01:38Z"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "17:30 Europe/Madrid",
+  "lang": "en",
+  "id": "2026-12-31-EN-aes-start-tomorrow",
+  "format": "aes",
+  "bg": [
+   "desk_night_papers_01",
+   "desk_lamp_warm_01"
+  ],
+  "hook": "me every night: \"I'll start studying tomorrow\" 🫠",
+  "hook_type": "relatable-student-moment",
+  "feature": "daily plan (Today screen)",
+  "duration": 7.2,
+  "scenes": 2,
+  "experiment": "E5",
+  "file": "videos/2026-12-31-EN-aes-start-tomorrow.mp4",
+  "tiktok_account": "NonStopStudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2026-12-31T16:31:26Z"
  }
 ]
