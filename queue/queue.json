@@ -135,5 +135,27 @@
    "pubmed.ncbi.nlm.nih.gov/10943682"
   ],
   "note": "Made 2026-12-31 for 2027-01-01. Procedural Blender character (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-01-stomach-new-lining.mp4",
+  "slug": "stomach-new-lining",
+  "title": "Your stomach builds a new lining every few days",
+  "caption": "Your stomach builds a brand-new lining every few days 🤯🧪 The acid inside is so strong it would digest the stomach itself, so it coats its walls in slime and keeps swapping worn-out cells for fresh ones. Yours is doing it right now 👀 #humanbody #stomach #science #facts #didyouknow #funfacts #nowyouknow #fyp",
+  "caption_instagram": "Your stomach replaces its lining every few days… or it would digest itself 😱🧪\nSend this to the friend who eats anything 🌶️\n#humanbody #stomach #science #funfacts",
+  "topic": "Stomach lining (surface epithelium) renews every ~3-5 days; mucus layer + constant cell turnover protect it from its own hydrochloric acid",
+  "style": "3d_blender_loop",
+  "hook_type": "you_framing",
+  "topic_area": "human_body",
+  "duration": 18.7,
+  "experiment": false,
+  "status": "approved",
+  "slot_date": "2027-01-01",
+  "slot": "15:27",
+  "youtube": "oriol",
+  "sources": [
+   "gi.alaska.edu/alaska-science-forum/why-doesnt-stomach-digest-itself (lining replaces itself in ~3 days)",
+   "biologyinsights.com stomach lining (3-5 days)"
+  ],
+  "note": "Made 2026-12-31 for 2027-01-01. Procedural Blender stomach character (no external assets)."
  }
 ]
