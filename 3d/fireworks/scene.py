@@ -72,7 +72,7 @@ def burst(center, col, f0, n=130, speed=3.2, life=55, launch=14, strength=6):
 if SC == 0:
     burst((0.4, 12, 8.4), "orange", -4, n=130, speed=5.0)
     burst((-1.8, 11, 6.4), "red", 16, n=120, speed=5.0); burst((1.9, 11, 7.2), "green", 24, n=120, speed=5.0); burst((0, 12, 9.4), "blue", 34, n=120, speed=5.0)
-    burst((-0.9, 11, 5.4), "yellow", 46, n=100, speed=4.2); burst((1.3, 12, 9.8), "purple", 58, n=100, speed=4.2)
+    burst((-0.9, 11, 5.4), "yellow", 46, n=100, speed=4.2); burst((1.3, 12, 9.8), "purple", 58, n=100, speed=4.2); burst((-0.5, 11, 7.4), "white", 74, n=150, speed=5.0)
     c, lk = cam((0, -1.5, 0.9), (0, 11, 6.2), 24); c.keyframe_insert("location", frame=1); lk.keyframe_insert("location", frame=1)
     c.location = (0, -0.6, 0.95); lk.location = (0, 11, 6.8); c.keyframe_insert("location", frame=T); lk.keyframe_insert("location", frame=T)
 else:

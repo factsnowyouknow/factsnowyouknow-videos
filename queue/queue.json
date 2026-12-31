@@ -158,5 +158,27 @@
    "biologyinsights.com stomach lining (3-5 days)"
   ],
   "note": "Made 2026-12-31 for 2027-01-01. Procedural Blender stomach character (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-01-firework-colors-metals.mp4",
+  "slug": "firework-colors-metals",
+  "title": "Every firework color comes from a metal",
+  "caption": "Every color in a firework comes from a metal 🎆🧪 Red = strontium, green = barium, blue = copper (experts say it's the hardest color to make), yellow = sodium… the same stuff in your table salt 🧂 Which color was your favorite last night? 👇 #fireworks #newyear #chemistry #science #facts #didyouknow #nowyouknow #fyp",
+  "caption_instagram": "Every color in last night's fireworks came from a metal 🎆🧪\nSend this to whoever you watched the fireworks with ✨\n#fireworks #newyear #chemistry #science",
+  "topic": "Firework colours from metal compounds: strontium red, barium green, copper blue (hardest to make), sodium yellow",
+  "style": "3d_blender_loop",
+  "hook_type": "curiosity_gap",
+  "topic_area": "science",
+  "duration": 15.9,
+  "experiment": true,
+  "status": "approved",
+  "slot_date": "2027-01-01",
+  "slot": "12:27",
+  "youtube": "oriol",
+  "sources": [
+   "usgs.gov/faqs/what-minerals-produce-colors-fireworks",
+   "theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284"
+  ],
+  "note": "Made 2026-12-31 for 2027-01-01. EXPERIMENT: timely topic on New Year's Day. Procedural Blender scene (no external assets)."
  }
 ]

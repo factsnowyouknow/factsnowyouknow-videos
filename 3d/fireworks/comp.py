@@ -14,7 +14,9 @@ def tile(c, sym, name, col, p):
     fx.text(c, sym, W/2, 380, 170*p, col, 1, outline=(8, "#050510"))
     fx.text(c, name, W/2, 505, 52*p, "#ffffff", 1)
 def ov(c, sc, t):
-    if sc == 0: emo.emoji(c, "1f9ea", W/2, 360, 170*fx.pop(t, 0.5, 0.3))
+    if sc == 0:
+        emo.emoji(c, "1f9ea", W/2, 360, 170*fx.pop(t, 0.5, 0.3))
+        if t > 1.9: fx.text(c, "METAL!", W/2, 560, 170, "#FFD54A", 1, outline=(14, "#2a1a00"), scale=fx.pop(t, 1.9, 0.3))
     if sc == 5: emo.emoji(c, "1f9ea", W/2, 360, 170)
     if sc in EL:
         sym, name, col = EL[sc]; tile(c, sym, name, col, fx.pop(t, 0.45, 0.3))
