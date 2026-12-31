@@ -23,3 +23,16 @@ Bottom 3:
 - moon footprints (15 s): 13 likes/1k.
 - 38 s compounding money videos (unchanged).
 Rule today: exploit curiosity_gap money story + you_framing body; test comparison hook (history).
+
+## 2026-12-31
+Data: 30 TikTok videos (28 d) + 7 IG reels. Views flat (705–737) for every autopilot post, so rank by shares/follows/retention.
+Top 3:
+- heart-100000-beats (you_framing body, 15 s): 4 shares (account best), 20% full-watch, 21 likes/1k.
+- cleopatra-moon-landing (comparison history, 16 s): 3 shares + 1 follow, 19% full-watch. Comparison experiment = positive.
+- secretary-secret (curiosity_gap money story, 20 s): best avg watch on both apps (11.2 s TT / 11.1 s IG), 26 likes/1k.
+Bottom 3:
+- bulls (myth_bust animals, 22:30): 4 likes/1k, 11% full-watch, 5.7 s avg watch. myth_bust/animals/night = weakest.
+- janitor-secret: 7 likes/1k (retention good, likes not).
+- moon footprints: 13 likes/1k.
+IG: likes still ~1% of views, 0 shares/saves everywhere: Instagram test (PLAYBOOK 2d) continues.
+Rule for 01-01 (first 3D/Blender day after fox/octopus/pizza on 12-31): 2 "you"-body videos (tickle = you_framing + send-to-a-friend, stomach = shock fact about your body), 1 experiment: timely topic (fireworks colours on New Year's Day, curiosity_gap/chemistry).

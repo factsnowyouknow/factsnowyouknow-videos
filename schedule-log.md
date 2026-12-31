@@ -12,3 +12,7 @@ Data: TikTok "now you know" 28 d, 27 videos (median 729 views); Instagram 4 reel
 By Madrid hour: 10–12h steady (705–929), 15h mixed (621/645/1490), 18h 676–2238 (best video ever + janitor-secret 729), 22h only 1 test: bulls 525 after ~11 h (lowest of the autopilot so far, but still young).
 Plan: 12:27 (proven late-morning window, human-body video), 18:27 (proven 18h, money story = strongest), 15:27 = exploration slot (only 1 outlier there; tests the history/comparison experiment). 22:27 dropped for now (one weak result; re-test later).
 YouTube: upload refused (daily limit already used by janitor-secret, which goes public 18:30 today).
+
+## 2026-12-31 (planning 2027-01-01)
+Data: TikTok "now you know" 28 d, 30 videos; the 12-29/12-30 autopilot posts all landed at 705–737 views regardless of hour (10h, 12h, 15h, 18h, 22h): the baseline push is the same in every slot, content decides. Instagram 7 reels 124–157 views, flat by hour too.
+Plan for 01-01: 12:27 fireworks colours (timely for New Year's Day morning, people just watched fireworks; experiment), 15:27 stomach lining (body), 18:27 tickle (strongest, "you" + send-to-a-friend; proven 18h slot, YouTube "claude"). 22:27 stays off (night untested beyond one weak post; Oriol says nights don't work).
