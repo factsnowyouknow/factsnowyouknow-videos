@@ -29,7 +29,12 @@ class Story:
                 fx.text(c, g, W/2, 1290, 92, "#ffffff", 1, outline=(10, "#101010"), scale=s)
     def load(self, sc, f):
         f = max(1, min(self.SRC[sc], f))
-        im = cv2.imread(f"{self.B}/r{sc}/f_{f:04d}.png"); im = cv2.resize(im, (W, H), interpolation=cv2.INTER_CUBIC)
+        im = cv2.imread(f"{self.B}/r{sc}/f_{f:04d}.png")
+        sat, con = getattr(self, "GRADE", (1.0, 1.0))
+        if (sat, con) != (1.0, 1.0):   # colour grade: Cycles+AgX renders come out pastel
+            x = im.astype(np.float32)/255; g = x.mean(2, keepdims=True); x = (g + (x - g)*sat - 0.5)*con + 0.5
+            im = (np.clip(x, 0, 1)*255).astype(np.uint8)
+        im = cv2.resize(im, (W, H), interpolation=cv2.INTER_CUBIC)
         bl = cv2.GaussianBlur(im, (0, 0), 2.0); return cv2.addWeighted(im, 1.5, bl, -0.5, 0)
     def src_frame(self, sc, j):
         last = len(self.SHOW) - 1

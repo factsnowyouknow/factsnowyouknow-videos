@@ -35,3 +35,10 @@ calendar, confetti): `python3 scene.py <scene> still 0.3 <frame>` / `scene.py <s
   glTF conversion @AsoboStudio & @scurest (CC BY 4.0). Animations: Survey, Walk, Run.
 - More rigged/animated CC0/CC-BY glTF models: github.com/KhronosGroup/glTF-Sample-Assets (raw.githubusercontent.com works).
 - Never copy other creators' characters, logos or branded designs.
+
+## Added 2026-12-31
+- Templates 3d/tickle/ (procedural blob character in a living room), 3d/stomach/ (stomach character, acid, slime, cell grid), 3d/fireworks/ (night skyline, ballistic spark bursts + bloom in comp).
+- compkit Story.GRADE = (saturation, contrast), e.g. (1.3, 1.25): Cycles+AgX renders come out pastel; grade them in comp.
+- 3d/check.py <mp4> <sheet.jpg>: contact sheet + loop diff + audio level start/end.
+- Voice QA: engine/asrcheck.py <dir...> (pip install faster-whisper; transcribes every vo line). Chatterbox mispronounces CAPS words -> voice lines lowercase, CAPS only in captions. engine/cbregen.py <dir> <idx> <seed> regenerates one line.
+- Render speed seen: room+SSS character ~9 s/frame, simple dark scenes ~2-3 s/frame at 0.42.
