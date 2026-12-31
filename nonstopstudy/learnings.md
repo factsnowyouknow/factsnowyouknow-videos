@@ -33,8 +33,13 @@ himself with a trending sound.
 - Hint (n=5, pre-autopilot): highest reach at ~17:00–17:30 Madrid (746 views); best engagement at 11:18 (99 likes, 3.9 s).
 - Hint: shares are high relative to likes on every post (11–42) → students send these to friends; keep "send this to…" angle in mind.
 
+- Hint (n=4 autopilot): the "stop doing" hook is the best autopilot hook so far: E3 219 views / 2.34 s and E2 1.21 s vs POV 0.98 s
+  and pain-question 0.99 s. Shorter (6.6 s) helped. Likes still ≈0 on every app-card video → the card look kills likes even when watch time rises.
+- Hint (n=2): 17:30 Madrid is still the best-reach slot (E3 219, Oriol's 17:23 746).
+
 ## What doesn't
 - Spanish on this account (10 views).
+- Hint (n=1): E4 dark full-screen text-only first frame did NOT help (0.99 s, 81 views) → E4 hypothesis (a) rejected; 13:30 slot no better (b rejected).
 - Hint (n=2): autopilot white-card format, long descriptive caption: ~75 views, avg watch 0.95–1.13 s, 0–1 likes, 0 shares.
   POV hook (0.95 s) slightly worse than stop-doing hook (1.13 s); 21:30 slot ≈ 17:30 slot (76 vs 75 views).
 
@@ -52,12 +57,23 @@ himself with a trending sound.
   7.4 s, new 13:30 slot. Hypotheses: (a) dark text-first opening beats the white app-card opening on avg watch (>1.5 s);
   (b) 13:30 gets more views than 17:30 (pre-autopilot 13:51 got 446). Judge 01-01.
 
+- E5 2026-12-31 17:30 (EXPLOIT of the new default, queued & approved): format=aes, hook_type=relatable-student-moment
+  ("me every night: \"I'll start studying tomorrow\" 🫠"), feature=daily plan (Today screen on end card), 7.2 s, bg desk_night_papers_01 +
+  desk_lamp_warm_01, best-reach slot. Hypothesis: real-photo format gets avg watch > 2.5 s and ≥10 likes like Oriol's photo posts. Judge 01-02.
+- E6 2026-12-31 12:00 (EXPLORE): format=aes + hook_type=mistake/stop-doing (best autopilot hook) ("stop making notes so pretty you're scared
+  to actually use them ✍️"), feature=notes→quiz (quiz screen on end card), 7.0 s, bg notes_highlighters_01 + desk_books_highlighters_01,
+  new late-morning slot near Oriol's best-engagement post (11:18). Hypotheses: (a) stop-doing beats relatable-moment inside the aes format;
+  (b) 12:00 ≥ 17:30 on likes. Note: New Year's Eve may depress both. Judge 01-02.
+
 ## Per-video results (fill when ≥24 h old)
 | date | id | hook_type | feature | dur | views | avg watch | full-watch | likes | shares | follows |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 12-29 17:30 | E1 notes-to-quiz | pov+result-first | notes→quiz | 8.8 | 75 | 0.95 s | 0% | 0 | 0 | 0 |
-| 12-29 21:30 | E2 stop-silent-revision | stop-doing+result-first | oral | 7.0 | 76 | 1.13 s | 1.2% | 1 | 0 | 0 |
-(E1/E2 read at ~14–18 h old on 12-30 10:30; Windsor cache, no refresh on this plan — re-read 12-31.)
+| 12-29 21:30 | E2 stop-silent-revision | stop-doing+result-first | oral | 7.0 | 79 | 1.21 s | 2.2% | 1 | 0 | 0 |
+| 12-30 13:30 | E4 exam-zero-plan | pain-question, dark text-first | exam plan | 7.4 | 81 | 0.99 s | 1.1% | 2 | 1 | 0 |
+| 12-30 17:30 | E3 stop-highlighting | stop-doing+result-first | notes→quiz | 6.6 | 219 | 2.34 s | 6.1% | 2 | 0 | 0 |
+| 12-30 14:52 | (Oriol) real photo of marked notes | photo | — | 8 | 83 | 2.44 s | 4.4% | 13 | 5 | 0 |
+(E1/E2 updated 12-31 at ~40 h; E1 now 78 views, 0.98 s, 2 likes. E3/E4 read at ~17–21 h old on 12-31 — re-read 01-01. Windsor cache, no refresh on this plan.)
 
 ## Daily log
 ### 2026-12-29
@@ -86,3 +102,12 @@ himself with a trending sound.
   session at 13:30 and 17:30 (self-contained, dedup via posted.json).
 - 13:30 E4 exam-zero-plan posted OK (no post id returned by TikTok).
 - 17:30 E3 stop-highlighting posted OK (no post id returned by TikTok).
+
+### 2026-12-31
+- Analysis: E3 stop-highlighting (white card, stop-doing, 6.6 s, 17:30) = best autopilot yet: 219 views, 2.34 s, 6.1% full-watch, but 2 likes.
+  E4 dark text-first 13:30 flopped (81 views, 0.99 s). Oriol's 12-30 photo post: 83 views, 2.44 s, 13 likes, 5 shares → photo format still wins likes.
+- Videos (both aes, the new default): queue E5 aes-start-tomorrow at 17:30 (best reach); new E6 aes-pretty-notes at 12:00 (explore late morning,
+  stop-doing hook in aes format). Both re-checked frame by frame: the hook was half-faded at 0.1 s and white-on-white on the notebook photo.
+- Engine: aes.html now shows the first caption instantly (no fade-in when t0=0) and supports per-scene "dim" (flat dark overlay) for bright photos.
+  The queued E5 was re-rendered with the fix (same text and photos, dim 0.3) → videos/2026-12-31-EN-aes-start-tomorrow.mp4.
+- Next: judge E5/E6 on 01-02. On 01-01 keep aes for both; explore curiosity/why or challenge hook; try 1 photo only (6 s) vs 2 photos.

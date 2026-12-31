@@ -24,7 +24,7 @@ const fmt=txt=>txt.split("\n").map(l=>l.split(" ").filter(Boolean).map(w=>`<span
 const ease=t=>t<0?0:t>1?1:t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
 let S,T0=[],tot=0,last="";
 function setup(spec){S=spec;const g=document.getElementById("bgs");g.innerHTML="";T0=[];let a=0;
- spec.scenes.forEach((s,i)=>{T0.push(a);a+=s.d;const d=document.createElement("div");d.className="bg";d.innerHTML=`<img src="img/${s.bg}.jpg"><div class="sh"></div>`;g.appendChild(d)});
+ spec.scenes.forEach((s,i)=>{T0.push(a);a+=s.d;const d=document.createElement("div");d.className="bg";d.innerHTML=`<img src="img/${s.bg}.jpg"><div class="sh"></div>`;if(s.dim!=null)d.querySelector(".sh").style.background=`rgba(0,0,0,${s.dim})`;g.appendChild(d)});
  tot=a;const e=spec.end||{};if(e.img){document.getElementById("endImg").src=`img/${e.img}.jpg`;document.querySelector("#end .lb").innerHTML=fmt(e.label||"NonStopStudy")+(e.sub?`<small>${e.sub}</small>`:"");tot+=e.d||1.6}
  last="";return tot}
 function render(t){const B=[...document.querySelectorAll(".bg")],N=S.scenes.length,X=0.35;
@@ -36,6 +36,6 @@ function render(t){const B=[...document.querySelectorAll(".bg")],N=S.scenes.leng
  if(S.end&&t>=te){const ph=E.querySelector(".ph"),k=Math.min(1,(t-te)/0.45);ph.style.transform=`translateY(${(1-(1-Math.pow(1-k,3)))*60}px) scale(${.92+.08*(1-Math.pow(1-k,3))})`;E.style.background=`rgba(8,8,14,${.55*Math.min(1,(t-te)/0.3)})`}
  let c=null;for(const x of S.caps)if(t>=x.t0)c=x;const el=document.querySelector("#t .in"),tt=document.getElementById("t");tt.style.zIndex=60;
  const key=c?c.text:"";if(key!==last){el.innerHTML=c?fmt(c.text):"";last=key}
- if(c){const k=Math.min(1,(t-c.t0)/0.25);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*6}px)`}
+ if(c){const k=c.t0<=0?1:Math.min(1,(t-c.t0)/0.25);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*6}px)`}
  tt.style.top=(c&&c.pos=="top")?"-430px":"0";if(S.end&&t>=te)el.style.opacity=Math.max(0,1-(t-te)/0.2)}
 </script></body></html>

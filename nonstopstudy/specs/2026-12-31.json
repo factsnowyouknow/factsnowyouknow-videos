@@ -1,0 +1,43 @@
+[
+ {
+  "id": "2026-12-31-EN-aes-pretty-notes",
+  "tpl": "aes",
+  "scenes": [
+   {
+    "bg": "aes/notes_highlighters_01",
+    "d": 2.6,
+    "zoom": [
+     1.03,
+     1.11
+    ],
+    "dim": 0.38
+   },
+   {
+    "bg": "aes/desk_books_highlighters_01",
+    "d": 2.6,
+    "zoom": [
+     1.11,
+     1.03
+    ],
+    "dx": -10,
+    "dim": 0.15
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "stop making notes so pretty\nyou're scared to actually use them ✍️"
+   },
+   {
+    "t0": 2.6,
+    "text": "now I just snap mine\nand an app quizzes me on them 📚"
+   }
+  ],
+  "end": {
+   "img": "en_uni/q_question",
+   "d": 1.8,
+   "label": "NonStopStudy",
+   "sub": "link in bio"
+  }
+ }
+]

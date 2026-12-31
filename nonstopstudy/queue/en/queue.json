@@ -35,14 +35,20 @@
  },
  {
   "id": "2026-12-31-EN-aes-start-tomorrow",
-  "file": "nonstopstudy/queue/en/2026-12-31-EN-aes-start-tomorrow.mp4",
-  "status": "approved",
+  "file": "videos/2026-12-31-EN-aes-start-tomorrow.mp4",
+  "status": "scheduled",
   "format": "aes",
   "bg": [
    "desk_night_papers_01",
    "desk_lamp_warm_01"
   ],
   "caption": "be honest… how many times have you said \"tomorrow\" this week? 🫠 #studytok #studywithme #university #nonstopstudy",
-  "note": "first video in the new real-photo format (2026-12-30 review)"
+  "note": "first video in the new real-photo format (2026-12-30 review); re-rendered 12-31 with instant first caption + dim 0.3",
+  "slot": "17:30 Europe/Madrid",
+  "hook_type": "relatable-student-moment",
+  "feature": "daily plan (Today screen)",
+  "duration": 7.2,
+  "scenes": 2,
+  "experiment": "E5"
  }
 ]

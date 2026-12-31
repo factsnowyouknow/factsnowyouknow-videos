@@ -1,4 +1,43 @@
-[{"id":"2026-12-31-EN-aes-start-tomorrow","tpl":"aes",
-"scenes":[{"bg":"aes/desk_night_papers_01","d":2.7,"zoom":[1.03,1.11]},{"bg":"aes/desk_lamp_warm_01","d":2.7,"zoom":[1.12,1.04],"dx":-12}],
-"caps":[{"t0":0,"text":"me every night:\n\"I'll start studying tomorrow\" 🫠"},{"t0":2.7,"text":"until an app started telling me\nexactly what to study each day 📚"}],
-"end":{"img":"en_uni/today","d":1.8,"label":"NonStopStudy","sub":"link in bio"}}]
+[
+ {
+  "id": "2026-12-31-EN-aes-start-tomorrow",
+  "tpl": "aes",
+  "scenes": [
+   {
+    "bg": "aes/desk_night_papers_01",
+    "d": 2.7,
+    "zoom": [
+     1.03,
+     1.11
+    ],
+    "dim": 0.3
+   },
+   {
+    "bg": "aes/desk_lamp_warm_01",
+    "d": 2.7,
+    "zoom": [
+     1.12,
+     1.04
+    ],
+    "dx": -12,
+    "dim": 0.12
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "me every night:\n\"I'll start studying tomorrow\" 🫠"
+   },
+   {
+    "t0": 2.7,
+    "text": "until an app started telling me\nexactly what to study each day 📚"
+   }
+  ],
+  "end": {
+   "img": "en_uni/today",
+   "d": 1.8,
+   "label": "NonStopStudy",
+   "sub": "link in bio"
+  }
+ }
+]
