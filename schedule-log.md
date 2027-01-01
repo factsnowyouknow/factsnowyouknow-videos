@@ -16,3 +16,7 @@ YouTube: upload refused (daily limit already used by janitor-secret, which goes 
 ## 2026-12-31 (planning 2027-01-01)
 Data: TikTok "now you know" 28 d, 30 videos; the 12-29/12-30 autopilot posts all landed at 705–737 views regardless of hour (10h, 12h, 15h, 18h, 22h): the baseline push is the same in every slot, content decides. Instagram 7 reels 124–157 views, flat by hour too.
 Plan for 01-01: 12:27 fireworks colours (timely for New Year's Day morning, people just watched fireworks; experiment), 15:27 stomach lining (body), 18:27 tickle (strongest, "you" + send-to-a-friend; proven 18h slot, YouTube "claude"). 22:27 stays off (night untested beyond one weak post; Oriol says nights don't work).
+
+## 2027-01-01 (planning 2027-01-02, Saturday)
+Data: TikTok 28 d; every post 12-29..12-31 landed 703–746 views whatever the hour (09h, 11h, 14h, 17h, 21h UTC). IG 125–163 views, flat by hour. Hour still doesn't decide reach; content does.
+Plan for 01-02: 12:27 blink (body fact, lunch), 15:27 nose (experiment, try_it), 18:27 otters (strongest, YouTube "claude"; 18h holds the best video ever and US-East lunch). 22:27 stays off.

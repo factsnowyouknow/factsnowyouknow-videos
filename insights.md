@@ -18,6 +18,9 @@
 - 3D/Blender loop style (from 12-31): first posts go out 12-31 (fox, octopus, pizza). Compare their views/full-watch/shares vs the 2D story videos on 01-01/01-02 before changing anything else.
 - Chatterbox voice: CAPS punch words get mispronounced ("METAL" -> "meat owl", "ITSELF" -> "IT yourself", "KNOWS" -> "knew asks"). Keep CAPS only in the on-screen caption, write the voice line in lowercase. Check every line with faster-whisper (base.en) before rendering. (2026-12-31)
 
+- 2027-01-02 EXPERIMENT (made 01-01): new hook type `try_it` (viewer checks something on their own body right now: "Right now you're breathing mostly through ONE nostril... check!") at 15:27, 3D blob character. Hypothesis: an instruction the viewer can test instantly raises comments ("left!") and rewatches vs the you_framing baseline. Check 01-03/01-04.
+- 3D first results (12-31 posts, ~1 day): fox (Khronos rigged animal, real snowy scene, curiosity_gap "might") = account-best full-watch 26% (TT) + best IG watch 11.1 s / 163 views, 37 likes/1k. Octopus (procedural, shock_number) 11% full-watch, 12 likes/1k; bitcoin pizza (money, 3D room) 11%, 9 likes/1k. n=3: a cute animal story in a natural setting works, abstract/money 3D not (yet). (checked 2027-01-01)
+
 ## Daily log
 ### 2026-12-29
 - Videos: (1) "You're about 1 cm taller every morning" – human body, you_framing, neon, 12.9 s; (2) "A janitor quietly saved $8 million" (Ronald Read) – money, aspirational, B&W, 14.9 s, the day's YouTube upload (scheduled 18:30); (3) "Bulls can't even see red" – animals, myth_bust, neon, 13.5 s = experiment.
@@ -40,3 +43,9 @@
 - Craft notes: renders came out pastel -> compkit now has a GRADE (saturation/contrast) option; fireworks get a bloom pass in comp. Procedural characters only (no external assets, nothing to credit).
 - Fact checks: tickling = cerebellum predicts & dampens self-touch (UCL/Blakemore); stomach lining renews in ~3–5 days (Alaska Science Forum: ~3 days) -> said "every few days"; fireworks Sr red / Ba green / Cu blue / Na yellow (USGS, The Conversation), blue "hardest" = said "experts say".
 - Voice: 4 lines regenerated after ASR check (CAPS mispronounced, 1 hallucinated "Now!").
+
+### 2027-01-01 (made the 3 videos for 2027-01-02, all 3D Blender loops, Chatterbox voice)
+- Videos: (1) 12:27 "You go blind about 15 times a minute" – human body/eyes, shock_number + send line, park scene, blob character with eyelids + transparent-head brain shot; (2) 15:27 "You breathe through one nostril at a time" – human body, try_it = EXPERIMENT; (3) 18:27 "Sea otters hold hands when they sleep" – animals + relationship ("send this to the one you'd never let go"), golden-hour ocean, procedural otters, YouTube "claude" (strongest: cute animal like the fox winner + send reason).
+- Why: TikTok views are still flat (703–746 for every post 12-29..12-31, hour doesn't matter); fox (animal story) gave the best full-watch of any video; heart/Cleopatra still lead shares; IG test wants 2/3 about the viewer + a send reason (all 3 end with a send line or a "now you will" loop).
+- Fact checks: otters hold paws/wrap in kelp to avoid drifting apart, group = raft (Discover, A-Z Animals; holding paws is not constant, so said "hold hands when they sleep" without "always"); nasal cycle ~75/25 airflow, switches every ~2–2.5 h, most people don't notice (LiveScience, Wikipedia/Heetderks) -> said "every few hours"; blink ~15/min and the brain dampens visual cortex during blinks (Sci Am / UCL Bristow 2005, UW Chudler).
+- Voice: 1 otter line regenerated after ASR check ("grab a paw" garbled).

@@ -36,3 +36,15 @@ Bottom 3:
 - moon footprints: 13 likes/1k.
 IG: likes still ~1% of views, 0 shares/saves everywhere: Instagram test (PLAYBOOK 2d) continues.
 Rule for 01-01 (first 3D/Blender day after fox/octopus/pizza on 12-31): 2 "you"-body videos (tickle = you_framing + send-to-a-friend, stomach = shock fact about your body), 1 experiment: timely topic (fireworks colours on New Year's Day, curiosity_gap/chemistry).
+
+## 2027-01-01
+Data: 33 TikTok videos (28 d), views flat 703–746 for all autopilot posts (12-29..12-31); 10 IG reels 125–163 views (octopus IG row shows 0 views: probably not processed yet).
+Top 3:
+- fox-magnetic-hunt (curiosity_gap animals, 3D rigged fox, 20 s): 26% full-watch (account best), 9.4 s avg, 37 likes/1k; IG best 163 views, 11.1 s avg watch.
+- heart-100000-beats (you_framing body): still the share leader (4), 20% full-watch.
+- cleopatra-moon-landing (comparison history): 3 shares + 1 follow, 19% full-watch.
+Bottom 3:
+- bitcoin-pizza (curiosity_gap money, 3D room, 21 s): 9 likes/1k, 11% full-watch, IG 26 views early.
+- octopus-three-hearts (shock_number animals, procedural 3D): 12 likes/1k, 11% full-watch, 5.4 s avg.
+- bulls (myth_bust, night): unchanged weakest.
+Rule for 01-02: cute animal story in a natural scene (otters, fox-like) + 2 "you" body facts; experiment = try_it hook (nose).
