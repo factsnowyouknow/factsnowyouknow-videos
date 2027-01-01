@@ -204,5 +204,29 @@
    "en.wikipedia.org/wiki/Nasal_cycle"
   ],
   "note": "Made 2027-01-01 for 2027-01-02. EXPERIMENT: try_it hook (viewer checks their own nose). Procedural Blender blob character (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-02-sea-otters-hold-hands.mp4",
+  "slug": "sea-otters-hold-hands",
+  "title": "Sea otters hold hands when they sleep",
+  "caption": "Sea otters hold hands when they sleep 🦦🤝 so they don't drift apart on the open ocean. Some wrap themselves in kelp instead 🌿 and a whole group floating together is called a raft! Who would you hold on to? 👇 #seaotter #otters #animals #cuteanimals #facts #didyouknow #nowyouknow #fyp",
+  "caption_instagram": "Sea otters hold hands when they sleep 🦦🤝\nSend this to the one you'd never let drift away 💕\n#seaotters #otters #cuteanimals #animalfacts #didyouknow",
+  "topic": "Sea otters hold paws / wrap in kelp while sleeping to avoid drifting apart; a floating group is a raft",
+  "style": "3d_blender_loop",
+  "hook_type": "curiosity_gap",
+  "topic_area": "animals",
+  "duration": 19.3,
+  "experiment": false,
+  "status": "approved",
+  "slot_date": "2027-01-02",
+  "slot": "18:27",
+  "youtube": "claude",
+  "youtube_title": "Sea otters hold hands when they sleep 🦦🤝 #shorts",
+  "youtube_description": "Sea otters hold hands (paws!) when they sleep so they don't drift apart on the open ocean. Some wrap themselves in kelp, and a group floating together is called a raft. Send this to the one you'd never let go 💕\n#shorts #seaotters #otters #animals #cuteanimals #facts #didyouknow",
+  "sources": [
+   "discovermagazine.com/planet-earth/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle",
+   "a-z-animals.com/animals/otter/why-do-otters-hold-hands/"
+  ],
+  "note": "Made 2027-01-01 for 2027-01-02. Strongest of the day (cute animal story like the fox winner + send reason). Procedural Blender otters + Ocean modifier (no external assets)."
  }
 ]
