@@ -42,3 +42,8 @@ calendar, confetti): `python3 scene.py <scene> still 0.3 <frame>` / `scene.py <s
 - 3d/check.py <mp4> <sheet.jpg>: contact sheet + loop diff + audio level start/end.
 - Voice QA: engine/asrcheck.py <dir...> (pip install faster-whisper; transcribes every vo line). Chatterbox mispronounces CAPS words -> voice lines lowercase, CAPS only in captions. engine/cbregen.py <dir> <idx> <seed> regenerates one line.
 - Render speed seen: room+SSS character ~9 s/frame, simple dark scenes ~2-3 s/frame at 0.42.
+
+## Added 2027-01-01
+- Templates 3d/otters/ (Ocean-modifier sea at golden hour, procedural sea otters, kelp), 3d/nose/ (blob character in a bedroom + inside-the-nose tunnels), 3d/blink/ (blob with animated eyelids in a park, light dimming, transparent head with visual-cortex glow).
+- OCEAN MODIFIER: wave_scale 0.6 makes ~0.6 m swells that swallow 1 m characters on some frames (stills at other frames looked fine!). Keep wave_scale <= 0.3 and make floating things ride the surface (otters/scene.py sea_h(): sample the evaluated ocean mesh per keyframe). Always check stills at frame 1 AND mid AND end.
+- Render speed seen: room scene with blob ~10 s/frame, ocean ~6 s/frame at 0.42.
