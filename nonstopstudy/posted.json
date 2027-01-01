@@ -104,5 +104,27 @@
   "tiktok_account": "NonStopStudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2026-12-31T16:31:26Z"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "12:00 Europe/Madrid",
+  "lang": "en",
+  "id": "2027-01-01-EN-aes-sixth-reread",
+  "format": "aes",
+  "bg": [
+   "notes_sticky_01",
+   "desk_top_view_01"
+  ],
+  "hook": "stop reading your notes for the 6th time 😵‍💫",
+  "hook_type": "mistake/stop-doing",
+  "feature": "notes to quiz",
+  "duration": 7.0,
+  "scenes": 2,
+  "experiment": "E7",
+  "file": "videos/2027-01-01-EN-aes-sixth-reread.mp4",
+  "tiktok_account": "NonStopStudy",
+  "caption": "how many times have you re-read the same page today? 😵‍💫 #studytok #studywithme #university #nonstopstudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2027-01-01T11:01:14Z"
  }
 ]
