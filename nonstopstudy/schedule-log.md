@@ -11,3 +11,7 @@
 ## 2026-12-31
 - New data: 12-30 17:30 (E3) → 219 views (best autopilot), 13:30 (E4) → 81. 17:30 confirmed as best-reach slot; 13:30 no better.
 - Slots: 12:00 (explore late morning; Oriol's 11:18 post had the best likes/watch) and 17:30 (best reach). 5.5 h apart. New Year's Eve: avoided late evening.
+
+## 2027-01-01
+- New data: 12-31 12:00 (E6) → 234 views, 10 likes, 2.64 s; 17:30 (E5) → 217 views, 5 likes, 1.28 s. 12:00 slightly ahead (NYE; n=1).
+- Slots: 12:00 (exploit, won yesterday; ≥90 min after the 10:23 run start) and 17:30 (best reach overall: 746 / 220 / 217). 5.5 h apart.

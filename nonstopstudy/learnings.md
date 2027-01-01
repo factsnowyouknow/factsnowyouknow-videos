@@ -27,6 +27,11 @@ lofi bed. If "aes" videos still underperform Oriol's own photo-mode posts, propo
 himself with a trending sound.
 
 ## What works
+- **Hint (n=2 aes vs 4 app-card, 01-01): the real-photo "aes" format fixed likes.** E6 aes 10 likes / 2.64 s / 234 views and E5 aes
+  5 likes / 217 views vs 0–2 likes on every app-card video. E6 matches Oriol's own photo posts (10–13 likes, 2.4–2.9 s). Keep aes as default.
+- Hint (n=2 aes): inside aes, the stop-doing hook (E6, 2.64 s, 4.3% full-watch, 10 likes) beat the relatable-moment hook (E5, 1.28 s, 0% full, 5 likes).
+  Stop-doing is now the best hook type in BOTH formats (E3 2.34 s, E6 2.64 s) → exploit it.
+- Hint (n=1 each): 12:00 Madrid (E6) ≥ 17:30 (E5) on views, likes and watch (New Year's Eve, so weak evidence).
 - Hint (n=7): the pre-autopilot posts (Oriol's own, caption "CHECK BIO!!") all beat the autopilot ones: 91–746 views vs 75–76.
   The two 12-28 posts with duration 0 (likely photo/slideshow posts, which Windsor can't publish) had the best watch time
   (2.9–3.9 s) and the most likes (109). → the clean "white background + app card" look may read as an ad.
@@ -65,6 +70,17 @@ himself with a trending sound.
   new late-morning slot near Oriol's best-engagement post (11:18). Hypotheses: (a) stop-doing beats relatable-moment inside the aes format;
   (b) 12:00 ≥ 17:30 on likes. Note: New Year's Eve may depress both. Judge 01-02.
 
+- E6 JUDGED (early, ~22 h): (a) CONFIRMED stop-doing > relatable inside aes; (b) CONFIRMED 12:00 ≥ 17:30 (234 vs 217 views, 10 vs 5 likes). NYE caveat.
+- E5 JUDGED (early, ~17 h): real-photo format got ≥5 likes (vs 0–2) but avg watch only 1.28 s (< 2.5 s target) → format helps likes; the hook matters for watch time.
+- E3/E4 JUDGED 01-01: E3 stop-doing 220 views 2.34 s (target 1.5 s met); E4 dark text-first rejected (0.99 s).
+
+- E7 2027-01-01 12:00 (EXPLOIT): format=aes, hook_type=mistake/stop-doing ("stop reading your notes for the 6th time 😵‍💫"), feature=notes→quiz
+  (quiz screen on end card), 7.0 s, 2 photos (notes_sticky_01 + desk_top_view_01), 12:00 slot (won on 12-31). Hypothesis: repeats E6 → avg watch ≥ 2.5 s
+  and ≥ 8 likes. Judge 01-03.
+- E8 2027-01-01 17:30 (EXPLORE): format=aes, NEW hook_type=curiosity/why ("why you forget everything the day after the exam 🧠"), feature=flashcards
+  (end card), SHORTER 6.2 s with ONE photo (desk_lamp_night_01). Hypotheses: (a) curiosity/why ≥ stop-doing on avg watch; (b) 1 photo / 6.2 s gives a higher
+  full-watch rate than 2 photos / 7 s (E6 4.3%). Judge 01-03.
+
 ## Per-video results (fill when ≥24 h old)
 | date | id | hook_type | feature | dur | views | avg watch | full-watch | likes | shares | follows |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -72,8 +88,10 @@ himself with a trending sound.
 | 12-29 21:30 | E2 stop-silent-revision | stop-doing+result-first | oral | 7.0 | 79 | 1.21 s | 2.2% | 1 | 0 | 0 |
 | 12-30 13:30 | E4 exam-zero-plan | pain-question, dark text-first | exam plan | 7.4 | 81 | 0.99 s | 1.1% | 2 | 1 | 0 |
 | 12-30 17:30 | E3 stop-highlighting | stop-doing+result-first | notes→quiz | 6.6 | 219 | 2.34 s | 6.1% | 2 | 0 | 0 |
-| 12-30 14:52 | (Oriol) real photo of marked notes | photo | — | 8 | 83 | 2.44 s | 4.4% | 13 | 5 | 0 |
-(E1/E2 updated 12-31 at ~40 h; E1 now 78 views, 0.98 s, 2 likes. E3/E4 read at ~17–21 h old on 12-31 — re-read 01-01. Windsor cache, no refresh on this plan.)
+| 12-30 14:52 | (Oriol) real photo of marked notes | photo | — | 8 | 84 | 2.42 s | 4.3% | 13 | 5 | 0 |
+| 12-31 12:00 | E6 aes-pretty-notes | aes, stop-doing | notes→quiz | 7.0 | 234 | 2.64 s | 4.3% | 10 | 1 | 0 |
+| 12-31 17:30 | E5 aes-start-tomorrow | aes, relatable-moment | daily plan | 7.2 | 217 | 1.28 s | 0% | 5 | 0 | 0 |
+(01-01 read: E3 220 views, E4 81, E1 78, E2 79 — stable. E5/E6 read at ~17–22 h, re-read 01-02. E1/E2 updated 12-31 at ~40 h; E1 now 78 views, 0.98 s, 2 likes. E3/E4 read at ~17–21 h old on 12-31 — re-read 01-01. Windsor cache, no refresh on this plan.)
 
 ## Daily log
 ### 2026-12-29
@@ -113,3 +131,12 @@ himself with a trending sound.
 - Next: judge E5/E6 on 01-02. On 01-01 keep aes for both; explore curiosity/why or challenge hook; try 1 photo only (6 s) vs 2 photos.
 - 12:00 E6 aes-pretty-notes posted OK (no post id returned by TikTok).
 - 17:30 E5 aes-start-tomorrow posted OK (no post id returned by TikTok).
+
+### 2027-01-01
+- Analysis: first aes videos = big step up in likes: E6 (aes + stop-doing, 12:00) 234 views, 10 likes, 2.64 s — best autopilot video so far and on par with
+  Oriol's photo posts; E5 (aes + relatable, 17:30) 217 views, 5 likes, but 1.28 s. Stop-doing wins in both formats; 12:00 ≥ 17:30 (NYE, weak).
+- Queue: no "approved" entries. img/aes has 17 photos → 2 videos.
+- Videos: E7 aes-sixth-reread at 12:00 (EXPLOIT: aes + stop-doing + notes→quiz, 12:00) and E8 aes-why-forget at 17:30 (EXPLORE: curiosity/why hook,
+  flashcards, 1 photo, 6.2 s). Stills checked: E8's text sat over the bright lamp → dim raised 0.15 → 0.35.
+- Skipped photos writing_night_01 and notes_flashcard_01 for aes: they have readable text burnt in.
+- Next (01-02): if E7 holds ≥ 2.5 s, keep stop-doing as exploit; explore challenge/speed or pov inside aes, and test a 20:00–21:00 slot or a caption without a question.

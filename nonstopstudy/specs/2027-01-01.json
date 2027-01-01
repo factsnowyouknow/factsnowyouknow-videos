@@ -1,0 +1,27 @@
+[
+ {
+  "id": "2027-01-01-EN-aes-sixth-reread",
+  "tpl": "aes",
+  "scenes": [
+   {"bg": "aes/notes_sticky_01", "d": 2.6, "zoom": [1.03, 1.11], "dim": 0.4},
+   {"bg": "aes/desk_top_view_01", "d": 2.6, "zoom": [1.11, 1.03], "dx": -10, "dim": 0.3}
+  ],
+  "caps": [
+   {"t0": 0, "text": "stop reading your notes\nfor the 6th time 😵‍💫"},
+   {"t0": 2.6, "text": "now an app turns them\ninto a quiz instead 📚"}
+  ],
+  "end": {"img": "en_uni/q_question", "d": 1.8, "label": "NonStopStudy", "sub": "link in bio"}
+ },
+ {
+  "id": "2027-01-01-EN-aes-why-forget",
+  "tpl": "aes",
+  "scenes": [
+   {"bg": "aes/desk_lamp_night_01", "d": 4.4, "zoom": [1.02, 1.12], "dim": 0.35}
+  ],
+  "caps": [
+   {"t0": 0, "text": "why you forget everything\nthe day after the exam 🧠"},
+   {"t0": 2.2, "text": "you read it 5 times.\nyou never tested yourself once 📝"}
+  ],
+  "end": {"img": "en_uni/cards1", "d": 1.8, "label": "NonStopStudy", "sub": "link in bio"}
+ }
+]
