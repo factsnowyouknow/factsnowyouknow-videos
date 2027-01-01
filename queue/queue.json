@@ -228,5 +228,28 @@
    "a-z-animals.com/animals/otter/why-do-otters-hold-hands/"
   ],
   "note": "Made 2027-01-01 for 2027-01-02. Strongest of the day (cute animal story like the fox winner + send reason). Procedural Blender otters + Ocean modifier (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-02-blind-when-you-blink.mp4",
+  "slug": "blind-when-you-blink",
+  "title": "You go blind 15 times a minute",
+  "caption": "You go blind about 15 times a minute 👁️ Every blink closes your eyes for a split second, but your brain switches off part of your vision so you never notice the darkness 🧠 Did you just blink? 👀 #eyes #brain #humanbody #science #facts #didyouknow #nowyouknow #fyp",
+  "caption_instagram": "You go blind about 15 times a minute 👁️\nSend this to the friend who says they never miss a thing 👀\n#humanbody #brainfacts #eyes #didyouknow #sciencefacts",
+  "topic": "Blinking ~15 times a minute; the brain dampens visual-cortex activity during blinks so we don't notice the darkness",
+  "style": "3d_blender_loop",
+  "hook_type": "shock_number",
+  "topic_area": "human_body",
+  "duration": 17.3,
+  "experiment": false,
+  "status": "approved",
+  "slot_date": "2027-01-02",
+  "slot": "12:27",
+  "youtube": "oriol",
+  "youtube_title": "You go blind 15 times a minute (and never notice) 👁️ #shorts",
+  "sources": [
+   "scientificamerican.com/article/blinking-turns-off-the-br/",
+   "staff.washington.edu/chudler/blink.html"
+  ],
+  "note": "Made 2027-01-01 for 2027-01-02. Procedural Blender blob character with eyelids (no external assets)."
  }
 ]
