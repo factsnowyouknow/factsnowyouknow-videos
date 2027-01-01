@@ -30,6 +30,48 @@ short/brain.py + short/vanish.py examples), the voice model at /home/claude/tts 
 - Slots: daytime only (12:27, 15:27, 18:27). Oriol says nights don't work and the data agrees (22h was the weakest);
   only test 22:27 again if the data later shows night posts doing well.
 
+## 0b. GROWTH SYSTEM (Oriol 2027-01-01: "apply the faceless-account plan to the automated videos")
+Source: the plan doc https://claude.ai/artifact/VP92zuncThhfFJYqo5Gygy (made for a Spanish law account; only the METHODS
+apply here — @factsnowyouknow stays English curiosities).
+
+Pillars (start weights; the learning loop 2c moves them with data, re-weigh every Sunday):
+| Pillar | Weight | Examples |
+| Money you didn't know (aspirational, surprising numbers) | 30% | bitcoin pizza, penny cost, compound interest stories |
+| Body & space mind-blowers | 25% | brain energy, octopus hearts, moon footprints |
+| Animal superpowers | 20% | fox magnetic hunting, ... |
+| History told as a story | 15% | one person, one twist |
+| "Is it true?" myth-busting | 10% | goldfish memory, lightning twice |
+
+Every video (15–25 s):
+1. 0–1 s HOOK: the surprising claim with its number, on screen AND in the voice.
+2. 1–5 s SITUATION the viewer recognises (3D scene).
+3. 5–15 s THE REVEAL: the fact, with one big number/word overlay.
+4. 15–20 s TWIST or "why": the part people comment on.
+5. LOOP: an unfinished line that the hook completes (PLAYBOOK 3b). No end card.
+Hook formulas: "You've been doing X wrong your whole life" · "This costs more than it's worth" · "X has THREE…" ·
+"In <year>, a man…" · "Scientists still can't explain…" · "Is it true that…? Not quite." · numbers > adjectives.
+Never a claim the verified source doesn't support ("90% of people…" only with a source).
+
+Search + captions: first caption line = the question as people search it ("why do foxes jump into snow"), the key words
+also on screen, 3–5 specific hashtags (+ #nowyouknow), end with a question to drive comments.
+
+Series: when a video beats the median by 1.5x, make a "Part 2" (same topic, next fact) within 3 days; when a comment
+asks a good question, the next video on that topic answers it (say so in the caption: "You asked…").
+
+Weekly YouTube long video (needed: from 2027-02-01 YPP entry = 1,000 subs + 8,000 watch hours or 20M Shorts views/90 d):
+every SATURDAY run also build SUNDAY's compilation "N Mind-Blowing Facts You Didn't Know (Week X)": the week's Shorts
+back to back, 1920x1080 (each vertical video centred over a blurred, darkened copy of itself), a 3-s title card and
+chapter titles; upload only to YouTube. Queue entry: status "youtube_only" (the TikTok/IG publisher ignores it),
+slot_date Sunday, slot "18:27", "youtube": "claude", "kind": "compilation"; that Sunday all 3 Shorts get "youtube": "oriol"
+(Windsor allows 1 YouTube upload a day). Deliver it to Oriol with the others. Aim 6–10 min: if the week's Shorts
+are shorter, add the previous week's best.
+
+Weekly metrics (Sundays, in insights.md): average watch time + full-watch rate, saves + shares per 1,000 views,
+profile visits and follows per 1,000 views, by pillar and hook type. Shares/saves beat likes when ranking.
+
+Monetisation notes: TikTok Creator Rewards is not open to creators living in Spain, so don't plan on it. Priorities:
+YouTube Partner Program (long videos), then a link-in-bio offer once the accounts pass 1,000 followers (ask Oriol first).
+
 ## 1b. Queue (no approval needed)
 - Oriol (2026-12-28): publish ALL videos yourself, never ask him for approval first.
 - `queue/queue.json` holds videos made in advance. Use every entry whose status is "approved" or "pending_review"
