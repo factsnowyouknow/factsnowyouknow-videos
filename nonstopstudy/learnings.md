@@ -141,3 +141,4 @@ himself with a trending sound.
 - Skipped photos writing_night_01 and notes_flashcard_01 for aes: they have readable text burnt in.
 - Next (01-02): if E7 holds ≥ 2.5 s, keep stop-doing as exploit; explore challenge/speed or pov inside aes, and test a 20:00–21:00 slot or a caption without a question.
 - 12:00 E7 aes-sixth-reread posted OK (no post id returned by TikTok).
+- 17:30 E8 aes-why-forget posted OK (no post id returned by TikTok).
