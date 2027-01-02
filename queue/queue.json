@@ -324,5 +324,32 @@
    "pbs.org/wgbh/nova/article/wombats-poop-cubes"
   ],
   "note": "Made 2027-01-02 for 2027-01-03. Procedural Blender wombat, bush and gut cutaway (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-03-weekly-compilation-week-1.mp4",
+  "slug": "weekly-compilation-week-1",
+  "kind": "compilation",
+  "title": "18 Mind-Blowing Facts You Didn't Know (Week 1)",
+  "youtube_title": "18 Mind-Blowing Facts You Didn't Know (Week 1) \ud83e\udd2f",
+  "youtube_description": "18 mind-blowing facts from this week on @factsnowyouknow: your body, space, animals, money and history, all in one video \ud83e\udd2f\n\nChapters:\n0:00 Intro\n0:03 You're about 1 cm taller every morning\n0:17 The janitor who secretly saved $8 million\n0:41 Bulls can't even see red\n0:56 Your heart beats 100,000 times a day\n1:13 Cleopatra lived closer to the Moon landing than to the pyramids\n1:32 The secretary with a secret fortune\n1:54 Foxes might hunt with Earth's magnetic field\n2:17 An octopus has three hearts\n2:38 The 10,000-bitcoin pizzas\n3:02 Every firework color comes from a metal\n3:20 Your stomach builds a new lining every few days\n3:40 Why you can't tickle yourself\n3:59 You go blind every time you blink\n4:18 You breathe through one nostril at a time\n4:38 Sea otters hold hands when they sleep\n4:59 Earth is closest to the Sun in January\n5:25 Making one penny cost almost 4 cents\n5:50 Wombats poop cubes\n\nWhich fact surprised you the most? Tell us in the comments \ud83d\udc47\nNew facts every day: subscribe so you don't miss one.\n\n3D fox in fact #7: PixelMannen (CC0), rigging & animation tomkranis (CC BY 4.0), glTF conversion @AsoboStudio & @scurest (CC BY 4.0).\n\n#facts #didyouknow #science #funfacts #nowyouknow",
+  "youtube_tags": [
+   "facts",
+   "did you know",
+   "fun facts",
+   "science facts",
+   "mind blowing facts",
+   "human body facts",
+   "animal facts",
+   "space facts"
+  ],
+  "caption": "18 mind-blowing facts from this week on @factsnowyouknow: your body, space, animals, money and history, all in one video \ud83e\udd2f\n\nChapters:\n0:00 Intro\n0:03 You're about 1 cm taller every morning\n0:17 The janitor who secretly saved $8 million\n0:41 Bulls can't even see red\n0:56 Your heart beats 100,000 times a day\n1:13 Cleopatra lived closer to the Moon landing than to the pyramids\n1:32 The secretary with a secret fortune\n1:54 Foxes might hunt with Earth's magnetic field\n2:17 An octopus has three hearts\n2:38 The 10,000-bitcoin pizzas\n3:02 Every firework color comes from a metal\n3:20 Your stomach builds a new lining every few days\n3:40 Why you can't tickle yourself\n3:59 You go blind every time you blink\n4:18 You breathe through one nostril at a time\n4:38 Sea otters hold hands when they sleep\n4:59 Earth is closest to the Sun in January\n5:25 Making one penny cost almost 4 cents\n5:50 Wombats poop cubes\n\nWhich fact surprised you the most? Tell us in the comments \ud83d\udc47\nNew facts every day: subscribe so you don't miss one.\n\n3D fox in fact #7: PixelMannen (CC0), rigging & animation tomkranis (CC BY 4.0), glTF conversion @AsoboStudio & @scurest (CC BY 4.0).\n\n#facts #didyouknow #science #funfacts #nowyouknow",
+  "duration": 375.8,
+  "format": "1920x1080",
+  "style": "compilation",
+  "status": "youtube_only",
+  "slot_date": "2027-01-03",
+  "slot": "18:27",
+  "youtube": "claude",
+  "note": "Weekly YouTube long video (PLAYBOOK 0b), built 2027-01-02 from the Shorts of 12-29..01-03 (the duplicate janitor-8-million left out). Upload only to YouTube; the TikTok/IG publisher ignores youtube_only."
  }
 ]
