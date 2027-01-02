@@ -8,6 +8,9 @@
 - Instagram: 4 reels, 129–157 views each; story format (janitor-secret) has the best watch time (11.9 s) and lowest skip (35% vs 39–46%). (2026-12-30)
 - FORMAT: illustrated story sets (Oriol's minimum since 2026-12-29) hold viewers: janitor-secret 17% full-watch at 21 s. n=1, keep testing; likes are low, so end with a question that invites comments.
 
+- PILLARS (re-weighed 2027-01-02, TikTok 12-28..01-01, shares+saves per 1k views): body & space 35% (fireworks 9.9, heart 6.9, taller 1.4), animals 20% (fox best watch 26% but 0 shares; octopus/bulls weak), money 20% (janitor/secretary/bitcoin = 0-1.3 shares+saves per 1k, though the stories hold watch time), history 15% (Cleopatra 6.8), myth-busting 10% (bulls weakest). Recheck Sunday 01-03/01-10.
+- TIMELY: fireworks on New Year's Day = account-best full-watch (34%) and best shares+saves (4 shares, 3 saves). n=1 but a big gap: keep 1 timely topic when the calendar offers one (01-03 perihelion).
+
 ## Experiments
 
 - 2026-12-29 EXPERIMENT: myth_bust hook on an animal topic ("Bulls can't even see red") in the untested 22:30 slot. Hypothesis: myth_bust + animals beats the ~770 median and gets more comments (people argue). Result (2026-12-30, ~11 h in): weak start, 525 views (median 729), 4 likes/1k, 11% full-watch; IG 129 views. Recheck on 12-31; 22:30 slot paused meanwhile.
@@ -19,6 +22,8 @@
 - Chatterbox voice: CAPS punch words get mispronounced ("METAL" -> "meat owl", "ITSELF" -> "IT yourself", "KNOWS" -> "knew asks"). Keep CAPS only in the on-screen caption, write the voice line in lowercase. Check every line with faster-whisper (base.en) before rendering. (2026-12-31)
 
 - 2027-01-02 EXPERIMENT (made 01-01): new hook type `try_it` (viewer checks something on their own body right now: "Right now you're breathing mostly through ONE nostril... check!") at 15:27, 3D blob character. Hypothesis: an instruction the viewer can test instantly raises comments ("left!") and rewatches vs the you_framing baseline. Check 01-03/01-04.
+- 2027-01-01 fireworks timely experiment RESULT (01-02, ~1 day): 710 views (flat like all), but 34% full-watch (record), 9.0 s avg, 4 shares + 3 saves, 37 likes/1k; IG 154 views, 4 likes (2.6%). Positive: timely + curiosity_gap + 3D night bloom.
+- 2027-01-03 EXPERIMENT (made 01-02): money pillar with the "this costs more than it's worth" hook formula ("Making one penny cost almost 4 cents", shock_number) + a "you" ending (your couch / jar of pennies) + send line, 3D studio/room. Hypothesis: a money fact framed as a loss the viewer can relate to gets shares/saves where the money stories got none (0-1.3 per 1k). Check 01-04/01-05.
 - 3D first results (12-31 posts, ~1 day): fox (Khronos rigged animal, real snowy scene, curiosity_gap "might") = account-best full-watch 26% (TT) + best IG watch 11.1 s / 163 views, 37 likes/1k. Octopus (procedural, shock_number) 11% full-watch, 12 likes/1k; bitcoin pizza (money, 3D room) 11%, 9 likes/1k. n=3: a cute animal story in a natural setting works, abstract/money 3D not (yet). (checked 2027-01-01)
 
 ## Daily log
@@ -51,3 +56,11 @@
 - Voice: 1 otter line regenerated after ASR check ("grab a paw" garbled).
 - Problems fixed before queueing: otters' ocean swells (wave_scale 0.6) hid the otters on ~1/3 of frames -> full re-render with otters riding the sea surface; blink side shot and brain shot cropped the face/eye -> re-framed and re-rendered; nose tunnel shots sat under the caption -> lifted in comp. Render time ~4.5 h for 3 videos (room scenes ~10-15 s/frame).
 - Queued: 12:27 blink (oriol), 15:27 nose (oriol, experiment), 18:27 otters (claude). No repo videos older than 10 days to delete.
+
+### 2027-01-02 (made the 3 videos for 2027-01-03 + the first weekly YouTube compilation, all 3D Blender loops, Chatterbox voice)
+- Videos: (1) 12:27 "Earth is closest to the Sun in January" – space, curiosity_gap, TIMELY (perihelion is on 3 Jan), procedural Earth/Sun + shivering blob in the snow, send line "whoever's complaining about the cold"; (2) 15:27 "Making one penny cost almost 4 cents" – money, shock_number, "costs more than it's worth" hook = EXPERIMENT, ends on your couch / jar of pennies; (3) 18:27 "Wombats poop cubes" – animal superpower, shock_number, Australian bush + gut cutaway (stiff vs stretchy walls).
+- YouTube: Sunday = weekly compilation "18 Mind-Blowing Facts You Didn't Know (Week 1)" (status youtube_only, 18:27, "claude"); all 3 Shorts "oriol".
+- Why: fireworks (timely) set the account records for full-watch and shares+saves; heart/Cleopatra next; money stories keep watch time but get no shares -> testing a money LOSS hook with a "you" ending; animals: the fox natural-scene story still has the best watch time, so a funny animal fact in a natural scene.
+- Fact checks: perihelion ~5 million km (3.1 million mi) closer than aphelion, 30.3 km/s, northern winter ~5 days shorter, seasons from the tilt (EarthSky, WSMV 2026-12-29); penny 3.69 cents to make, final strike 12 Nov 2025, 232-year run, still legal tender, ~300 billion in circulation (US Mint press release); wombats up to 100 cubes a day, gut walls with stiffer and stretchier regions (Georgia Tech / Smithsonian 2021, PBS NOVA); "why" (marking, don't roll away) is a hypothesis -> said "scientists think".
+- Voice: 3 wombat lines regenerated after the ASR check ("Wombats" heard as "1.", "gut has" garbled, "And why" heard as "Y-cubes").
+- YouTube analytics read failed (Windsor's daily YouTube quota was used up); TikTok + IG read fine.

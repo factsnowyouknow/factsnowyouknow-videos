@@ -20,3 +20,7 @@ Plan for 01-01: 12:27 fireworks colours (timely for New Year's Day morning, peop
 ## 2027-01-01 (planning 2027-01-02, Saturday)
 Data: TikTok 28 d; every post 12-29..12-31 landed 703–746 views whatever the hour (09h, 11h, 14h, 17h, 21h UTC). IG 125–163 views, flat by hour. Hour still doesn't decide reach; content does.
 Plan for 01-02: 12:27 blink (body fact, lunch), 15:27 nose (experiment, try_it), 18:27 otters (strongest, YouTube "claude"; 18h holds the best video ever and US-East lunch). 22:27 stays off.
+
+## 2027-01-02 (planning 2027-01-03, Sunday)
+Data: TikTok 28 d: posts 12-29..01-01 at 09-21h UTC all landed 704-749 views; IG 125-163, flat by hour. Hour still doesn't decide reach. Best retention/shares came at 11h UTC (12:27 Madrid: fireworks, fox) and 14h UTC (15:27: Cleopatra), but that follows the content.
+Plan for 01-03: 12:27 perihelion (timely: Earth is closest to the Sun on 3 Jan; lunch slot where the timely fireworks video won), 15:27 penny (money experiment), 18:27 wombat (animal, US-East lunch). 22:27 stays off. YouTube: the weekly compilation (status youtube_only, 18:27) is Claude's upload; all Sunday Shorts are "oriol".

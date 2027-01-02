@@ -48,3 +48,16 @@ Bottom 3:
 - octopus-three-hearts (shock_number animals, procedural 3D): 12 likes/1k, 11% full-watch, 5.4 s avg.
 - bulls (myth_bust, night): unchanged weakest.
 Rule for 01-02: cute animal story in a natural scene (otters, fox-like) + 2 "you" body facts; experiment = try_it hook (nose).
+
+## 2027-01-02
+Data: 36 TikTok videos (28 d), views still flat 704-749 for every autopilot post (12-29..01-01); IG 13 reels 125-163 views. YouTube read failed (Windsor daily YouTube quota used up).
+Top 3 (shares+saves per 1k views, then full-watch):
+- firework-colors-metals (curiosity_gap, timely, 3D night bloom): 9.9 per 1k (4 shares + 3 saves), 34% full-watch = account records. Timely works.
+- heart-100000-beats (you_framing body): 6.9 per 1k, 20% full-watch.
+- cleopatra-moon-landing (comparison history): 6.8 per 1k, 19% full-watch.
+Bottom 3:
+- tickle-yourself (you_framing + send line): 0 shares, 3 likes/1k, 14% full-watch, BUT 4 comments (account best) and IG 2.6% likes.
+- octopus-three-hearts (shock_number animals): 0, 11% full-watch, 5.3 s avg.
+- bulls (myth_bust, night): 0, 11%.
+IG likes/view for 01-01 posts: fireworks 2.6%, tickle 2.6%, stomach 1.3% -> the 2d test target (>=1.8%) is being hit by 2 of 3 send-line videos.
+Rule for 01-03: timely space fact (perihelion, curiosity_gap) + animal superpower (wombat cubes, shock_number) + experiment: money loss hook (penny).

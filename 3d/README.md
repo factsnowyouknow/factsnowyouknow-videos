@@ -47,3 +47,10 @@ calendar, confetti): `python3 scene.py <scene> still 0.3 <frame>` / `scene.py <s
 - Templates 3d/otters/ (Ocean-modifier sea at golden hour, procedural sea otters, kelp), 3d/nose/ (blob character in a bedroom + inside-the-nose tunnels), 3d/blink/ (blob with animated eyelids in a park, light dimming, transparent head with visual-cortex glow).
 - OCEAN MODIFIER: wave_scale 0.6 makes ~0.6 m swells that swallow 1 m characters on some frames (stills at other frames looked fine!). Keep wave_scale <= 0.3 and make floating things ride the surface (otters/scene.py sea_h(): sample the evaluated ocean mesh per keyframe). Always check stills at frame 1 AND mid AND end.
 - Render speed seen: room scene with blob ~10 s/frame, ocean ~6 s/frame at 0.42.
+
+## Added 2027-01-02
+- 3d/kit2.py: shared helpers (sph, bcube, cyl, tube, blob(mood="cold"/"wow", scarf+hat), shiver, snowfall, star_world). Copy next to lib3d.py in /home/claude.
+- Templates 3d/earth/ (procedural Earth with clouds + atmosphere, textured Sun + halo, star world, orbit diagram, tilted axis; comp has a warm BLOOM pass), 3d/penny/ (copper coins with embossed text, studio spotlights, growing/shrinking stacks, living room + couch, glass jar via alpha), 3d/wombat/ (procedural wombat, Australian bush, cube poop, magnifier, see-through gut tube with a Cast-modifier lump morphing sphere -> cube).
+- A Sun lamp must be AIMED (kit: sunlamp(src, dst) with to_track_quat) and emissive spheres need visible_shadow = False or a light inside them is blocked.
+- Weekly compilation (Saturdays, PLAYBOOK 0b): 3d/compilation/build.py (items.json = [[file, chapter title], ...]) -> 1920x1080, blurred backdrop, 3-s title card + 2-s chapter cards, chapters.txt for the YouTube description. Re-encode to ~1.7 Mbit/s so the file stays < 100 MB for GitHub.
+- Render speed seen: space scenes ~8-12 s/frame, bush/room ~12-20 s/frame at 0.42 while another job runs; bloom comp ~5 min per scene.
