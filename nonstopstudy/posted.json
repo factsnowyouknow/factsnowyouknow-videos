@@ -147,5 +147,27 @@
   "caption": "ever blanked on something you were sure you knew? 🧠 #studytok #studywithme #university #nonstopstudy",
   "result": "ok (Windsor: posted, TikTok returned no post id)",
   "posted_at": "2027-01-01T16:31:18Z"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "12:00 Europe/Madrid",
+  "lang": "en",
+  "id": "2027-01-02-EN-aes-stationery",
+  "format": "aes",
+  "bg": [
+   "desk_candle_01",
+   "notebook_laptop_top_01"
+  ],
+  "hook": "stop buying new stationery every time you need to study 🖊️",
+  "hook_type": "mistake/stop-doing (identity call-out)",
+  "feature": "daily plan (Today screen)",
+  "duration": 7.0,
+  "scenes": 2,
+  "experiment": "E9",
+  "file": "videos/2027-01-02-EN-aes-stationery.mp4",
+  "tiktok_account": "NonStopStudy",
+  "caption": "how much have you spent on stationery this semester? 🖊️ be honest #studytok #studywithme #university #nonstopstudy",
+  "result": "ok (Windsor: posted, TikTok returned no post id)",
+  "posted_at": "2027-01-02T11:01:18Z"
  }
 ]

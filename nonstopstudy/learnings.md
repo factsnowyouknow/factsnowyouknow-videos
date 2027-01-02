@@ -168,3 +168,4 @@ himself with a trending sound.
   Stills checked: raised dim on both stationery photos (0.35 → 0.45/0.5) so the white text reads over the laptop screen and the notebook.
 - Skipped photos library_student_01 ("QUIET STUDY AREA" sign) and notebooks_sunlight_01 (printed book text): burnt-in text.
 - Next (01-03): if E10 wins on likes, make encouragement the exploit; explore a "send this to your study buddy" share hook (shares were high on Oriol's posts).
+- 12:00 E9 aes-stationery posted OK (no post id returned by TikTok).
