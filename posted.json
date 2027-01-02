@@ -362,5 +362,20 @@
   "youtube_id": null,
   "tiktok": "queued 2027-01-03 15:27",
   "instagram": "queued 2027-01-03 15:27"
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "18:27",
+  "slug": "wombats-poop-cubes",
+  "title": "Wombats poop cubes",
+  "style": "3d_blender_loop",
+  "pillar": "animals",
+  "hook_type": "shock_number",
+  "topic_area": "animals",
+  "file": "videos/2027-01-03-wombats-poop-cubes.mp4",
+  "youtube": "oriol",
+  "youtube_id": null,
+  "tiktok": "queued 2027-01-03 18:27",
+  "instagram": "queued 2027-01-03 18:27"
  }
 ]

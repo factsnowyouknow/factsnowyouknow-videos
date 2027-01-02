@@ -300,5 +300,29 @@
    "nbcchicago.com/entertainment/entertainment-news/why-not-get-rid-pennies/"
   ],
   "note": "Made 2027-01-02 for 2027-01-03. EXPERIMENT: money fact framed as a loss ('costs more than it's worth') + your-couch ending. Procedural Blender coins, studio, room, couch and blob (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-03-wombats-poop-cubes.mp4",
+  "slug": "wombats-poop-cubes",
+  "title": "Wombats poop cubes",
+  "caption": "why do wombats poop cubes? \ud83d\udca9\ud83e\uddca Bare-nosed wombats make up to 100 cube-shaped droppings a day. Their gut walls have stiffer and stretchier parts that shape the corners (Georgia Tech study, 2021). Scientists think cubes don't roll away, so wombats pile them on rocks and logs to mark their turf \ud83d\udea9 Which animal should we do next? \ud83d\udc47 #wombat #animals #australia #science #nowyouknow",
+  "caption_instagram": "Wombats poop cubes. Actual cubes \ud83d\udca9\ud83e\uddca\nSend this to someone who needs to know \ud83d\ude02\n#wombat #animals #australia #science",
+  "topic": "Bare-nosed wombats produce up to 100 cubic scats a day; intestine walls with stiff and elastic regions shape the corners; hypothesis: cubes don't roll, used to mark territory",
+  "style": "3d_blender_loop",
+  "pillar": "animals",
+  "hook_type": "shock_number",
+  "topic_area": "animals",
+  "duration": 22.9,
+  "experiment": false,
+  "status": "approved",
+  "slot_date": "2027-01-03",
+  "slot": "18:27",
+  "youtube": "oriol",
+  "youtube_title": "Wombats Poop Cubes (And Scientists Finally Know How) \ud83d\udca9\ud83e\uddca #shorts",
+  "sources": [
+   "smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+   "pbs.org/wgbh/nova/article/wombats-poop-cubes"
+  ],
+  "note": "Made 2027-01-02 for 2027-01-03. Procedural Blender wombat, bush and gut cutaway (no external assets)."
  }
 ]
