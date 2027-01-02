@@ -347,5 +347,20 @@
   "youtube_id": null,
   "tiktok": "queued 2027-01-03 12:27",
   "instagram": "queued 2027-01-03 12:27"
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "15:27",
+  "slug": "penny-cost-four-cents",
+  "title": "Making one penny cost almost 4 cents",
+  "style": "3d_blender_loop",
+  "pillar": "money",
+  "hook_type": "shock_number",
+  "topic_area": "money",
+  "file": "videos/2027-01-03-penny-cost-four-cents.mp4",
+  "youtube": "oriol",
+  "youtube_id": null,
+  "tiktok": "queued 2027-01-03 15:27",
+  "instagram": "queued 2027-01-03 15:27"
  }
 ]

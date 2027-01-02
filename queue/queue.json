@@ -276,5 +276,29 @@
    "wsmv.com/2026/12/29/so-close-yet-so-cold-earth-makes-its-closest-approach-sun-this-weekend/"
   ],
   "note": "Made 2027-01-02 for 2027-01-03 (timely: perihelion day). Procedural Blender Earth, Sun and blob character (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-03-penny-cost-four-cents.mp4",
+  "slug": "penny-cost-four-cents",
+  "title": "Making one penny cost almost 4 cents",
+  "caption": "why did the us stop making pennies? \ud83e\ude99\ud83d\udcb8 Making one penny cost 3.69 cents (US Mint), so the more pennies America made, the more money it lost. The last circulating penny was struck on November 12, 2025, after 232 years. They're still legal tender, and about 300 billion are still out there \ud83d\udc40 How many are in your couch? \ud83d\udc47 #money #penny #usmint #finance #nowyouknow",
+  "caption_instagram": "Making one penny cost almost 4 cents \ud83e\ude99\ud83d\ude33\nSend this to the friend with a jar full of pennies \ud83e\uded9\n#money #penny #usmint #finance",
+  "topic": "US penny cost 3.69 cents to make; final circulating penny struck 12 Nov 2025 after 232 years; still legal tender; ~300 billion in circulation",
+  "style": "3d_blender_loop",
+  "pillar": "money",
+  "hook_type": "shock_number",
+  "topic_area": "money",
+  "duration": 23.7,
+  "experiment": true,
+  "status": "approved",
+  "slot_date": "2027-01-03",
+  "slot": "15:27",
+  "youtube": "oriol",
+  "youtube_title": "Making One Penny Cost Almost 4 Cents \ud83e\ude99 #shorts",
+  "sources": [
+   "usmint.gov/news/press-releases/united-states-mint-hosts-historic-ceremonial-strike-for-final-production-of-the-circulating-one-cent-coin",
+   "nbcchicago.com/entertainment/entertainment-news/why-not-get-rid-pennies/"
+  ],
+  "note": "Made 2027-01-02 for 2027-01-03. EXPERIMENT: money fact framed as a loss ('costs more than it's worth') + your-couch ending. Procedural Blender coins, studio, room, couch and blob (no external assets)."
  }
 ]
