@@ -15,3 +15,7 @@
 ## 2027-01-01
 - New data: 12-31 12:00 (E6) → 234 views, 10 likes, 2.64 s; 17:30 (E5) → 217 views, 5 likes, 1.28 s. 12:00 slightly ahead (NYE; n=1).
 - Slots: 12:00 (exploit, won yesterday; ≥90 min after the 10:23 run start) and 17:30 (best reach overall: 746 / 220 / 217). 5.5 h apart.
+
+## 2027-01-02
+- New data: 01-01 12:00 (E7) → 243 views, 17:30 (E8) → 250. All aes posts 217–250 views: slot makes little difference to reach so far.
+- Slots: 12:00 (exploit; ≥90 min after the 10:23 run start, E6's winning slot) and 20:30 (explore Saturday evening, inside TikTok's 6–10 pm peak, untested for aes). 8.5 h apart.

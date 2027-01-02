@@ -1,0 +1,84 @@
+[
+ {
+  "id": "2027-01-02-EN-aes-stationery",
+  "tpl": "aes",
+  "scenes": [
+   {
+    "bg": "aes/desk_candle_01",
+    "d": 2.6,
+    "zoom": [
+     1.03,
+     1.11
+    ],
+    "dim": 0.45
+   },
+   {
+    "bg": "aes/notebook_laptop_top_01",
+    "d": 2.6,
+    "zoom": [
+     1.11,
+     1.03
+    ],
+    "dx": -10,
+    "dim": 0.5
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "stop buying new stationery\nevery time you need to study 🖊️"
+   },
+   {
+    "t0": 2.6,
+    "text": "the pens were never the problem.\nnot knowing where to start was 📚"
+   }
+  ],
+  "end": {
+   "img": "en_uni/today",
+   "d": 1.8,
+   "label": "NonStopStudy",
+   "sub": "link in bio"
+  }
+ },
+ {
+  "id": "2027-01-02-EN-aes-start-early",
+  "tpl": "aes",
+  "scenes": [
+   {
+    "bg": "aes/desk_lamp_minimal_01",
+    "d": 2.6,
+    "zoom": [
+     1.02,
+     1.1
+    ],
+    "dim": 0.3
+   },
+   {
+    "bg": "aes/laptop_dark_01",
+    "d": 2.6,
+    "zoom": [
+     1.1,
+     1.03
+    ],
+    "dx": 10,
+    "dim": 0.15
+   }
+  ],
+  "caps": [
+   {
+    "t0": 0,
+    "text": "new year, same exams.\nbut this time you start early ✨"
+   },
+   {
+    "t0": 2.6,
+    "text": "one small session a day.\nthat's all it takes 🤍"
+   }
+  ],
+  "end": {
+   "img": "en_uni/exam_plan",
+   "d": 1.8,
+   "label": "NonStopStudy",
+   "sub": "link in bio"
+  }
+ }
+]

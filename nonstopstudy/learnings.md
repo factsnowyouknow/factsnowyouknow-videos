@@ -42,6 +42,11 @@ himself with a trending sound.
   and pain-question 0.99 s. Shorter (6.6 s) helped. Likes still ≈0 on every app-card video → the card look kills likes even when watch time rises.
 - Hint (n=2): 17:30 Madrid is still the best-reach slot (E3 219, Oriol's 17:23 746).
 
+- **01-02 update (n=4 aes):** reach is flat at ~220–250 views for every aes post whatever the hook or slot (12:00 ≈ 17:30), so likes and watch time
+  are what we optimise. Stop-doing is NOT a reliable winner: E6 (pretty notes, 2.63 s, 11 likes) vs E7 (6th re-read, 1.59 s, 1 like). What E6 had and E7 lacked:
+  an aesthetic/identity call-out that matches the photo (pretty notes over highlighter notes) rather than a generic study tip. Curiosity/why (E8) 1.86 s, 3 likes, 1 comment.
+- Hint (n=1, Oriol): the most-liked post ever is a motivational line ("believe in yourself", 116 likes, 3.96 s) → test encouragement hooks.
+
 ## What doesn't
 - Spanish on this account (10 views).
 - Hint (n=1): E4 dark full-screen text-only first frame did NOT help (0.99 s, 81 views) → E4 hypothesis (a) rejected; 13:30 slot no better (b rejected).
@@ -81,6 +86,16 @@ himself with a trending sound.
   (end card), SHORTER 6.2 s with ONE photo (desk_lamp_night_01). Hypotheses: (a) curiosity/why ≥ stop-doing on avg watch; (b) 1 photo / 6.2 s gives a higher
   full-watch rate than 2 photos / 7 s (E6 4.3%). Judge 01-03.
 
+- E7 JUDGED (early, ~22 h): REJECTED — stop-doing repeat got 1.59 s and 1 like (target ≥ 2.5 s, ≥ 8 likes). Generic tip ≠ E6's identity call-out.
+- E8 JUDGED (early, ~17 h): (a) CONFIRMED curiosity/why (1.86 s) > stop-doing E7 (1.59 s), still < E6; (b) REJECTED 1 photo / 6.2 s full-watch 1.9% < E6 4.3%.
+
+- E9 2027-01-02 12:00 (EXPLOIT of E6's real winner): format=aes, hook_type=mistake/stop-doing as an aesthetic/identity call-out ("stop buying new stationery
+  every time you need to study 🖊️" → "the pens were never the problem. not knowing where to start was 📚"), feature=daily plan (Today screen end card), 7.0 s,
+  bg desk_candle_01 + notebook_laptop_top_01. Hypothesis: identity call-outs (not generic tips) give ≥ 2.3 s and ≥ 8 likes. Judge 01-04.
+- E10 2027-01-02 20:30 (EXPLORE): format=aes, NEW hook_type=motivation/encouragement ("new year, same exams. but this time you start early ✨" → "one small
+  session a day. that's all it takes 🤍"), feature=exam plan (end card), 7.0 s, bg desk_lamp_minimal_01 + laptop_dark_01, NEW 20:30 slot (Saturday evening).
+  Hypotheses: (a) encouragement gets more likes than call-outs (like Oriol's 116-like post); (b) 20:30 ≥ 220 views. Judge 01-04.
+
 ## Per-video results (fill when ≥24 h old)
 | date | id | hook_type | feature | dur | views | avg watch | full-watch | likes | shares | follows |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -89,8 +104,10 @@ himself with a trending sound.
 | 12-30 13:30 | E4 exam-zero-plan | pain-question, dark text-first | exam plan | 7.4 | 81 | 0.99 s | 1.1% | 2 | 1 | 0 |
 | 12-30 17:30 | E3 stop-highlighting | stop-doing+result-first | notes→quiz | 6.6 | 219 | 2.34 s | 6.1% | 2 | 0 | 0 |
 | 12-30 14:52 | (Oriol) real photo of marked notes | photo | — | 8 | 84 | 2.42 s | 4.3% | 13 | 5 | 0 |
-| 12-31 12:00 | E6 aes-pretty-notes | aes, stop-doing | notes→quiz | 7.0 | 234 | 2.64 s | 4.3% | 10 | 1 | 0 |
-| 12-31 17:30 | E5 aes-start-tomorrow | aes, relatable-moment | daily plan | 7.2 | 217 | 1.28 s | 0% | 5 | 0 | 0 |
+| 12-31 12:00 | E6 aes-pretty-notes | aes, stop-doing | notes→quiz | 7.0 | 236 | 2.63 s | 4.6% | 11 | 1 | 0 |
+| 12-31 17:30 | E5 aes-start-tomorrow | aes, relatable-moment | daily plan | 7.2 | 220 | 1.29 s | 0% | 6 | 0 | 0 |
+| 01-01 12:00 | E7 aes-sixth-reread | aes, stop-doing | notes→quiz | 7.0 | 243 | 1.59 s | 2.3% | 1 | 0 | 0 |
+| 01-01 17:30 | E8 aes-why-forget | aes, curiosity/why, 1 photo | flashcards | 6.2 | 250 | 1.86 s | 1.9% | 3 (1 cmt) | 0 | 0 |
 (01-01 read: E3 220 views, E4 81, E1 78, E2 79 — stable. E5/E6 read at ~17–22 h, re-read 01-02. E1/E2 updated 12-31 at ~40 h; E1 now 78 views, 0.98 s, 2 likes. E3/E4 read at ~17–21 h old on 12-31 — re-read 01-01. Windsor cache, no refresh on this plan.)
 
 ## Daily log
@@ -142,3 +159,12 @@ himself with a trending sound.
 - Next (01-02): if E7 holds ≥ 2.5 s, keep stop-doing as exploit; explore challenge/speed or pov inside aes, and test a 20:00–21:00 slot or a caption without a question.
 - 12:00 E7 aes-sixth-reread posted OK (no post id returned by TikTok).
 - 17:30 E8 aes-why-forget posted OK (no post id returned by TikTok).
+
+### 2027-01-02
+- Analysis (Windsor, no cache): 01-01 E7 stop-doing 243 views / 1.59 s / 1 like (flop vs E6); E8 curiosity/why 250 views / 1.86 s / 3 likes / 1 comment.
+  All 4 aes posts sit at 220–250 views; E6 still the best autopilot video (2.63 s, 11 likes). Oriol's 12-28 photo post now 384 views / 116 likes.
+- Queue: no "approved" entries (pending_oriol ones are not posted). img/aes has 17 photos → 2 videos.
+- Videos: E9 aes-stationery at 12:00 (EXPLOIT: identity call-out like E6) and E10 aes-start-early at 20:30 (EXPLORE: motivation hook + evening slot).
+  Stills checked: raised dim on both stationery photos (0.35 → 0.45/0.5) so the white text reads over the laptop screen and the notebook.
+- Skipped photos library_student_01 ("QUIET STUDY AREA" sign) and notebooks_sunlight_01 (printed book text): burnt-in text.
+- Next (01-03): if E10 wins on likes, make encouragement the exploit; explore a "send this to your study buddy" share hook (shares were high on Oriol's posts).
