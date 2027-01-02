@@ -252,5 +252,29 @@
    "staff.washington.edu/chudler/blink.html"
   ],
   "note": "Made 2027-01-01 for 2027-01-02. Procedural Blender blob character with eyelids (no external assets)."
+ },
+ {
+  "file": "videos/2027-01-03-earth-closest-sun-january.mp4",
+  "slug": "earth-closest-sun-january",
+  "title": "Earth is closest to the Sun in January",
+  "caption": "why is it cold when earth is closest to the sun? \ud83c\udf0d\u2600\ufe0f Earth is closest to the Sun in early January (perihelion, Jan 3): about 5 million km closer than in July. Seasons come from Earth's 23.5\u00b0 tilt, not distance, and Earth moves faster right now, so northern winter is about 5 days shorter \ud83e\udd76 Did you know this? \ud83d\udc47 #space #earth #perihelion #astronomy #nowyouknow",
+  "caption_instagram": "Earth is closest to the Sun in January\u2026 so why are you freezing? \ud83e\udd76\u2600\ufe0f\nSend this to whoever's complaining about the cold \u2744\ufe0f\n#space #earth #perihelion #astronomy",
+  "topic": "Perihelion in early January (3 Jan 2027): ~5 million km closer than aphelion; seasons come from the axial tilt; Earth moves faster at perihelion so northern winter is ~5 days shorter",
+  "style": "3d_blender_loop",
+  "pillar": "body_space",
+  "hook_type": "curiosity_gap",
+  "topic_area": "space",
+  "duration": 23.4,
+  "experiment": false,
+  "status": "approved",
+  "slot_date": "2027-01-03",
+  "slot": "12:27",
+  "youtube": "oriol",
+  "youtube_title": "Earth Is Closest to the Sun in January\u2026 So Why Is It Cold? \ud83c\udf0d\u2600\ufe0f #shorts",
+  "sources": [
+   "earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+   "wsmv.com/2026/12/29/so-close-yet-so-cold-earth-makes-its-closest-approach-sun-this-weekend/"
+  ],
+  "note": "Made 2027-01-02 for 2027-01-03 (timely: perihelion day). Procedural Blender Earth, Sun and blob character (no external assets)."
  }
 ]

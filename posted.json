@@ -332,5 +332,20 @@
   "youtube_id": "n_lznzg8n7M",
   "tiktok": "queued 2027-01-02 18:27",
   "instagram": "queued 2027-01-02 18:27"
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "12:27",
+  "slug": "earth-closest-sun-january",
+  "title": "Earth is closest to the Sun in January",
+  "style": "3d_blender_loop",
+  "pillar": "body_space",
+  "hook_type": "curiosity_gap",
+  "topic_area": "space",
+  "file": "videos/2027-01-03-earth-closest-sun-january.mp4",
+  "youtube": "oriol",
+  "youtube_id": null,
+  "tiktok": "queued 2027-01-03 12:27",
+  "instagram": "queued 2027-01-03 12:27"
  }
 ]
